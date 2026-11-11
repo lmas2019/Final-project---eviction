@@ -1,0 +1,11 @@
+{
+  "status": "Exploratory descriptive follow-up; no model fit, forecast correction or new warning threshold selection",
+  "event": "Existing illustrative material increase: at least 2 cases AND 2 filings per1000 estimated renters above mean available at target minus2/3/4 months",
+  "followup": "For each event, freeze that event's available reference. Classify the next two observed calendar months against the same material thresholds. Do not change reference after the event.",
+  "categories_complete_followup": ["both following months remain elevated", "only first following month elevated", "only second following month elevated", "neither following month meets the larger-increase threshold"],
+  "censoring": "If either following observation is unavailable, mark incomplete follow-up; never count as a return to baseline",
+  "reporting_gap": "Check whether target-minus1 actual filings already exceed the same frozen reference thresholds. This is a hindsight diagnostic, not information assumed available at forecast time.",
+  "late_warning": "For missed events, inspect saved target-plus1/plus2 forecasts. Compare them with the original event's frozen reference. Separately record missing future forecasts and months not elevated then. Never infer a warning from a missing forecast.",
+  "denominators": "Report event-month counts; overlapping follow-up windows and repeated tracts are not independent people or episodes",
+  "scope": "73 observed event months from common v2 evaluation keys; compare uncorrected selected regression and six-month baseline"
+}

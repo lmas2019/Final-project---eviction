@@ -1,0 +1,9 @@
+{
+  "dss_new_haven_2023_2026.json": "https://data.ct.gov/resource/g7bd-zbqw.json?%24where=township%3D%27New+Haven%27&%24limit=50000&%24order=year%2Cmonth%2Ctoa",
+  "dss_new_haven_2023_2026_count.json": "https://data.ct.gov/resource/g7bd-zbqw.json?%24select=count%28%2A%29&%24where=township%3D%27New+Haven%27",
+  "dss_monthly_catalog.json": "https://api.us.socrata.com/api/catalog/v1?search_context=data.ct.gov&q=DSS+People+Served+Town+Month&limit=50",
+  "hud_arcgis_search.json": "https://www.arcgis.com/sharing/rest/search?q=title%3A%22ACS+5YR+CHAS+Estimate+Data+by+Tract%22+owner%3Ahud.official.content&f=json&num=20",
+  "hud_snapshot_ct.json": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Snapshot_HUD_Picture_Subsidized_Households/FeatureServer/0/query?where=State_ABB%3D%27CT%27&outFields=%2A&returnGeometry=false&f=json&resultRecordCount=2000",
+  "acs2021_c16002.dat": "https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/5YRData/acsdt5y2021-c16002.dat",
+  "warn_index.html": "https://dolpublicdocumentlibrary.ct.gov/CsblrCategory?prefix=%2Frapid_response%2Fwarn_documents"
+}

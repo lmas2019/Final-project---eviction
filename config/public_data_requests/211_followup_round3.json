@@ -1,0 +1,6 @@
+{
+  "211_state_open_data_catalog.json": "https://api.us.socrata.com/api/catalog/v1?search_context=data.ct.gov&q=211&limit=30",
+  "211_data_pulse_faq.html": "https://211datapulse.org/faqs.html",
+  "211_ct_flyer.pdf": "https://uwc.211ct.org/wp-content/uploads/2015/01/211counts.pdf",
+  "211_ctdata_download_link.xlsx": "https://www.ctdata.org/s/2021-YRBS-ACE-and-PCE-indicators_PACE-website.xlsx"
+}

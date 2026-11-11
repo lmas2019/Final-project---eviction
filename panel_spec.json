@@ -1,0 +1,23 @@
+{
+  "version": "research_alignment_v1",
+  "target": "monthly geocoded filing cases per 1000 estimated 2021 renter households",
+  "target_month_start": "2023-01",
+  "target_month_end": "2026-09",
+  "forecast_origin": "first calendar day of target month, start of day",
+  "acs_first_public_release": "2022-12-08",
+  "filing_assumed_month_offset": 2,
+  "bls_assumed_month_offset": 3,
+  "zori_assumed_month_offset": 2,
+  "state_claims_assumed_delay_days": 14,
+  "availability_rule": "For monthly observation month m, assumed usable date is first day of m+offset; equality with forecast origin is allowed. These are unverified research assumptions, not release calendars.",
+  "vintage_status": "Current revised snapshots; historical as-of releases unavailable. No claim of a real-time backtest.",
+  "core_structural_candidates": ["severe_rent_burden_share", "household_poverty_share", "renters_in_5plusunit_buildings_share"],
+  "excluded": {
+    "ZIP_rents": "No verified ZIP-to-tract crosswalk; city rent index used as shared context instead",
+    "metro_rents": "Different geography and redundant first comparison; city index available",
+    "town_claims": "Files stop in June 2022, before the chosen target period",
+    "211_arrears_notices_capacity": "Suitable series not obtained",
+    "tract_fixed_effects_plus_static_ACS": "Static tract indicators are absorbed by unrestricted tract effects; do not fit both and interpret their coefficients",
+    "current_month_city_tract_discrepancy": "Outcome-derived quality diagnostic, never a predictor"
+  }
+}

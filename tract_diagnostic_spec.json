@@ -1,0 +1,17 @@
+{
+  "version": "tract_error_and_increase_diagnostics_v1",
+  "status": "Exploratory analysis of already-inspected timing-corrected evaluation, no refit or calibration",
+  "prediction_source": "output/panel_experiment_v2/evaluation_predictions.csv",
+  "methods": "Validation-selected baseline and regression, plus other fixed evaluated groups for descriptive feature-family comparison",
+  "operational_reference": "Mean of the three latest assumed-available monthly filing rates (target minus 2, 3 and 4 months)",
+  "any_increase": "Observed rate exceeds operational reference by >1e-9; predicted increase uses the same reference and tolerance",
+  "illustrative_material_increase": "Observed increase >=2 filings per 1000 estimated 2021 renters AND >=2 cases above the prior three-month average",
+  "illustrative_alert": "Predicted increase meets the same rate and case thresholds, with floating tolerance 1e-9",
+  "interpretation_addendum": "Separate predicting direction from predicting full increase magnitude. Also evaluate any upward forecast among observed material increases and threshold-free ranking by forecast change (ROC AUC, average precision). These are exploratory diagnostics, not fitted classifiers or optimized alert thresholds.",
+  "threshold_sensitivity": "Report all nine combinations of rate increase [1,2,4] and case increase [1,2,4], never optimize a threshold on these outcomes",
+  "error_concentration": "Report top five tracts by absolute rate-error contribution and separately by count-error contribution; no claims of intervention priority",
+  "rates": "Fixed ACS2017-2021 denominator. Counts and rates reported separately; same 544 evaluation keys for compared methods",
+  "unavailable_months": "No prediction inferred for January or April 2026. Raw recorded counts may appear in historical trajectories with no forecast at missing months",
+  "groups": "Describe errors by prior-history filing level and renter denominator; use only earlier available history to define filing-level strata. Never use a high-outcome group as a prospective predictor.",
+  "prohibited": "No prediction corrections, new hyperparameter tuning, or support allocation. Thresholds are illustrative, not partner-approved triage rules."
+}

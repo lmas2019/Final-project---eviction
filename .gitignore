@@ -1,0 +1,22 @@
+.venv/
+.uv-cache/
+__pycache__/
+.mplconfig/
+
+# Downloaded source data and generated artifacts stay local; reproduce using scripts.
+/data/
+/output/
+/tmp/
+
+# Local credentials, configuration and editor state.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.code-workspace
+.vscode/
+.idea/
+.agents/
+.codex/
+.aws/

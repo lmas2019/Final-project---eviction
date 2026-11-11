@@ -1,0 +1,9 @@
+{
+  "ct_benefits_catalog.json": "https://api.us.socrata.com/api/catalog/v1?search_context=data.ct.gov&q=People%20Served%20Town%20Type%20Assistance&limit=10",
+  "ct_energy_catalog.json": "https://api.us.socrata.com/api/catalog/v1?search_context=data.ct.gov&q=energy%20assistance&limit=10",
+  "ct_claims_catalog.json": "https://api.us.socrata.com/api/catalog/v1?search_context=data.ct.gov&q=unemployment%20claims%20town&limit=10",
+  "hud_chas_2022_tract.zip": "https://www.huduser.gov/portal/datasets/cp/2018thru2022-140-csv.zip",
+  "hud_chas_2022_place.zip": "https://www.huduser.gov/portal/datasets/cp/2018thru2022-160-csv.zip",
+  "hud_tract_2025_host_variant.xlsx": "https://huduser.gov/portal/datasets/pictures/files/TRACT_AK_MN_2025_2020census.xlsx",
+  "city_lci_official.html": "https://www.newhavenct.gov/government/departments-divisions/livable-city-initiative"
+}

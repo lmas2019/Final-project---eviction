@@ -1,0 +1,16 @@
+{
+  "url": "https://ct.211counts.org/",
+  "browser_channel": "chrome",
+  "geography_label": "FOR COUNTIES: New Haven, CT",
+  "display_mode": "count",
+  "start_month": "2023-01",
+  "end_month": "2026-10",
+  "enabled_for_live_collection": false,
+  "status": "Public browser probe received Cloudflare challenge. Selectors must be configured and verified against actual dashboard before enabling.",
+  "setup_steps": [],
+  "month_steps": [],
+  "ready_selector": "",
+  "export_selector": "",
+  "request_pause_seconds": 3,
+  "selector_notes": "Steps support click, fill, select, check, press and wait. Values may contain {start_iso}, {end_iso}, {start_us}, {end_us}, {start_label}, {end_label}. Never template PDF text or report data; interact with actual date controls and validate downloaded PDFs."
+}

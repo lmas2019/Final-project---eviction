@@ -1,0 +1,30 @@
+{
+  "version": "panel_regression_experiment_v2_selection_timing_fix",
+  "declared_before_first_panel_model_fit": false,
+  "status": "Exploratory follow-up. Original outcomes already inspected. Fixes validation-selection availability before evaluation; does not create an untouched holdout.",
+  "training_start": "2023-01",
+  "validation_start": "2024-07",
+  "validation_end": "2024-12",
+  "evaluation_start": "2025-03",
+  "evaluation_end": "2026-09",
+  "fit_method": "Expanding monthly refits; only labels available by origin. All validation labels must be available before evaluation starts.",
+  "baselines": ["latest_available", "trailing_mean_3", "trailing_mean_6", "seasonal_naive"],
+  "learned_models": ["standardized_ordinary_linear_regression", "standardized_ridge_regression"],
+  "ridge_alpha_candidates": [0.1, 1.0, 10.0, 100.0],
+  "groups": ["history", "history_structural", "history_structural_dynamic", "history_structural_dynamic_state"],
+  "primary_metric": "MAE of filing rate per 1000 estimated 2021 renter households, equal weight per tract-month",
+  "secondary_metrics": ["RMSE_rate", "renter_weighted_MAE_rate", "MAE_count", "raw_negative_predictions", "MAE_raw_unclipped_rate"],
+  "negative_prediction_rule": "Clip predictions at zero for primary scores; raw metrics retained",
+  "common_rows": "All methods fit and score on eligible_common_comparison, without imputation",
+  "sensitivities": ["Exclude uncertain-denominator tracts", "Additional month of monthly-source lag and additional week of claims delay"],
+  "selection": "Validation MAE only; availability of the complete validation labels checked against earliest evaluation origin in each scenario",
+  "uncertainty": "Descriptive paired month-block bootstrap, seed1710, 2000 draws",
+  "deployment": "No live deployment or risk-based triage",
+  "bias_followup_rules_locked_before_followup_scores": {
+    "fixed_mean": "Subtract mean validation prediction-minus-actual error",
+    "fixed_median": "Subtract median validation prediction-minus-actual error, aligned to absolute-error loss",
+    "rolling_mean_6": "Subtract mean forecast error across the most recent six available out-of-sample months, including earlier evaluation months only after assumed label release",
+    "rolling_median_6": "Subtract median tract-month error across the most recent six available out-of-sample months",
+    "all_rules": "Correct raw predictions then clip at zero. No rule chosen based on evaluation performance. Compare on identical rows. Original errors, not previously corrected errors, form the calibration history."
+  }
+}

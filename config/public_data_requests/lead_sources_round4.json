@@ -1,0 +1,11 @@
+{
+  "dss_current_metadata.json": "https://data.ct.gov/api/views/g7bd-zbqw.json",
+  "dss_current_rows.json": "https://data.ct.gov/resource/g7bd-zbqw.json?$limit=2",
+  "hud_chas_tract_metadata.json": "https://egis.hud.gov/arcgis/rest/services/opendata/AcsThematicTract/FeatureServer?f=pjson",
+  "hud_snapshot_metadata.json": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Snapshot_HUD_Picture_Subsidized_Households/FeatureServer/0?f=pjson",
+  "datahaven_211.html": "https://ctdatahaven.org/datahaven-analysis-connecticut-211-calls-reveals-widespread-increase-requests-food-and-housing/",
+  "acs2021_b25043.dat": "https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/5YRData/acsdt5y2021-b25043.dat",
+  "acs2021_b25049.dat": "https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/5YRData/acsdt5y2021-b25049.dat",
+  "acs2021_b25053.dat": "https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/5YRData/acsdt5y2021-b25053.dat",
+  "acs2021_b16002.dat": "https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/5YRData/acsdt5y2021-b16002.dat"
+}

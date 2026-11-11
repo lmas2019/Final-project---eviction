@@ -1,0 +1,5 @@
+{
+  "hud_chas_service.json": "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/ACS_5YR_ESTIMATES_CHAS_TRACT/FeatureServer?f=pjson",
+  "hud_chas_layer.json": "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/ACS_5YR_ESTIMATES_CHAS_TRACT/FeatureServer/0?f=pjson",
+  "dss_previous_metadata.json": "https://data.ct.gov/api/views/3tiv-irgx.json"
+}

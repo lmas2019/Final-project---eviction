@@ -1,0 +1,19 @@
+{
+  "version": "planning_rankings_v1",
+  "status": "Rules written before this ranking calculation; exploratory because calendar outcomes and previous diagnostics were already inspected. No untouched test claimed.",
+  "inputs": "Saved uncorrected monthly and direct three-month forecasts; validation-selected OLS history_structural and six-month baseline only. No refit, correction, new indicators or tuning.",
+  "references": "Monthly: mean rate in latest three assumed-available filing months t-2,t-3,t-4. Three-month: three times that same mean. Convert to counts using fixed 2021 renter exposure.",
+  "capacities": [3, 5],
+  "rankings": "Historical count/rate level; selected regression count/rate level and count/rate increase; selected baseline count/rate level and count/rate increase; recent observed change count/rate (latest available three-month mean minus preceding three-month mean).",
+  "fixed_shortlists": "Select k areas even when changes are nonpositive; call these shortlists, not increase alerts. Descending score, ascending GEOID tie-break. Report boundary ties and positive-score fraction for change strategies.",
+  "alert_variants": "For regression rate-increase ranking only, also report up to k strictly positive increases and up to k increases meeting the material event thresholds. Never force an alert when none qualify.",
+  "primary_material_event": "Monthly observed >=2 additional cases AND >=2 rate units above frozen reference; direct three-month observed >=6 cases AND >=6 total-rate units. Floating tolerance 1e-9. These are illustrative, not operational standards.",
+  "threshold_sensitivities": "Matched count and rate cutoffs of [1,2,4] multiplied by horizon length. Report all; choose no winning threshold from evaluation.",
+  "metrics": "Captured actual case fraction; event precision/recall; onset recall; observed positive excess cases captured; selection frequency; unique tracts; consecutive calendar-origin overlap; small-tract quartile selection share; per-month and by-tract-size results. Counts pooled across three-month windows are repeated case-window weights, not unique cases.",
+  "size_groups": "Four equal-count groups sorted by fixed renter denominator then GEOID, eight of 32 tracts each, defined without outcomes. Smallest group is diagnostic only; equal geographic rotation is not a goal.",
+  "episodes": "Monthly observed event onset: event now and no event in immediately previous calendar month using full panel, including months without saved forecasts. Unknown predecessor implies unknown onset. Not unique households or causal crises. Three-month onset not defined due overlapping windows.",
+  "overlap": "Compare count-burden versus rate-increase selected sets. Also report their union without calling it a fixed-k competitor: union may contain up to 2k tracts.",
+  "timing": "Origin is first day of target month; no within-month or months-ahead lead-time claim. Missing forecast origins remain absent. Transition metrics exclude gaps. Reporting assumptions are inherited, not verified historical releases.",
+  "sensitivity": "Recompute ranks excluding high-denominator-uncertainty tracts, without model refit. Three-month non-overlap sensitivity anchored May 2025 at three-calendar-month intervals. No operational allocation claims.",
+  "outputs": "Research report, reproducible script, tabular intermediates, plot and checks with immutable-input hashes. 211 parked by user. No interventions recommended."
+}

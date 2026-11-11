@@ -1,0 +1,7 @@
+{
+  "lci_housing_code_aggregate.json": "https://lci.city/api/data/housing-code",
+  "hud_tract_2025.xlsx": "https://www.huduser.gov/portal/datasets/pictures/files/TRACT_AK_MN_2025_2020census.xlsx",
+  "hud_tract_2024.xlsx": "https://www.huduser.gov/portal/datasets/pictures/files/TRACT_AK_MN_2024_2020census.xlsx",
+  "hud_picture_dictionary_2025.pdf": "https://www.huduser.gov/portal/datasets/pictures/dictionary_2025.pdf",
+  "chas_download.html": "https://www.huduser.gov/portal/datasets/cp/CHAS/data_download_chas.html"
+}
