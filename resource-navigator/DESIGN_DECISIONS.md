@@ -48,6 +48,17 @@ A running log of decisions made while reviewing `resource_review.xlsx`. Newest a
 
 - **Finding: few options pay back rent for New Haven renters.** A 211 search for rental/rent payment assistance centered on New Haven (Nov 30, 2026) returned no New Haven program. The nearest were town-restricted programs in other towns (Hamden, 1.3 miles away, Hamden renters only; the Valley towns) plus the VA SSVF line for veterans. CAANH and the Eviction Prevention Fund did not appear. EPF (#44) is marked unverified and hidden from the chatbot. For "I'm behind on rent," the chatbot should be honest that direct rent money is limited, point to CAANH case management (#6), legal help (NHLAA, EvictionHelpCT) and 211, and not promise funds. Worth noting in the final report as a gap.
 
+## Chatbot plan (Dec 1, 2026)
+
+- **English first.** Spanish (button labels, keywords, cards) comes after the first working version.
+- **Separate from Part 1 for now.** The resource page doesn't link to the eviction-pressure model yet; we may merge later.
+- **Situation tags** are drafted by Claude in the sheet (column T, "Situation tags (DRAFT)") for review. The vocabulary is on the "Tags guide" tab and follows the mockup's buttons, plus "Food and basic needs," "Homeowners," "Abuse or feeling unsafe" and "Mental health or substance use" (used only if the person mentions it; never asked).
+- **Follow-up questions** (all optional, skippable): household (just me / with children), gender, age range, veteran. They're used only to drop resources a person clearly can't use (e.g. a women-only shelter); an unknown answer never hides anything. Eligibility is drafted in columns U-Y (Household, Gender, Ages, Veterans only, Limited to).
+- **Follow-up answer options (agreed):** age range Under 18 / 18-24 / 25-61 / 62+ (18-24 because several youth programs use it); gender Woman / Man / Another identity / Prefer not to say (only "woman" or "man" filters anything); household Just me / Me and my children.
+- **Skipped questions mean limits must be visible.** Because every question is skippable, each resource card always shows its limits (e.g. "Women and women with children only," "Veterans only," "Ages 18-24") so people can judge for themselves.
+- **Food resources stay in the chatbot.** People facing housing insecurity often also need food, so "Food and basic needs" resources are shown in the chatbot.
+- **Warming centers and families.** The CAN flyer lists warming centers as "Individuals 18+" without saying whether children with a parent can come. For someone with children, the chatbot still shows the warming centers open tonight, with "Call the site to confirm whether children are allowed," and leads with 211 for family shelter (e.g. CCA, New Reach). Unaccompanied minors still go to 211, never to warming centers.
+
 ## Open questions
 
 - **Neighboring-town programs:** should the chatbot include town-restricted programs for people who live just outside New Haven (e.g. Hamden Rental Assistance, 11 Pine St, 203-562-5129, Hamden renters only)? Only works if the chatbot asks for the person's town.
