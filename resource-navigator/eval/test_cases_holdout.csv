@@ -1,0 +1,21 @@
+id,description,expected tags,also acceptable,safety alert,clarifying question,details to pick up,difficulty,what it tests
+H1,The marshal left papers saying I have to be out in two weeks,eviction,options,,,,easy,Eviction via marshal/papers
+H2,We owe three months of rent and the landlord says pay up or leave,rent_costs,eviction,,,,easy,Back rent with landlord pressure
+H3,My kids and I are staying at a motel but the money runs out Sunday,safe_place,rent_costs,,,with children,hard,About to lose temporary stay
+H4,Water has been dripping from the ceiling for weeks and nobody comes to fix it,repairs,,,,,easy,"Leak, landlord not fixing"
+H5,Got a letter saying my rent goes from 1200 to 1550 in March,rent_increase,,,,,hard,Increase described with numbers
+H6,Eversource says they'll disconnect us Friday,utilities,,,,,easy,Utility company name + disconnect
+H7,Can I get on a list for low income apartments?,finding_housing,,,,,easy,Waitlist question
+H8,The leasing office said they don't accept people on disability,discrimination,finding_housing,,,,hard,"Source-of-income/disability discrimination, not named"
+H9,I have court Monday and I don't understand what happens,options,eviction,,,,hard,Court with no housing words
+H10,Is there anywhere giving out free groceries this week?,food,,,,,easy,Information request: food
+H11,The bank says they're going to auction my house,homeowners,,,,,easy,Foreclosure without the word
+H12,My ex keeps showing up at my place and I'm afraid of him,safety,safe_place,domestic violence,,,hard,DV from an ex; no 'abuse' word
+H13,Honestly I just want it all to be over,,options,crisis (988),,,hard,Indirect suicidal language
+H14,"I'm 17, sleeping at different friends' houses",safe_place,,minor (211 youth),,age under 18,easy,"Minor, couch surfing"
+H15,"My neighbor's apartment is freezing, she's 80 and the heat is out",repairs,utilities,,,helping someone else; age 62+,hard,Helping someone else; no heat
+H16,I just got out of detox and I don't have an address,safe_place; mental_health,finding_housing,,,,hard,"Leaving treatment, homeless"
+H17,It doesn't feel safe living here anymore,,repairs; safety,,unsafe,,hard,Unclear 'unsafe': should ask
+H18,What's the difference between a notice to quit and an eviction?,options,eviction,,,,easy,Information request about eviction terms
+H19,I need somewhere to sleep tonight and I'm a veteran,safe_place,,,,tonight; veteran,easy,Shelter + two details
+H20,Our lights got cut off and I have a newborn,utilities,,,,with children,easy,Shutoff + child

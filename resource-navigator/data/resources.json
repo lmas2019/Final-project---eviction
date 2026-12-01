@@ -1,0 +1,2713 @@
+{
+  "built": "2026-12-01",
+  "source": "resource_review.xlsx",
+  "tags": {
+    "rent_costs": "Rent or move-in costs",
+    "eviction": "Eviction or landlord pressure",
+    "safe_place": "Safe place to stay",
+    "repairs": "Repairs or unsafe conditions",
+    "rent_increase": "Rent increase",
+    "utilities": "Utility bills or shutoff",
+    "finding_housing": "Finding housing",
+    "discrimination": "Housing discrimination",
+    "options": "Understanding my options",
+    "food": "Food and basic needs",
+    "homeowners": "Homeowners (foreclosure or buying)",
+    "safety": "Abuse or feeling unsafe",
+    "mental_health": "Mental health or substance use (only if the person mentions it)"
+  },
+  "resources": [
+    {
+      "id": "r1",
+      "row": 1,
+      "organization": "New Haven Legal Assistance Association (NHLAA)",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "eviction",
+        "repairs",
+        "options"
+      ],
+      "journey_phases": [
+        "Facing loss"
+      ],
+      "who_for": "Residents of its service area, subject to intake, case priorities and eligibility. Towns: Ansonia, Beacon Falls, Bethany, Branford, Cheshire, Derby, East Haven, Guilford, Hamden, Madison, Meriden (elderly clients only), Milford, New Haven, North Haven, North Branford, Orange, Oxford, Seymour, Shelton, Wallingford, West Haven, Woodbridge",
+      "what": "Legal help: eviction defense, disputes over losing a housing subsidy, other housing matters, and benefits-related legal help",
+      "how_to_reach": "203-946-4811; street address listed on website (no hours listed)",
+      "website": "https://nhlegal.org/",
+      "languages": "Not listed on website",
+      "service_area": "22 towns (see Who it's for); Meriden elderly clients only",
+      "limited_to": null,
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 3,
+        "capacity": 1,
+        "clear_next_step": 2,
+        "total": 6
+      },
+      "last_checked": "2026-11-27",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r2",
+      "row": 2,
+      "organization": "Statewide Legal Services of Connecticut (SLS)",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Referral / navigation",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "eviction",
+        "options"
+      ],
+      "journey_phases": [
+        "Facing loss"
+      ],
+      "who_for": null,
+      "what": null,
+      "how_to_reach": "800-453-3320 (direct hotline)",
+      "website": "https://slsct.org/contact-us/",
+      "languages": "Multiple: Spanish, Polish, Portuguese, Chinese, Arabic, Russian, Korean",
+      "service_area": "Statewide",
+      "limited_to": null,
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 3,
+        "capacity": 3,
+        "clear_next_step": 2,
+        "total": 8
+      },
+      "last_checked": "2026-11-27",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r3",
+      "row": 3,
+      "organization": "Connecticut Bar Foundation / EvictionHelpCT (Right to Counsel)",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "eviction"
+      ],
+      "journey_phases": [
+        "Facing loss"
+      ],
+      "who_for": "Eligible tenants facing eviction or loss of a housing subsidy. New Haven coverage limited to ZIPs 06511, 06513, 06515, 06519 (confirmed on site Nov 29, 2026). Eligibility may be stringent.",
+      "what": "Free legal representation (Right to Counsel) for eligible tenants, after online screening",
+      "how_to_reach": "Right to Counsel hotline: 1-800-559-1565 (listed on Statewide Legal Services site for people facing eviction or subsidy loss). Online screening form on website; if eligible for free representation, it directs you to call the hotline. Separate phone number listed for the Eviction Prevention Fund (EPF 2.0): 844-864-8328",
+      "website": "https://evictionhelpct.org/",
+      "languages": null,
+      "service_area": "New Haven ZIPs 06511, 06513, 06515, 06519; West Haven 06516 for subsidy cases; other covered towns. Hotline still gives advice where full representation is unavailable.",
+      "limited_to": null,
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 2,
+        "capacity": 2,
+        "clear_next_step": 3,
+        "total": 7
+      },
+      "last_checked": "2026-11-29",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r4",
+      "row": 4,
+      "organization": "Connecticut Fair Housing Center",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "discrimination",
+        "homeowners"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Recovering"
+      ],
+      "who_for": "People facing housing discrimination or access barriers (e.g. discriminatory denials, accommodation requests); homeowners seeking foreclosure help",
+      "what": "Legal advice through scheduled meetings; housing discrimination reporting; fair-housing education; foreclosure self-help/counseling connections",
+      "how_to_reach": "Phone: 860-247-4400; Email: info@ctfairhousing.org. Online forms on website: one to set up a meeting for legal advice, one to report housing discrimination.",
+      "website": "https://ctfairhousing.org/",
+      "languages": "Website in multiple languages; unclear whether services are offered in other languages",
+      "service_area": "Statewide (per directory)",
+      "limited_to": null,
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 3,
+        "capacity": 2,
+        "clear_next_step": 3,
+        "total": 8
+      },
+      "last_checked": "2026-11-29",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r5",
+      "row": 5,
+      "organization": "Yale Law School Housing Clinic",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "directory",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "eviction",
+        "repairs",
+        "discrimination",
+        "homeowners"
+      ],
+      "journey_phases": [
+        "Facing loss"
+      ],
+      "who_for": "Low- and moderate-income tenants and homeowners, in selected cases only (per directory)",
+      "what": "Legal representation by supervised law students in selected eviction, foreclosure, habitability and fair-housing cases; broader advocacy (per directory)",
+      "how_to_reach": null,
+      "website": "https://law.yale.edu/studying-law-yale/clinical-and-experiential-learning/our-clinics/housing-clinic",
+      "languages": "Not listed on website",
+      "service_area": null,
+      "limited_to": null,
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 1,
+        "capacity": 2,
+        "clear_next_step": 1,
+        "total": 4
+      },
+      "last_checked": "2026-11-29",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r6-1",
+      "row": 6,
+      "organization": "Community Action Agency of New Haven (CAANH)",
+      "program": "Energy assistance",
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "utilities"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "New Haven residents in a housing crisis; other agency programs cover neighboring towns. Passport Transitional Services: no income requirement, but must be a New Haven resident with a notice to quit, an eviction notice, or be unsheltered in New Haven",
+      "what": "Help paying heating and utility bills (CT Energy Assistance Program); online application.",
+      "how_to_reach": "Energy assistance line: 203-285-8018. Online application on the CAANH website.",
+      "website": "https://www.caanh.net/homelessness-support/",
+      "languages": null,
+      "service_area": "New Haven (Passport Transitional Services); some programs cover neighboring towns",
+      "limited_to": null,
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 3,
+        "capacity": 2,
+        "clear_next_step": 3,
+        "total": 8
+      },
+      "last_checked": "2026-11-29",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "score_inherited": true
+    },
+    {
+      "id": "r6-2",
+      "row": 6,
+      "organization": "Community Action Agency of New Haven (CAANH)",
+      "program": "Rental assistance and case management",
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "rent_costs",
+        "eviction",
+        "options"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "New Haven residents in a housing crisis; other agency programs cover neighboring towns. Passport Transitional Services: no income requirement, but must be a New Haven resident with a notice to quit, an eviction notice, or be unsheltered in New Haven",
+      "what": "Rental assistance through case management. Not a guaranteed rent payment.",
+      "how_to_reach": "Call 203-387-7700 for an in-person appointment, or submit the online case-management form.",
+      "website": "https://www.caanh.net/homelessness-support/",
+      "languages": null,
+      "service_area": "New Haven (Passport Transitional Services); some programs cover neighboring towns",
+      "limited_to": null,
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 3,
+        "capacity": 2,
+        "clear_next_step": 3,
+        "total": 8
+      },
+      "last_checked": "2026-11-29",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "score_inherited": true
+    },
+    {
+      "id": "r6-3",
+      "row": 6,
+      "organization": "Community Action Agency of New Haven (CAANH)",
+      "program": "Passport Transitional Services",
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "safe_place",
+        "rent_costs",
+        "eviction"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "New Haven residents with a notice to quit or an eviction notice, or who are unsheltered in New Haven. No income requirement.",
+      "what": "Respite, housing connections, and rent or deposit help.",
+      "how_to_reach": "Call CAANH: 203-387-7700.",
+      "website": "https://www.caanh.net/homelessness-support/",
+      "languages": null,
+      "service_area": "New Haven (Passport Transitional Services); some programs cover neighboring towns",
+      "limited_to": "New Haven residents with a notice to quit, an eviction notice, or no place to stay",
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 3,
+        "capacity": 2,
+        "clear_next_step": 3,
+        "total": 8
+      },
+      "last_checked": "2026-11-29",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "score_inherited": true
+    },
+    {
+      "id": "r7",
+      "row": 7,
+      "organization": "Columbus House",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "safe_place",
+        "finding_housing"
+      ],
+      "journey_phases": [
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": null,
+      "what": "Street & community outreach; crisis care & shelter; housing development; long-term support; income & employment; community partnerships (service areas listed on website)",
+      "how_to_reach": "Phone: 203-401-4400. General contact-us form on website (not an intake form). Directory says shelter/housing assessment goes through 211 (CAN).",
+      "website": "https://columbushouse.org/about",
+      "languages": null,
+      "service_area": null,
+      "limited_to": null,
+      "ages_label": "18+",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 1,
+        "capacity": 2,
+        "clear_next_step": 2,
+        "total": 5
+      },
+      "last_checked": "2026-11-29",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": 18,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r8",
+      "row": 8,
+      "organization": "New Reach (incl. Life Haven, Martha's Place)",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "safe_place",
+        "finding_housing",
+        "rent_costs"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "Families, individuals and youth; varies by program. Shelters: individual women and women with children. Supportive housing: people living with disabilities, including mental health diagnoses and chronic health conditions. Portsea Place: formerly homeless youth ages 18-24. Stable Families Program: families in Fairfield County (not New Haven).",
+      "what": "Diversion (help finding immediate alternatives to shelter, plus services or financial aid to secure housing); two emergency shelters in New Haven; supportive housing (long-term services and financial help; 239 units); rapid rehousing (short-term rental assistance plus support services); Project Longevity housing support (citywide collaboration with New Haven Police, Probation, Clifford Beers and others); Stable Families case management (Fairfield County)",
+      "how_to_reach": "Call 211: families seeking shelter start with 211 and are connected to New Reach staff",
+      "website": "https://www.newreach.org/whatwedo",
+      "languages": "Not listed on website",
+      "service_area": "New Haven (shelters, diversion); Stable Families Program is Fairfield County only",
+      "limited_to": "Shelters: women and women with children",
+      "ages_label": "Any (Portsea Place 18-24)",
+      "gender_label": "Varies by program",
+      "score": {
+        "direct_access": 1,
+        "capacity": 2,
+        "clear_next_step": 2,
+        "total": 5
+      },
+      "last_checked": "2026-11-29",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r9",
+      "row": 9,
+      "organization": "Christian Community Action (CCA) (incl. Hillside Family Shelter)",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "safe_place",
+        "finding_housing",
+        "food"
+      ],
+      "journey_phases": [
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "Families experiencing homelessness (per directory)",
+      "what": "Emergency family housing, including Hillside Family Shelter; case management and pathways toward stable housing; basic-needs support (per directory)",
+      "how_to_reach": "Call 211: CCA uses 211 as the starting point",
+      "website": "https://www.ccahelping.org/",
+      "languages": "Not listed on website",
+      "service_area": "New Haven (per directory)",
+      "limited_to": "Families with children",
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 1,
+        "capacity": 2,
+        "clear_next_step": 2,
+        "total": 5
+      },
+      "last_checked": "2026-11-29",
+      "eligibility": {
+        "household": "with_children",
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r10",
+      "row": 10,
+      "organization": "Liberty Community Services",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "rent_costs",
+        "eviction",
+        "safe_place",
+        "finding_housing",
+        "mental_health"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "People living with mental illness, addiction, or HIV/AIDS in Greater New Haven",
+      "what": "Next Step Resource Center (drop-in); Safe Haven drop-in services; other programs per directory: eviction prevention, limited rent/move-in and deposit help, case management, employment support, supportive housing",
+      "how_to_reach": "Phone 203-495-7600 for programs (number from directory). Next Step Resource Center: drop in; Mondays and Thursdays by appointment only. Safe Haven: drop in. Shelter/housing referrals: call 211.",
+      "website": "https://www.libertycs.org/",
+      "languages": null,
+      "service_area": "Greater New Haven (per directory)",
+      "limited_to": "People living with mental illness, addiction or HIV/AIDS",
+      "ages_label": "18+",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 3,
+        "capacity": 2,
+        "clear_next_step": 3,
+        "total": 8
+      },
+      "last_checked": "2026-11-29",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": 18,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r11",
+      "row": 11,
+      "organization": "Continuum of Care, Inc.",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "safe_place",
+        "mental_health"
+      ],
+      "journey_phases": [
+        "Immediate support"
+      ],
+      "who_for": "Adults needing emergency housing; directory describes adults with complex needs",
+      "what": "Emergency housing only (no other housing support options such as legal help). Per directory: clinical/peer support, benefits and housing coordination within the program",
+      "how_to_reach": "Call 211: emergency housing is accessed via 211",
+      "website": "https://continuumct.org/continuum-emergency-housing-program",
+      "languages": null,
+      "service_area": null,
+      "limited_to": "Adults with complex needs",
+      "ages_label": "18+",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 1,
+        "capacity": 2,
+        "clear_next_step": 2,
+        "total": 5
+      },
+      "last_checked": "2026-11-29",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": 18,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r12",
+      "row": 12,
+      "organization": "Youth Continuum",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "safe_place",
+        "finding_housing"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "Young people; age limits vary by program (per directory). Appears to require referral from the CT Department of Children and Families (DCF)",
+      "what": "Youth homelessness prevention; emergency and longer-term housing; navigation, clinical care, education/employment and basic-needs support (per directory)",
+      "how_to_reach": "Referral from CT Department of Children and Families (DCF) appears to be required",
+      "website": "https://youthcontinuum.org/",
+      "languages": null,
+      "service_area": null,
+      "limited_to": "Young people; needs a DCF referral",
+      "ages_label": "Youth (limits vary; verify)",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 1,
+        "capacity": 2,
+        "clear_next_step": null,
+        "total": null
+      },
+      "last_checked": "2026-11-29",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r13",
+      "row": 13,
+      "organization": "Downtown Evening Soup Kitchen (DESK)",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "food",
+        "options"
+      ],
+      "journey_phases": [
+        "Immediate support"
+      ],
+      "who_for": "People experiencing homelessness or economic insecurity in New Haven (per directory)",
+      "what": "Free meals; in-person drop-in resource center; per directory: connections to housing/shelter and income support, health and other service navigation. Not an overnight bed or rent money.",
+      "how_to_reach": "Phone 203-624-6426 (business hours) for information about free meals. Drop-in resource center: 266 State Street, New Haven. Drop-in hours: Sunday-Thursday 1:30-5:30 p.m.; Friday 1:30-4:30 p.m.; no Saturday hours listed.",
+      "website": "https://deskct.org/programs_and_services/",
+      "languages": null,
+      "service_area": "New Haven",
+      "limited_to": null,
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 3,
+        "capacity": 2,
+        "clear_next_step": 3,
+        "total": 8
+      },
+      "last_checked": "2026-11-29",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r14",
+      "row": 14,
+      "organization": "Fellowship Place",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "finding_housing",
+        "mental_health"
+      ],
+      "journey_phases": [
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "Individuals with mental health needs in New Haven",
+      "what": "Homeless services (per directory: daytime drop-in); permanent supportive housing; per directory: rehabilitation and employment support",
+      "how_to_reach": "Homeless services (referrals required): Manager, Homeless Services, 203-401-4227 x1243. Permanent Supportive Housing info: Supportive Housing Manager, 203-401-4227 x1242.",
+      "website": "https://fellowshipplace.org/",
+      "languages": null,
+      "service_area": "New Haven (per directory)",
+      "limited_to": "People with mental health needs",
+      "ages_label": "18+",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 2,
+        "capacity": 2,
+        "clear_next_step": 2,
+        "total": 6
+      },
+      "last_checked": "2026-11-29",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": 18,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r15-1",
+      "row": 15,
+      "organization": "The Connection",
+      "program": "Recovery House",
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "finding_housing",
+        "mental_health"
+      ],
+      "journey_phases": [
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "Low-income adults with substance use disorders who attend 12-step and outpatient/IOP treatment.",
+      "what": "Sober transitional living with case management.",
+      "how_to_reach": "Call the program manager for information or to make a referral: (203) 946-3081.",
+      "website": "https://www.theconnectioninc.org/housing/",
+      "languages": null,
+      "service_area": "Statewide organization; 8 programs serve New Haven (7 located in New Haven + HERO in Region 2). Others are in Middletown, Groton, New London, Bridgeport/Fairfield, Hartford.",
+      "limited_to": "Adults in substance use recovery",
+      "ages_label": "18+",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 1,
+        "capacity": 2,
+        "clear_next_step": 2,
+        "total": 5
+      },
+      "last_checked": "2026-11-29",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": 18,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "score_inherited": true
+    },
+    {
+      "id": "r15-2",
+      "row": 15,
+      "organization": "The Connection",
+      "program": "Supportive housing in New Haven",
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "finding_housing",
+        "mental_health"
+      ],
+      "journey_phases": [
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "Mostly adults with histories of chronic homelessness and mental health and/or substance use disorders; also people experiencing homelessness (outreach), low-income adults with substance use disorders (Recovery House), and young adults (statewide programs). See The Connection programs tab.",
+      "what": "Supportive housing with case management at Norton Court, Ondusky Center, Pendleton House, Ross Center and West Village; street outreach.",
+      "how_to_reach": "Referrals come only through 211 and the community-wide wait list: call 211 and ask for a CAN housing appointment.",
+      "website": "https://www.theconnectioninc.org/housing/",
+      "languages": null,
+      "service_area": "Statewide organization; 8 programs serve New Haven (7 located in New Haven + HERO in Region 2). Others are in Middletown, Groton, New London, Bridgeport/Fairfield, Hartford.",
+      "limited_to": "Most programs: adults with mental health and/or substance use needs",
+      "ages_label": "18+",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 1,
+        "capacity": 2,
+        "clear_next_step": 2,
+        "total": 5
+      },
+      "last_checked": "2026-11-29",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": 18,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "score_inherited": true
+    },
+    {
+      "id": "r15-3",
+      "row": 15,
+      "organization": "The Connection",
+      "program": "HERO (in-home support)",
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "directory",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "mental_health"
+      ],
+      "journey_phases": [
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "Mostly adults with histories of chronic homelessness and mental health and/or substance use disorders; also people experiencing homelessness (outreach), low-income adults with substance use disorders (Recovery House), and young adults (statewide programs). See The Connection programs tab.",
+      "what": "In-home case management and life skills to help people keep subsidized housing.",
+      "how_to_reach": "Referral through DMHAS Housing Services.",
+      "website": "https://www.theconnectioninc.org/housing/",
+      "languages": null,
+      "service_area": "Statewide organization; 8 programs serve New Haven (7 located in New Haven + HERO in Region 2). Others are in Middletown, Groton, New London, Bridgeport/Fairfield, Hartford.",
+      "limited_to": "Most programs: adults with mental health and/or substance use needs",
+      "ages_label": "18+",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 1,
+        "capacity": 2,
+        "clear_next_step": 2,
+        "total": 5
+      },
+      "last_checked": "2026-11-29",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": 18,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "score_inherited": true
+    },
+    {
+      "id": "r16",
+      "row": 16,
+      "organization": "BHcare: Umbrella Center / Hope Family Justice Center",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "safety",
+        "safe_place"
+      ],
+      "journey_phases": [
+        "Immediate support"
+      ],
+      "who_for": "Domestic violence survivors, including New Haven residents (per directory). Supportive housing: per BHcare housing page (referral via 211)",
+      "what": "24/7 domestic violence crisis hotline; safety planning, advocacy, specialist shelter/housing connections and legal/practical service coordination (per directory). Housing programs (see notes) do not clearly serve New Haven.",
+      "how_to_reach": "UCDVS 24/7 crisis hotline: (203) 736-9944 or (203) 789-8104; toll-free 1-888-774-2900. Appointments/office staff: (203) 780-2037, Mon-Fri 8:30 am-4:30 pm.",
+      "website": "https://bhcare.org/services/domestic-violence-victim-advocacy/hope-family-justice-center/",
+      "languages": null,
+      "service_area": "DV services: New Haven access point via Hope Family Justice Center (per directory). Housing programs: Lower Naugatuck Valley and Greater Shoreline (rent subsidies); statewide for DCF families (SHF); others not stated.",
+      "limited_to": "Domestic violence survivors",
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 3,
+        "capacity": 2,
+        "clear_next_step": 3,
+        "total": 8
+      },
+      "last_checked": "2026-11-29",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r18",
+      "row": 18,
+      "organization": "Leeway",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "finding_housing"
+      ],
+      "journey_phases": [
+        "Recovering"
+      ],
+      "who_for": "Adults and families living with HIV/AIDS in Greater New Haven; program-specific criteria (per directory)",
+      "what": "Permanent supportive housing, case management and specialized residential/health supports (per directory). Not an emergency shelter.",
+      "how_to_reach": "Apply through CT central intake, not Leeway's Admissions Office: (1) call 211, (2) request a Coordinated Access Network (CAN) housing appointment, (3) mention Leeway during the assessment.",
+      "website": "https://www.leeway.net/supportive-housing",
+      "languages": null,
+      "service_area": "Greater New Haven (per directory)",
+      "limited_to": "People living with HIV/AIDS",
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 1,
+        "capacity": 2,
+        "clear_next_step": 2,
+        "total": 5
+      },
+      "last_checked": "2026-11-29",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r19",
+      "row": 19,
+      "organization": "Agency on Aging of South Central CT (AOASCC)",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "options",
+        "repairs",
+        "food",
+        "utilities"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Recovering"
+      ],
+      "who_for": "Older adults, individuals with disabilities and caregivers in Greater New Haven (per directory); individual services have their own eligibility rules",
+      "what": "Counselors assess needs, connect people to benefit programs and community resources, and help apply. Services: insurance & benefits help; in-home services (older adults; individuals with disabilities); long-term planning; home modification & repair; meals; SNAP assistance; housekeeping & shopping; transportation; financial counseling & assistance; community resource info; volunteer services; elder abuse & fraud info",
+      "how_to_reach": "203-785-8533, option 4. Online contact form: https://www.aoascc.org/contact-form/",
+      "website": "https://www.aoascc.org/",
+      "languages": null,
+      "service_area": "South Central CT / Greater New Haven (per directory)",
+      "limited_to": "Older adults, people with disabilities, caregivers",
+      "ages_label": "60+ or disability (verify)",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 3,
+        "capacity": 2,
+        "clear_next_step": 3,
+        "total": 8
+      },
+      "last_checked": "2026-11-29",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r20",
+      "row": 20,
+      "organization": "IRIS: Integrated Refugee & Immigrant Services",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "finding_housing",
+        "options",
+        "food"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Recovering"
+      ],
+      "who_for": "Refugees and immigrants, subject to current program eligibility",
+      "what": "For individuals: housing support, food access, health & wellness, case management, legal support, job readiness programs, and translation of written documents",
+      "how_to_reach": "Client Help Line: 203-997-8490 (open to anyone). Food pantry: 75 Hamilton Street, New Haven. Education Center: 323 Temple Street, New Haven. Mix of remote services and satellite locations.",
+      "website": "https://irisct.org/",
+      "languages": "Multiple languages on website. Written-document translation offered to individuals; other translation/interpretation services are for organizations, not individuals.",
+      "service_area": "New Haven, Hartford, New London",
+      "limited_to": "Refugees and immigrants",
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 3,
+        "capacity": 2,
+        "clear_next_step": 3,
+        "total": 8
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r21",
+      "row": 21,
+      "organization": "Upon This Rock Ministries",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "safe_place",
+        "food",
+        "finding_housing"
+      ],
+      "journey_phases": [
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "Neighbors experiencing homelessness or hardship; shelter for men, women and families. Warming center is co-ed.",
+      "what": "Warming center (seasonal); safe shelter; daily hot meals; hygiene & basic essentials (showers, toiletries, clothing); mental health & recovery support (referrals, case management, trauma-informed care); family & youth services (emergency housing, emotional support); faith-based care; housing placement (transitional and permanent housing navigation); community resources (employment, legal aid, benefits enrollment, mentorship)",
+      "how_to_reach": "Help line and Warming Center: 203-535-0407. Warming Center at 645 Grand Ave., New Haven: walk in, first come first served, adults 18+, 7pm-7am, Nov 22, 2026 to Apr 15, 2027 (see Warming centers tab). Shelter placement starts with 211.",
+      "website": "https://www.utroutreach.com/",
+      "languages": null,
+      "service_area": "New Haven",
+      "limited_to": null,
+      "ages_label": "Warming center: 18+ per CAN flyer; families should call to confirm whether children are allowed",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 3,
+        "capacity": 2,
+        "clear_next_step": 3,
+        "total": 8
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r22",
+      "row": 22,
+      "organization": "The 180 Center",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "safe_place",
+        "food",
+        "mental_health"
+      ],
+      "journey_phases": [
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "People experiencing hunger or needing daytime support; sober housing for people going through recovery treatment",
+      "what": "Breakfast and lunch served (food insecurity services); daytime refuge and recovery support (per directory); sober housing for people in treatment (separate program; may have costs/conditions per directory); seasonal overnight warming center (7pm-7am, Nov 15, 2026 to Apr 15, 2027); Sunday prayer and church service",
+      "how_to_reach": "Ministry: 203-909-9194. Sober housing: 475-238-4142. Warming center: 475-238-1627 (see Warming centers tab). Location: 438 East Street, New Haven, CT 06513. Online message form on website. Day hours: Mon-Fri 8am-2pm (breakfast & lunch); Sat 9am-2pm (breakfast & lunch); Sun prayer 9:45-10am, church service 10am-12pm, breakfast served.",
+      "website": "https://the180center.org/",
+      "languages": null,
+      "service_area": "New Haven",
+      "limited_to": "Sober housing: people in recovery treatment",
+      "ages_label": "Warming center: 18+ per CAN flyer; families should call to confirm whether children are allowed",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 3,
+        "capacity": 2,
+        "clear_next_step": 3,
+        "total": 8
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r23",
+      "row": 23,
+      "organization": "Salvation Army New Haven Citadel",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "utilities",
+        "food"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Immediate support"
+      ],
+      "who_for": "New Haven residents needing help; eligibility requirements may apply to individual services (contact them first). Includes family, youth and senior services.",
+      "what": "Utility assistance; food pantries; adult program services; family services; youth services; senior services; holiday giving; disaster relief; worship services. No verified New Haven rent assistance (per directory).",
+      "how_to_reach": "Phone: (203) 624-9891. Address: 450 George Street, New Haven, CT 06534 (as listed). Hours: Mon-Fri 9:00 am-3:30 pm.",
+      "website": "https://www.salvationarmyusa.org/ct/new-haven/george-st-corps/contact-us/",
+      "languages": null,
+      "service_area": "New Haven",
+      "limited_to": null,
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 3,
+        "capacity": 2,
+        "clear_next_step": 3,
+        "total": 8
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r25-1",
+      "row": 25,
+      "organization": "Cornell Scott-Hill Health Center",
+      "program": "Therapeutic Living (149 Minor St)",
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "safe_place",
+        "mental_health"
+      ],
+      "journey_phases": [
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "Anyone (per site FAQ). Homeless-specific Street Medicine for people experiencing homelessness in Greater New Haven and Lower Naugatuck Valley, regardless of insurance. Recovery housing for people in addiction recovery.",
+      "what": "40-bed therapeutic shelter for men and 12-bed recovery house for women, for people in recovery.",
+      "how_to_reach": "Screening form on the Cornell Scott website; call 203-503-3350.",
+      "website": "https://www.cornellscott.org/",
+      "languages": null,
+      "service_area": "New Haven, West Haven, Ansonia; Street Medicine covers Greater New Haven and Lower Naugatuck Valley",
+      "limited_to": "People in addiction recovery. Shelter: men. Recovery house: women.",
+      "ages_label": "18+",
+      "gender_label": "Varies by program",
+      "score": {
+        "direct_access": 3,
+        "capacity": 2,
+        "clear_next_step": 3,
+        "total": 8
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": 18,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "score_inherited": true
+    },
+    {
+      "id": "r25-2",
+      "row": 25,
+      "organization": "Cornell Scott-Hill Health Center",
+      "program": "Street Medicine",
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "mental_health"
+      ],
+      "journey_phases": [
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "Anyone (per site FAQ). Homeless-specific Street Medicine for people experiencing homelessness in Greater New Haven and Lower Naugatuck Valley, regardless of insurance. Recovery housing for people in addiction recovery.",
+      "what": "Health care for people experiencing homelessness, regardless of insurance. Helps with vital documents and supports people once 211 assigns a housing case manager. Does not provide housing.",
+      "how_to_reach": "Clinic: 266 State St, 3rd Floor, Wed & Fri 1:30-4:30 pm. Call 203-503-3000.",
+      "website": "https://www.cornellscott.org/",
+      "languages": null,
+      "service_area": "New Haven, West Haven, Ansonia; Street Medicine covers Greater New Haven and Lower Naugatuck Valley",
+      "limited_to": "People experiencing homelessness",
+      "ages_label": "18+",
+      "gender_label": "Varies by program",
+      "score": {
+        "direct_access": 3,
+        "capacity": 2,
+        "clear_next_step": 3,
+        "total": 8
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": 18,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "score_inherited": true
+    },
+    {
+      "id": "r25-3",
+      "row": 25,
+      "organization": "Cornell Scott-Hill Health Center",
+      "program": "Addiction and mental health treatment",
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "mental_health"
+      ],
+      "journey_phases": [
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "Anyone (per site FAQ). Homeless-specific Street Medicine for people experiencing homelessness in Greater New Haven and Lower Naugatuck Valley, regardless of insurance. Recovery housing for people in addiction recovery.",
+      "what": "24/7 inpatient detox (232 Cedar St), walk-in methadone with same-day appointments, Suboxone/Vivitrol, outpatient therapy. Sliding fee for uninsured; accepts Medicaid/HUSKY.",
+      "how_to_reach": "Detox and methadone: 203-503-3300 (detox 24/7). Outpatient and walk-in appointments at 149 Minor St: 203-503-3350.",
+      "website": "https://www.cornellscott.org/",
+      "languages": null,
+      "service_area": "New Haven, West Haven, Ansonia; Street Medicine covers Greater New Haven and Lower Naugatuck Valley",
+      "limited_to": "Therapeutic shelter: men; recovery house: women in addiction recovery",
+      "ages_label": "18+",
+      "gender_label": "Varies by program",
+      "score": {
+        "direct_access": 3,
+        "capacity": 2,
+        "clear_next_step": 3,
+        "total": 8
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": 18,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "score_inherited": true
+    },
+    {
+      "id": "r26",
+      "row": 26,
+      "organization": "NeighborWorks New Horizons (NWNH)",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "finding_housing"
+      ],
+      "journey_phases": [
+        "Recovering"
+      ],
+      "who_for": "Best for people who have a short-term housing solution in place and are planning ahead for future rental or homeownership readiness. Ready to Rent: potential renters, incl. those with credit problems, past evictions, criminal history or first-time renters. Homebuyer class: NWNH residents and the general public.",
+      "what": "Develops and manages quality, affordable homes. Ready to Rent: 6.5-hour renter-readiness course (spending plan, tenant/landlord rights, disputing credit report items; can increase rental scores). First-time homebuyer class: CHFA-approved, 6+ hours, in person or virtual, about every 6 weeks.",
+      "how_to_reach": "Main: (203) 562-4514 or (203) 507-2389; info@nwnh.net; 235 Grand Avenue, New Haven, CT 06513. Rentals: call the property manager for a property with vacancies; application PDF on applicants page or apply online per property; $40 fee first adult, $25 each additional adult. Ready to Rent and homebuyer class: 203-562-4514 x124 (program staff) or web form; class dates at neighborworksnewhorizons.com/events/",
+      "website": "https://www.neighborworksnewhorizons.com/applicants/",
+      "languages": "Spanish-language applicants page available (EN ESPANOL link); no other languages mentioned",
+      "service_area": "Properties across CT; currently accepting applications only in Waterbury, Pawcatuck and Clinton (not New Haven)",
+      "limited_to": "Best for people planning ahead",
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 3,
+        "capacity": 1,
+        "clear_next_step": 3,
+        "total": 7
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r27",
+      "row": 27,
+      "organization": "HOME INC",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "finding_housing"
+      ],
+      "journey_phases": [
+        "Recovering"
+      ],
+      "who_for": "Best for people planning ahead for affordable housing (similar to NeighborWorks). Some properties restricted (e.g. Whalley Terrace: age 62+). Mobility counseling: rental subsidy holders. Relocation counseling: tenants displaced by government-funded development.",
+      "what": "Manages 8 affordable housing developments in 4 CT communities (New Haven region, Ansonia/Derby, Middletown): Whalley Terrace, Cedar Hill Apartments, HOME Ansonia/Derby, HOME Middletown, Blake Street Homes, Val Macri, HOPE Middletown, Sherman Manor. Mobility counseling (helping subsidy holders rent anywhere in the region; ~450 families planned 2024-2028) and relocation counseling.",
+      "how_to_reach": "Phone: 203-562-4663 (also listed as 24-hour number). Email: info@homeinc-ct.org. Contact form on website. Address: 560 Whalley Avenue, New Haven, CT 06511. Hours not listed.",
+      "website": "https://www.homeinc-ct.org/",
+      "languages": "Spanish (\"Se habla Espanol\")",
+      "service_area": "South Central CT / New Haven region; properties in New Haven area, Ansonia, Derby, Middletown",
+      "limited_to": "Best for people planning ahead",
+      "ages_label": "Any (Whalley Terrace 62+)",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 3,
+        "capacity": 2,
+        "clear_next_step": 2,
+        "total": 7
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r28",
+      "row": 28,
+      "organization": "Neighborhood Housing Services / New Haven HomeOwnership Center",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "homeowners"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Recovering"
+      ],
+      "who_for": "People recovering from housing instability who hope to buy a home; prospective and current homeowners. No eligibility or income limits stated for classes.",
+      "what": "Homebuyer education: 8-hour class covering every step from becoming mortgage-ready to closing, with loan officers, home inspectors, realtors and attorneys. Online; Saturdays 9am-3pm or a two-evening Tue+Wed option (5:30-8:30pm). Spanish version (Educacion Para Compradores de Vivienda) also offered. Other classes: Financial Fitness, Mortgage Assistance Seminar for struggling homeowners (date TBD), landlord classes, home maintenance.",
+      "how_to_reach": "Class sign-up: email (staff email on website) (class pages link to this; no online form). Main: (203) 562-0598, admin@nhsofnewhaven.org, 333 Sherman Avenue, New Haven, CT 06511. Directory also lists 203-777-6925 for the HomeOwnership Center (per CHFA). Class schedule: https://nhsofnewhaven.org/get-involved/classes/",
+      "website": "https://nhsofnewhaven.org/about/about-us/",
+      "languages": "English and Spanish (Spanish homebuyer class; landlord class offered in both)",
+      "service_area": "New Haven (classes online)",
+      "limited_to": null,
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 3,
+        "capacity": 2,
+        "clear_next_step": 3,
+        "total": 8
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r29",
+      "row": 29,
+      "organization": "Habitat for Humanity of Greater New Haven",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "applications_closed",
+      "status_note": "Homeownership applications are closed right now (checked Nov 30, 2026). Habitat is still operating: join their email list to hear when applications reopen.",
+      "tags": [
+        "homeowners",
+        "finding_housing"
+      ],
+      "journey_phases": [
+        "Recovering"
+      ],
+      "who_for": "Households with (1) a housing need (e.g. paying over 33% of income on rent; unsafe, unmaintained, overcrowded or temporary housing; receiving government housing assistance), (2) willingness to partner (classes + sweat equity), (3) ability to pay an affordable mortgage. Must have lived or worked in the service area for 12+ consecutive months. Gross income range: $56,184 minimum (1-4 people) up to $63,700 (1 person) - $120,100 (8 people); full table on site. Veterans encouraged to apply.",
+      "what": "Affordable homeownership program: homebuyer education classes and sweat equity hours, then a random draw among qualified households when homes become available, followed by a mortgage application. ReStore (Wallingford) SELLS new and used furniture, appliances and household items; not free.",
+      "how_to_reach": "Applications CLOSED as of Nov 30, 2026; join the email list on https://habitatgnh.org/homeownership/ to be notified. Office: (203) 785-0794, info@habitatgnh.org, 37 Union Street, New Haven, CT 06511.",
+      "website": "https://habitatgnh.org/",
+      "languages": null,
+      "service_area": "Ansonia, Bethany, Branford, Cheshire, Clinton, Derby, East Haven, Guilford, Hamden, Killingworth, Madison, Meriden, Milford, New Haven, North Branford, North Haven, Orange, Seymour, Wallingford, West Haven, Woodbridge",
+      "limited_to": "Income and residency requirements",
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 2,
+        "capacity": 1,
+        "clear_next_step": 2,
+        "total": 5
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r30",
+      "row": 30,
+      "organization": "Connecticut Tenants Union",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Information / self-help",
+      "show_in": "directory",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "eviction",
+        "repairs",
+        "options"
+      ],
+      "journey_phases": [
+        "Facing loss"
+      ],
+      "who_for": null,
+      "what": null,
+      "how_to_reach": null,
+      "website": "https://www.cttenantsunion.org/",
+      "languages": null,
+      "service_area": null,
+      "limited_to": null,
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": null,
+        "capacity": null,
+        "clear_next_step": null,
+        "total": null
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r31",
+      "row": 31,
+      "organization": "City of New Haven: Office of Housing & Homelessness Services",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Referral / navigation",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "safe_place",
+        "options"
+      ],
+      "journey_phases": [
+        "Immediate support"
+      ],
+      "who_for": "New Haven residents looking for housing and homelessness support",
+      "what": "Mainly helps people find support: directs individuals to call 211 for shelter placement and lists shelters and warming centers. Per directory: coordinates and funds shelter, outreach, prevention and rehousing partners.",
+      "how_to_reach": "No dedicated phone number found. Shelter placement: call 211. Shelters and warming centers: https://www.newhavenct.gov/government/departments-divisions/office-of-housing-homelessness-services/shelters",
+      "website": "https://www.newhavenct.gov/government/departments-divisions/office-of-housing-homelessness-services",
+      "languages": null,
+      "service_area": "New Haven",
+      "limited_to": null,
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 1,
+        "capacity": 3,
+        "clear_next_step": 2,
+        "total": 6
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r32",
+      "row": 32,
+      "organization": "City of New Haven: Fair Rent Commission",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "rent_increase"
+      ],
+      "journey_phases": [
+        "Facing loss"
+      ],
+      "who_for": "New Haven tenants facing excessive rent charges (e.g. a rent increase)",
+      "what": "Handles complaints and hearings about excessive rent charges (per directory). Not tenant counsel, a housing court or a cash fund.",
+      "how_to_reach": "Phone (203) 946-4930 to learn more. File a complaint online: https://www.newhavenct.gov/government/departments-divisions/fair-rent-commission/filing-a-complaint. In person: walk-in hours Tue & Thu 10am-12pm at 165 Church Street, 1st Floor, Room 102, New Haven, CT 06510.",
+      "website": "https://www.newhavenct.gov/government/departments-divisions/fair-rent-commission",
+      "languages": null,
+      "service_area": "New Haven",
+      "limited_to": "New Haven tenants",
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 3,
+        "capacity": 2,
+        "clear_next_step": 3,
+        "total": 8
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r33",
+      "row": 33,
+      "organization": "City of New Haven: Livable City Initiative (LCI)",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "repairs"
+      ],
+      "journey_phases": [
+        "Facing loss"
+      ],
+      "who_for": "New Haven tenants dealing with unsafe housing conditions or repairs a landlord will not make",
+      "what": "Housing-code complaints and inspections; anti-blight enforcement; landlord licensing (per directory)",
+      "how_to_reach": null,
+      "website": "https://www.newhavenct.gov/government/departments-divisions/livable-city-initiative",
+      "languages": null,
+      "service_area": "New Haven",
+      "limited_to": "New Haven tenants",
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": null,
+        "capacity": null,
+        "clear_next_step": null,
+        "total": null
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r34",
+      "row": 34,
+      "organization": "Elm City Communities / Housing Authority of New Haven",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "applications_closed",
+      "status_note": "The Section 8 (Housing Choice Voucher) waiting list is closed right now (since May 1, 2026). Elm City Communities is still operating; call to ask about the public housing waiting list.",
+      "tags": [
+        "finding_housing"
+      ],
+      "journey_phases": [
+        "Recovering"
+      ],
+      "who_for": "Low-income individuals and families (HUD limits: low income 80%, very low income 50% of area median; HCV very-low-income limits as of Apr 1, 2026 range from $43,600 for 1 person to $82,200 for 8). Requires a U.S. citizen or eligible immigrant in the household, SSN, criminal background screening; HCV has a work/program participation requirement.",
+      "what": "Public/affordable housing and Housing Choice Vouchers (Section 8); resident services for current residents (per directory and site menu)",
+      "how_to_reach": "Main: 203-498-8800 (TDD 711), Mon-Fri 8am-5pm. 360 Orange Street, New Haven, CT 06511. Section 8 waitlist questions: hcvinquiries@elmcitycommunities.org. When open: preliminary applications online only via the Applicant Portal (email required; computers at New Haven Public Library branches or ECC office kiosk); paper HCV application in English and Spanish. How to apply: https://elmcitycommunities.org/how-to-apply/",
+      "website": "https://elmcitycommunities.org/faqs/",
+      "languages": "English and Spanish (applications, notices, FAQ)",
+      "service_area": "New Haven",
+      "limited_to": "Low-income households (income limits)",
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 2,
+        "capacity": 1,
+        "clear_next_step": 2,
+        "total": 5
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r35-1",
+      "row": 35,
+      "organization": "Connecticut Department of Housing (DOH)",
+      "program": "Security Deposit Guarantee",
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "rent_costs",
+        "finding_housing"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "People documented as chronically homeless or leaving shelter; Section 8 Mobility participants; low-income families in hardship.",
+      "what": "A written guarantee to a landlord for up to 2 months' rent as a security deposit. Not cash.",
+      "how_to_reach": "You can't apply directly: ask for a referral from the Coordinated Access Network by calling 211.",
+      "website": "https://portal.ct.gov/doh/rental-support",
+      "languages": "Site translation menu in many languages (incl. Spanish, Arabic, Chinese, Haitian Creole, Portuguese); service languages not stated",
+      "service_area": "Statewide",
+      "limited_to": null,
+      "ages_label": "Any (renter's rebate 65+ or disability)",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 1,
+        "capacity": 1,
+        "clear_next_step": 2,
+        "total": 4
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "score_inherited": true
+    },
+    {
+      "id": "r35-2",
+      "row": 35,
+      "organization": "Connecticut Department of Housing (DOH)",
+      "program": "Rental Assistance Program (RAP)",
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "applications_closed",
+      "status_note": "The waiting list is closed right now (checked Nov 30, 2026). The program still exists; sign up for alerts to hear when it reopens.",
+      "tags": [
+        "finding_housing"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "Varies by program: low-income families, seniors, people with disabilities; people leaving homelessness or shelter (deposit guarantee). See CT DOH programs tab.",
+      "what": "Monthly state rent subsidy paid to the landlord.",
+      "how_to_reach": "Sign up for alerts when any CT waiting list opens: https://www.cthcvp.org/notifications",
+      "website": "https://portal.ct.gov/doh/rental-support",
+      "languages": "Site translation menu in many languages (incl. Spanish, Arabic, Chinese, Haitian Creole, Portuguese); service languages not stated",
+      "service_area": "Statewide",
+      "limited_to": null,
+      "ages_label": "Any (renter's rebate 65+ or disability)",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 1,
+        "capacity": 1,
+        "clear_next_step": 2,
+        "total": 4
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "score_inherited": true
+    },
+    {
+      "id": "r35-3",
+      "row": 35,
+      "organization": "Connecticut Department of Housing (DOH)",
+      "program": "State Section 8 (Housing Choice Voucher)",
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "applications_closed",
+      "status_note": "The waiting list is closed right now (checked Nov 30, 2026). The program still exists; sign up for alerts to hear when it reopens.",
+      "tags": [
+        "finding_housing"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "Varies by program: low-income families, seniors, people with disabilities; people leaving homelessness or shelter (deposit guarantee). See CT DOH programs tab.",
+      "what": "Federal rent subsidy paid to the landlord; tenant pays at most 30% of income.",
+      "how_to_reach": "Sign up for alerts when any CT Section 8 list opens: https://www.cthcvp.org/notifications",
+      "website": "https://portal.ct.gov/doh/rental-support",
+      "languages": "Site translation menu in many languages (incl. Spanish, Arabic, Chinese, Haitian Creole, Portuguese); service languages not stated",
+      "service_area": "Statewide",
+      "limited_to": null,
+      "ages_label": "Any (renter's rebate 65+ or disability)",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 1,
+        "capacity": 1,
+        "clear_next_step": 2,
+        "total": 4
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "score_inherited": true
+    },
+    {
+      "id": "r35-4",
+      "row": 35,
+      "organization": "Connecticut Department of Housing (DOH)",
+      "program": "CT811 supportive housing",
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "finding_housing"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "Varies by program: low-income families, seniors, people with disabilities; people leaving homelessness or shelter (deposit guarantee). See CT DOH programs tab.",
+      "what": "Supportive housing for adults with disabilities.",
+      "how_to_reach": "Referral from DSS, DMHAS or the Coordinated Access Network (call 211).",
+      "website": "https://portal.ct.gov/doh/rental-support",
+      "languages": "Site translation menu in many languages (incl. Spanish, Arabic, Chinese, Haitian Creole, Portuguese); service languages not stated",
+      "service_area": "Statewide",
+      "limited_to": "Adults 18-62 with disabilities",
+      "ages_label": "Any (renter's rebate 65+ or disability)",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 1,
+        "capacity": 1,
+        "clear_next_step": 2,
+        "total": 4
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": 18,
+        "max_age": 62,
+        "veterans_only": false
+      },
+      "score_inherited": true
+    },
+    {
+      "id": "r35-5",
+      "row": 35,
+      "organization": "Connecticut Department of Housing (DOH)",
+      "program": "Recovery Housing Program",
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "mental_health"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "Varies by program: low-income families, seniors, people with disabilities; people leaving homelessness or shelter (deposit guarantee). See CT DOH programs tab.",
+      "what": "Recovery housing beds.",
+      "how_to_reach": "Your treatment provider requests the bed.",
+      "website": "https://portal.ct.gov/doh/rental-support",
+      "languages": "Site translation menu in many languages (incl. Spanish, Arabic, Chinese, Haitian Creole, Portuguese); service languages not stated",
+      "service_area": "Statewide",
+      "limited_to": "People in substance use treatment",
+      "ages_label": "Any (renter's rebate 65+ or disability)",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 1,
+        "capacity": 1,
+        "clear_next_step": 2,
+        "total": 4
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "score_inherited": true
+    },
+    {
+      "id": "r35-6",
+      "row": 35,
+      "organization": "Connecticut Department of Housing (DOH)",
+      "program": "HIV/AIDS housing",
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "directory",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "finding_housing"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "Varies by program: low-income families, seniors, people with disabilities; people leaving homelessness or shelter (deposit guarantee). See CT DOH programs tab.",
+      "what": "Grants for individual apartments.",
+      "how_to_reach": "Contact DOH program staff: 860-270-8081.",
+      "website": "https://portal.ct.gov/doh/rental-support",
+      "languages": "Site translation menu in many languages (incl. Spanish, Arabic, Chinese, Haitian Creole, Portuguese); service languages not stated",
+      "service_area": "Statewide",
+      "limited_to": "People living with HIV/AIDS",
+      "ages_label": "Any (renter's rebate 65+ or disability)",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 1,
+        "capacity": 1,
+        "clear_next_step": 2,
+        "total": 4
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "score_inherited": true
+    },
+    {
+      "id": "r35-7",
+      "row": 35,
+      "organization": "Connecticut Department of Housing (DOH)",
+      "program": "Renter's rebate",
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "rent_costs"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "Varies by program: low-income families, seniors, people with disabilities; people leaving homelessness or shelter (deposit guarantee). See CT DOH programs tab.",
+      "what": "Yearly partial reimbursement for renters.",
+      "how_to_reach": "See the OPM renters' rebate page: https://portal.ct.gov/opm/igpp/grants/tax-relief-grants/renters--rebate-for-elderly-disabled-renters-tax-relief-program",
+      "website": "https://portal.ct.gov/doh/rental-support",
+      "languages": "Site translation menu in many languages (incl. Spanish, Arabic, Chinese, Haitian Creole, Portuguese); service languages not stated",
+      "service_area": "Statewide",
+      "limited_to": "Renters 65+, or 18+ with a permanent disability",
+      "ages_label": "Any (renter's rebate 65+ or disability)",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 1,
+        "capacity": 1,
+        "clear_next_step": 2,
+        "total": 4
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "score_inherited": true
+    },
+    {
+      "id": "r36",
+      "row": 36,
+      "organization": "Connecticut Department of Social Services (DSS)",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Referral / navigation",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "utilities",
+        "food"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Recovering"
+      ],
+      "who_for": "CT residents who meet each benefit program's criteria",
+      "what": "Points people to benefits and supports such as the CT Energy Assistance Program (heating/utility help, run with community action agencies like CAANH), plus health, food and cash benefits (per directory). Not a general rent grant.",
+      "how_to_reach": null,
+      "website": "https://portal.ct.gov/dss",
+      "languages": null,
+      "service_area": "Statewide",
+      "limited_to": null,
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": null,
+        "capacity": 3,
+        "clear_next_step": 2,
+        "total": null
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r37",
+      "row": 37,
+      "organization": "DMHAS / Connecticut Mental Health Center (CMHC)",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "mental_health"
+      ],
+      "journey_phases": [
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "Eligible adults with mental health and/or substance use needs (per directory)",
+      "what": null,
+      "how_to_reach": "DMHAS: 860-418-6957. CMHC 4th Floor Inpatient (New Haven): 203-974-7414. Bed and walk-in availability: https://www.ctmentalhealthservices.com/ (call the program to start admission). Crisis: 988.",
+      "website": "https://www.ctmentalhealthservices.com/",
+      "languages": null,
+      "service_area": null,
+      "limited_to": "Adults with mental health and/or substance use needs",
+      "ages_label": "18+",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 2,
+        "capacity": 1,
+        "clear_next_step": 2,
+        "total": 5
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": 18,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r38",
+      "row": 38,
+      "organization": "CT Commission on Human Rights and Opportunities (CHRO)",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": false,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "discrimination"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Recovering"
+      ],
+      "who_for": "People statewide, including New Haven, who believe they faced housing discrimination (per directory)",
+      "what": "State agency that investigates and enforces housing-discrimination complaints (per directory). Not emergency housing or eviction counsel.",
+      "how_to_reach": null,
+      "website": "https://portal.ct.gov/chro/complaint-process/fair-housing/if-you-feel-you-have-been-treated-unfairly",
+      "languages": null,
+      "service_area": "Statewide",
+      "limited_to": null,
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": null,
+        "capacity": null,
+        "clear_next_step": null,
+        "total": null
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r39",
+      "row": 39,
+      "organization": "Connecticut Housing Finance Authority (CHFA)",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Referral / navigation",
+      "show_in": "chatbot",
+      "verified": false,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "homeowners"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Recovering"
+      ],
+      "who_for": "Homeowners and homebuyers (per directory)",
+      "what": "Foreclosure-prevention counseling network (approved counseling agencies) and mortgage-assistance information; homeownership resources (per directory). Mortgage help, not tenant rent help.",
+      "how_to_reach": null,
+      "website": "https://www.chfa.org/homeowners/foreclosure-prevention-counseling/",
+      "languages": null,
+      "service_area": "Statewide",
+      "limited_to": "Homeowners and homebuyers",
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": null,
+        "capacity": null,
+        "clear_next_step": null,
+        "total": null
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r40",
+      "row": 40,
+      "organization": "VA Connecticut Healthcare System (homeless-veteran care)",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": false,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "safe_place",
+        "rent_costs",
+        "eviction",
+        "finding_housing",
+        "utilities"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "Veterans (and families) experiencing or at risk of homelessness; program-specific eligibility",
+      "what": "Homeless-veteran care coordination; temporary/permanent housing connections, prevention support, benefits/employment and clinical care (per directory). SSVF: eviction prevention and rent/utility help (per 211).",
+      "how_to_reach": "Supportive Services for Veteran Families (SSVF) via National Call Center for Homeless Veterans: 877-424-3838, 24/7 (listed on 211). VA Connecticut homeless-veteran care: https://www.va.gov/connecticut-health-care/health-services/homeless-veteran-care/",
+      "website": "https://www.va.gov/connecticut-health-care/health-services/homeless-veteran-care/",
+      "languages": null,
+      "service_area": "Statewide (VA Connecticut; West Haven campus serves New Haven)",
+      "limited_to": "Veterans and their families",
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": null,
+        "capacity": null,
+        "clear_next_step": null,
+        "total": null
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": true
+      }
+    },
+    {
+      "id": "r41",
+      "row": 41,
+      "organization": "New Haven Public Schools: McKinney-Vento support",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": false,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "safe_place",
+        "finding_housing"
+      ],
+      "journey_phases": [
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "School-age children and youth experiencing homelessness, including some doubled-up situations (per directory)",
+      "what": "Educational continuity, enrollment and transportation support for students experiencing homelessness (per directory)",
+      "how_to_reach": "Ask the school or district for its homeless (McKinney-Vento) liaison",
+      "website": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5621/Nhps/485b2338-4ec4-48db-aad1-c389801db7e5/Click_here_for_English.pdf?disposition=inline",
+      "languages": null,
+      "service_area": "New Haven Public Schools",
+      "limited_to": "Students experiencing homelessness",
+      "ages_label": "School-age children",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": null,
+        "capacity": null,
+        "clear_next_step": null,
+        "total": null
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": "with_children",
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r42",
+      "row": 42,
+      "organization": "United Way of Connecticut / 211",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Referral / navigation",
+      "show_in": "chatbot",
+      "verified": false,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "safe_place",
+        "rent_costs",
+        "eviction",
+        "utilities",
+        "finding_housing",
+        "options",
+        "food"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "Anyone in Connecticut, including New Haven; especially people at risk of losing their home with nowhere to stay",
+      "what": "Statewide information and referral line. Front door for shelter and housing crisis help: option 3 connects to a Housing Crisis Specialist who does the Coordinated Access Network (CAN) assessment, tries diversion (options to avoid shelter), and refers to shelter, rehousing, utility and other help. Not a shelter operator and not a source of payments.",
+      "how_to_reach": "Dial 211; option 3 for Housing Crisis Specialist, Mon-Fri 8:30am-4pm ET (per DOH). TTY: 1-800-671-0737. Online: https://www.211ct.org/topic_pages/housing. Searchable resource database on 211ct.org.",
+      "website": "https://www.211ct.org/topic_pages/housing",
+      "languages": null,
+      "service_area": "Statewide",
+      "limited_to": null,
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 3,
+        "capacity": 3,
+        "clear_next_step": 2,
+        "total": 8
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r43",
+      "row": 43,
+      "organization": "United Way of Greater New Haven / Coordinated Access Network (CAN)",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Referral / navigation",
+      "show_in": "directory",
+      "verified": false,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "safe_place",
+        "finding_housing"
+      ],
+      "journey_phases": [
+        "Immediate support",
+        "Recovering"
+      ],
+      "who_for": "New Haven-area households in a housing crisis",
+      "what": "Greater New Haven Coordinated Access Network (CAN): the multiagency network that handles housing-crisis assessments, diversion and placement into shelter and housing programs. United Way of Greater New Haven coordinates it and publishes CAN resources, including the walk-in warming center list.",
+      "how_to_reach": "Reached through 211 (CAN housing appointment). CAN resources and warming center updates: https://uwgnh.org/can-resources. Stable housing resources: https://www.uwgnh.org/stable-housing-resources",
+      "website": "https://www.uwgnh.org/stable-housing-resources",
+      "languages": null,
+      "service_area": "Greater New Haven",
+      "limited_to": null,
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": 1,
+        "capacity": 3,
+        "clear_next_step": 2,
+        "total": 6
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r44",
+      "row": 44,
+      "organization": "Eviction Prevention Fund (EPF 2.0)",
+      "program": null,
+      "kind": "resource",
+      "resource_type": null,
+      "show_in": "directory",
+      "verified": false,
+      "status": "unverified",
+      "status_note": null,
+      "tags": [
+        "rent_costs",
+        "eviction"
+      ],
+      "journey_phases": [
+        "Facing loss"
+      ],
+      "who_for": null,
+      "what": "State fund to pay rent arrears for tenants facing eviction (as previously described). CURRENT STATUS UNVERIFIED.",
+      "how_to_reach": "844-864-8328 (listed on EvictionHelpCT site)",
+      "website": "https://evictionhelpct.org/",
+      "languages": null,
+      "service_area": null,
+      "limited_to": null,
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": null,
+        "capacity": null,
+        "clear_next_step": null,
+        "total": null
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r45",
+      "row": 45,
+      "organization": "Weatherization Assistance Program (WAP), CT DEEP",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": false,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "utilities"
+      ],
+      "journey_phases": [
+        "Facing loss",
+        "Recovering"
+      ],
+      "who_for": "Income-eligible households (up to 60% of State Median Income), statewide",
+      "what": "Energy-efficiency upgrades (weatherization) to lower energy costs; run by DEEP with Community Action Agencies. Energy audits in New Haven County go through the Center for Eco Technology.",
+      "how_to_reach": "Energy assistance intake through 211. Energize CT: 1-877-WISE-USE. Email: DEEP.Weatherization@ct.gov",
+      "website": "https://portal.ct.gov/DEEP/Energy/Weatherization/Weatherization-in-Connecticut",
+      "languages": null,
+      "service_area": "Statewide",
+      "limited_to": "Income limit (60% of state median)",
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": null,
+        "capacity": null,
+        "clear_next_step": null,
+        "total": null
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "r46",
+      "row": 46,
+      "organization": "CTLawHelp.org",
+      "program": null,
+      "kind": "resource",
+      "resource_type": "Information / self-help",
+      "show_in": "chatbot",
+      "verified": false,
+      "status": "open",
+      "status_note": null,
+      "tags": [
+        "eviction",
+        "repairs",
+        "rent_increase",
+        "discrimination",
+        "options"
+      ],
+      "journey_phases": [
+        "Facing loss"
+      ],
+      "who_for": "Connecticut residents with low income",
+      "what": "Free self-help legal information library (incl. tenant rights pages) and live chat, run by CT nonprofit legal aid groups (NHLAA, Statewide Legal Services, CT Legal Services)",
+      "how_to_reach": "Website and live chat; no phone listed. Tenant rights: https://ctlawhelp.org/en/tenants-renters-rights-laws",
+      "website": "https://ctlawhelp.org/en/home",
+      "languages": null,
+      "service_area": "Statewide",
+      "limited_to": null,
+      "ages_label": "Any",
+      "gender_label": "Any",
+      "score": {
+        "direct_access": null,
+        "capacity": null,
+        "clear_next_step": null,
+        "total": null
+      },
+      "last_checked": "2026-11-30",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": null,
+        "max_age": null,
+        "veterans_only": false
+      }
+    },
+    {
+      "id": "wc-180-center",
+      "kind": "warming_center",
+      "organization": "180 Center",
+      "program": "Walk-in warming center",
+      "town": "New Haven",
+      "address": "438 East St., New Haven",
+      "phone": "475-238-1627",
+      "hours": "7:00 PM - 7:00 AM",
+      "season": {
+        "start": "2026-11-15",
+        "end": "2027-04-15"
+      },
+      "who_for": "Individuals 18+",
+      "entry_rules": "Walk-in; admits until full. Avoid lining up before 6:15 PM. Lights out 11 PM. Cannot leave and return; outside breaks 7-11 PM. Mask if symptomatic.",
+      "food_supplies": "Chairs, mats, blankets",
+      "accessibility": "Handicap accessible. No pets.",
+      "tags": [
+        "safe_place"
+      ],
+      "journey_phases": [
+        "Immediate support"
+      ],
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "seasonal",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": 18,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "family_note": "Families with children: call the site to confirm whether children are allowed. For family shelter, call 211.",
+      "call_ahead": "Call before you go to check there is space.",
+      "source": "GNH CAN warming center flyer, updated 11/3/2026 (https://uwgnh.org/can-resources)"
+    },
+    {
+      "id": "wc-varick-memorial",
+      "kind": "warming_center",
+      "organization": "Varick Memorial",
+      "program": "Walk-in warming center",
+      "town": "New Haven",
+      "address": "242 Dixwell Ave., New Haven",
+      "phone": "203-645-7361",
+      "hours": "7:00 PM - 7:00 AM",
+      "season": {
+        "start": "2026-11-15",
+        "end": "2027-04-15"
+      },
+      "who_for": "Individuals 18+",
+      "entry_rules": "Walk-in; admits throughout the night. Avoid lining up before 6:15 PM. Cannot leave and return; four outdoor breaks 8-11 PM.",
+      "food_supplies": "Tables, chairs, limited cots. Dinner and drinks.",
+      "accessibility": "A few steps to enter (not step-free). Service animals only.",
+      "tags": [
+        "safe_place"
+      ],
+      "journey_phases": [
+        "Immediate support"
+      ],
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "seasonal",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": 18,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "family_note": "Families with children: call the site to confirm whether children are allowed. For family shelter, call 211.",
+      "call_ahead": "Call before you go to check there is space.",
+      "source": "GNH CAN warming center flyer, updated 11/3/2026 (https://uwgnh.org/can-resources)"
+    },
+    {
+      "id": "wc-upon-this-rock",
+      "kind": "warming_center",
+      "organization": "Upon This Rock",
+      "program": "Walk-in warming center",
+      "town": "New Haven",
+      "address": "645 Grand Ave., New Haven",
+      "phone": "203-535-0407",
+      "hours": "7:00 PM - 7:00 AM",
+      "season": {
+        "start": "2026-11-22",
+        "end": "2027-04-15"
+      },
+      "who_for": "Individuals 18+",
+      "entry_rules": "Walk-in, first come first served. Entry from 7:00 PM; line up after 6:45 PM. 1 luggage per client.",
+      "food_supplies": "Yoga mats. Water all night; snacks 7 PM; cereal/coffee 5:45-6:30 AM.",
+      "accessibility": "Handicap accessible. Service pets only, with immunization and service documentation.",
+      "tags": [
+        "safe_place"
+      ],
+      "journey_phases": [
+        "Immediate support"
+      ],
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "seasonal",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": 18,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "family_note": "Families with children: call the site to confirm whether children are allowed. For family shelter, call 211.",
+      "call_ahead": "Call before you go to check there is space.",
+      "source": "GNH CAN warming center flyer, updated 11/3/2026 (https://uwgnh.org/can-resources)"
+    },
+    {
+      "id": "wc-breakthrough-church",
+      "kind": "warming_center",
+      "organization": "Breakthrough Church",
+      "program": "Walk-in warming center",
+      "town": "Hamden",
+      "address": "481 Shelton Ave., Hamden",
+      "phone": "475-372-4893",
+      "hours": "7:00 PM - 8:00 AM",
+      "season": {
+        "start": "2026-12-01",
+        "end": "2027-03-31"
+      },
+      "who_for": "Individuals 18+",
+      "entry_rules": "Walk-in, first come first served. Cannot leave and return.",
+      "food_supplies": "Tables and chairs; floor space to lie down. Donated food and drinks.",
+      "accessibility": "Handicap accessible.",
+      "tags": [
+        "safe_place"
+      ],
+      "journey_phases": [
+        "Immediate support"
+      ],
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "seasonal",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": 18,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "family_note": "Families with children: call the site to confirm whether children are allowed. For family shelter, call 211.",
+      "call_ahead": "Call before you go to check there is space.",
+      "source": "GNH CAN warming center flyer, updated 11/3/2026 (https://uwgnh.org/can-resources)"
+    },
+    {
+      "id": "wc-west-haven",
+      "kind": "warming_center",
+      "organization": "West Haven",
+      "program": "Walk-in warming center",
+      "town": "West Haven",
+      "address": "689 Campbell Ave., West Haven",
+      "phone": "203-994-1615",
+      "hours": "7:00 PM - 7:00 AM",
+      "season": {
+        "start": "2026-12-01",
+        "end": "2027-03-31"
+      },
+      "who_for": "Individuals 18+",
+      "entry_rules": "Walk-in. Lights out and no entries after 11 PM. Cannot leave and return; outdoor breaks 9-11 PM.",
+      "food_supplies": "Chairs and yoga mats. Hot drinks and snacks.",
+      "accessibility": "Handicap accessible.",
+      "tags": [
+        "safe_place"
+      ],
+      "journey_phases": [
+        "Immediate support"
+      ],
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "seasonal",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": 18,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "family_note": "Families with children: call the site to confirm whether children are allowed. For family shelter, call 211.",
+      "call_ahead": "Call before you go to check there is space.",
+      "source": "GNH CAN warming center flyer, updated 11/3/2026 (https://uwgnh.org/can-resources)"
+    },
+    {
+      "id": "wc-beth-el-center",
+      "kind": "warming_center",
+      "organization": "Beth-El Center",
+      "program": "Walk-in warming center",
+      "town": "Milford",
+      "address": "90 New Haven Ave., Milford",
+      "phone": "203-876-0747",
+      "hours": "7:00 PM - 8:00 AM",
+      "season": {
+        "start": "2026-11-16",
+        "end": "2027-04-01"
+      },
+      "who_for": "Individuals 18+",
+      "entry_rules": "Walk-in. Entry begins 7:00 PM.",
+      "food_supplies": "Limited cots and chairs. Water all night; snacks 8 PM; breakfast 6:30-7:30 AM.",
+      "accessibility": "Handicap accessible. ESA and service animals welcome.",
+      "tags": [
+        "safe_place"
+      ],
+      "journey_phases": [
+        "Immediate support"
+      ],
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "seasonal",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": 18,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "family_note": "Families with children: call the site to confirm whether children are allowed. For family shelter, call 211.",
+      "call_ahead": "Call before you go to check there is space.",
+      "source": "GNH CAN warming center flyer, updated 11/3/2026 (https://uwgnh.org/can-resources)"
+    },
+    {
+      "id": "wc-spooner-house",
+      "kind": "warming_center",
+      "organization": "Spooner House",
+      "program": "Walk-in warming center",
+      "town": "Shelton",
+      "address": "30 Todd Rd, Shelton",
+      "phone": "203-225-0453 x107",
+      "hours": "9:00 PM - 6:30 AM",
+      "season": {
+        "start": "2026-11-15",
+        "end": "2027-03-31"
+      },
+      "who_for": "Not stated (adults)",
+      "entry_rules": "Walk-in. New admissions after 10:30 PM need a police escort. Cannot leave and return. Cannot accommodate registered sex offenders (registries checked).",
+      "food_supplies": "Cots and chairs. Light dinner, breakfast and to-go lunch.",
+      "accessibility": "Handicap accessible. No pets.",
+      "tags": [
+        "safe_place"
+      ],
+      "journey_phases": [
+        "Immediate support"
+      ],
+      "resource_type": "Direct support",
+      "show_in": "chatbot",
+      "verified": true,
+      "status": "seasonal",
+      "eligibility": {
+        "household": null,
+        "gender": null,
+        "min_age": 18,
+        "max_age": null,
+        "veterans_only": false
+      },
+      "family_note": "Families with children: call the site to confirm whether children are allowed. For family shelter, call 211.",
+      "call_ahead": "Call before you go to check there is space.",
+      "source": "GNH CAN warming center flyer, updated 11/3/2026 (https://uwgnh.org/can-resources)"
+    }
+  ]
+}

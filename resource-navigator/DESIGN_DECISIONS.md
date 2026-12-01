@@ -62,6 +62,22 @@ A running log of decisions made while reviewing `resource_review.xlsx`. Newest a
 - **Resource file:** `build_resources.py` turns the sheet into `data/resources.json`. It never copies Additional notes, removes staff emails from contacts (role inboxes like info@ are kept), splits CAANH, Cornell Scott, The Connection and DOH into programs (program scores are inherited from the organization until rated separately), and adds each warming center as its own seasonal entry. CAN (#43) is directory-only in the file because the chatbot shows it on the 211 card.
 - **"Applications closed" is not "shut down."** When a waiting list or application window is closed, the resource is marked `applications_closed` (never just "closed"), and the card says plainly what is closed and that the organization is still operating (e.g. Habitat: homeownership applications closed, join the email list; Elm City Communities: Section 8 list closed, ask about public housing).
 
+## Keyword matcher (Dec 1, 2026)
+
+- **Word list:** written by Marley; saved unchanged as `data/keyword_bank.json`.
+- **Crisis phrases** (suicide, self-harm) go on their own list that shows 988 first, ahead of everything, the same as the domestic violence rule.
+- **Ambiguous safety phrases ask a clarifying question** instead of guessing. For example, "I don't feel safe" leads to: "Are you worried about your physical safety, or are your apartment conditions unsafe or unlivable?" The answer branches to the DV hotline or to repairs. The 24/7 DV hotline is shown in small print under the question, so someone in danger sees it even if they don't answer.
+- **Before asking, check the rest of the message.** If an unclear "unsafe" phrase appears, the matcher first looks for words that settle it: a clear abuse word or a relationship word (partner, boyfriend, husband...) goes straight to the DV hotline; a repairs word goes to repairs, with the DV hotline still in small print. Only if nothing settles it does the chatbot ask.
+- **Domestic violence contacts** (in `data/safety_contacts.json`): CT Safe Connect first ((888) 774-2900, ctsafeconnect.org; statewide and connects to the local center, BHcare in New Haven), then the National Domestic Violence Hotline (1-800-799-7233). BHcare stays a resource card.
+- **Spanish is paused for the keyword version.** The Spanish lists stay in the word bank file but aren't used. Spanish comes back with the Spanish version of the page.
+- **Word bank v2** (`data/keyword_bank_v2.json`, written by Marley): strong keywords, weak keywords (only count with a second signal for the same tag; never raise the DV alert alone), phrases, Spanish lists and a "Helping someone else" list. Changes for the safety rules (crisis, overdose, unclear safety, stress, and a few removals) are in `data/matcher_rules_v2.json`, with a reason for each.
+- **Partial matching uses topic pieces only** (decision Dec 1): a shorter piece of a phrase only counts if it has 2 topic words; words that frame a question (how, where, what, who, find, apply, know, looking) don't count. Tested against partial matching on and off; see `eval/results/`.
+- **"apartment," "housing," "rent" and "help me" are weak keywords** (in `matcher_rules_v2.json`), because on their own they tagged almost any message.
+- **Only a whole keyword or phrase raises the DV alert.** Weak words or a partial piece of an abuse phrase lead to the clarifying question instead (found by the unseen test set: "It doesn't feel safe living here" was raising the alert).
+- **Unseen test set** (`eval/test_cases_holdout.csv`, 20 messages) was written after word bank v2 and before scoring, and not changed after seeing results. It's the fairer measure for the report.
+- **Everyday stress words** ("stressed out," "can't cope") don't count as mentioning a health condition. They add general mental health support (open to anyone) at the end of the results, never resources limited to people with a condition.
+- **Exact phrases first, then sub-phrases.** If no exact phrase matches, the matcher tries shorter pieces of each phrase, e.g. "notice to quit" inside "got a notice to quit."
+
 ## Open questions
 
 - **Neighboring-town programs:** should the chatbot include town-restricted programs for people who live just outside New Haven (e.g. Hamden Rental Assistance, 11 Pine St, 203-562-5129, Hamden renters only)? Only works if the chatbot asks for the person's town.

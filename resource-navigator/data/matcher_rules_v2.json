@@ -1,0 +1,266 @@
+{
+  "_about": "Changes layered on top of keyword_bank_v2.json (kept exactly as Marley wrote it). Items are listed by bank list and field (keywords, phrases, weak_keywords, es_keywords, es_phrases). Every moved item must exist in the bank, so typos are caught. Items under 'added_by_claude' were not in the bank and need Marley's review.",
+  "crisis": {
+    "_about": "Shows 988 first, before anything else (decision: suicide/self-harm only, not all mental health).",
+    "moved_from_bank": {
+      "Mental health or substance use": {
+        "keywords": [
+          "suicidal",
+          "suicide",
+          "kill myself",
+          "killing myself",
+          "end my life",
+          "take my life",
+          "want to die",
+          "wanna die",
+          "don't want to live",
+          "dont want to live",
+          "don't want to be here",
+          "self harm",
+          "self-harm",
+          "cut myself",
+          "hurt myself",
+          "hurting myself",
+          "988",
+          "crisis line",
+          "crisis team",
+          "mobile crisis",
+          "warm line"
+        ],
+        "phrases": [
+          "i don't want to be here anymore",
+          "i don't want to be alive",
+          "i don't want to live",
+          "i want to die",
+          "i wish i were dead",
+          "i'm thinking about killing myself",
+          "i'm thinking about suicide",
+          "i'm thinking about hurting myself",
+          "i tried to kill myself",
+          "i tried to hurt myself",
+          "i attempted suicide",
+          "i cut myself",
+          "i'm going to hurt myself",
+          "i'm going to kill myself",
+          "i'm going to end it",
+          "i'm going to end my life",
+          "i'm afraid i'll hurt myself",
+          "i won't be here much longer",
+          "i'm not going to be around",
+          "everyone would be better off without me",
+          "i can't go on",
+          "is there a crisis line",
+          "who do i call if i'm in crisis"
+        ],
+        "es_keywords": [
+          "suicidio",
+          "suicida",
+          "quiero morir",
+          "quitarme la vida",
+          "matarme",
+          "hacerme daño",
+          "cortarme"
+        ],
+        "es_phrases": [
+          "quiero morir",
+          "quiero quitarme la vida",
+          "voy a hacerme daño",
+          "no quiero estar aquí",
+          "no quiero vivir"
+        ]
+      }
+    },
+    "added_by_claude": [
+      "don't want to be alive",
+      "better off dead"
+    ]
+  },
+  "overdose": {
+    "_about": "Shows 911 and 988 first.",
+    "moved_from_bank": {
+      "Mental health or substance use": {
+        "keywords": [
+          "overdose",
+          "overdosed"
+        ],
+        "phrases": [
+          "i overdosed",
+          "i almost overdosed"
+        ],
+        "es_keywords": [
+          "sobredosis"
+        ],
+        "es_phrases": [
+          "tuve una sobredosis"
+        ]
+      }
+    }
+  },
+  "unclear_safety": {
+    "_about": "Could mean physical danger or unsafe housing conditions. The matcher first checks other words (see 'clarifiers'); only if nothing settles it does the chatbot ask, with the DV hotline in small print.",
+    "moved_from_bank": {
+      "Abuse or feeling unsafe": {
+        "keywords": [
+          "not safe"
+        ],
+        "phrases": [
+          "i don't feel safe",
+          "i don't feel safe in my building",
+          "i don't feel safe in my neighborhood",
+          "i feel unsafe",
+          "there's violence in my building",
+          "there's a lot of violence in my neighborhood",
+          "there are people with guns in my building",
+          "i'm worried about my safety",
+          "i'm worried about my kids' safety"
+        ],
+        "es_keywords": [
+          "no me siento segura",
+          "no me siento seguro"
+        ],
+        "es_phrases": [
+          "no me siento seguro en mi edificio"
+        ]
+      }
+    },
+    "added_by_claude": [
+      "feel* unsafe",
+      "felt unsafe",
+      "don't feel safe",
+      "isn't safe",
+      "unsafe"
+    ]
+  },
+  "clarifiers": {
+    "_about": "Checked before asking the unclear-safety question. A strong abuse match or a relationship word settles it as domestic violence; a repairs match settles it as unsafe conditions (the DV hotline still shows in small print).",
+    "relationship_words_added_by_claude": [
+      "partner",
+      "boyfriend",
+      "girlfriend",
+      "husband",
+      "wife",
+      "my ex",
+      "ex boyfriend",
+      "ex girlfriend",
+      "ex husband",
+      "ex wife"
+    ]
+  },
+  "support": {
+    "_about": "Everyday stress. Adds general mental health support (988, Cornell Scott walk-in counseling) at the end of the results; does NOT count as mentioning a health condition.",
+    "moved_from_bank": {
+      "Mental health or substance use": {
+        "keywords": [
+          "stressed out",
+          "hopeless",
+          "hopelessness",
+          "worthless",
+          "give up",
+          "giving up",
+          "can't sleep",
+          "cant sleep",
+          "insomnia",
+          "nightmares"
+        ],
+        "weak_keywords": [
+          "stress",
+          "stressed",
+          "alone",
+          "lonely",
+          "empty",
+          "numb",
+          "isolated"
+        ],
+        "phrases": [
+          "i feel hopeless",
+          "i feel worthless",
+          "i feel empty",
+          "i feel numb",
+          "i feel alone",
+          "i feel like giving up",
+          "i feel like giving up on everything",
+          "i can't cope",
+          "i can't take it anymore",
+          "i can't do this anymore",
+          "i can't do this much longer",
+          "i won't make it",
+          "i need someone to talk to",
+          "i need to talk to someone",
+          "i can't sleep",
+          "i can't stop crying"
+        ],
+        "es_keywords": [
+          "estrés",
+          "estres",
+          "estresado",
+          "estresada",
+          "desesperado",
+          "desesperada",
+          "sin esperanza",
+          "solo",
+          "sola",
+          "no puedo dormir",
+          "insomnio"
+        ],
+        "es_phrases": [
+          "me siento sin esperanza",
+          "no puedo más",
+          "me siento muy solo",
+          "me siento muy sola",
+          "no puedo dormir",
+          "necesito hablar con alguien"
+        ]
+      }
+    }
+  },
+  "drop": {
+    "_about": "Removed from a list because they send people the wrong way. Each has a reason.",
+    "items": {
+      "Abuse or feeling unsafe": {
+        "keywords": [
+          "safe place"
+        ],
+        "phrases": [
+          "i need a safe place"
+        ]
+      },
+      "Mental health or substance use": {
+        "keywords": [
+          "od",
+          "end it",
+          "cutting"
+        ]
+      }
+    },
+    "reasons": {
+      "safe place": "Also on Safe place to stay; on the abuse list it would put the DV hotline first for anyone looking for shelter.",
+      "i need a safe place": "Same as 'safe place'.",
+      "od": "Two letters; too easy to match by accident. 'Overdose' covers it.",
+      "end it": "Too ambiguous ('end it with my landlord'); 'i'm going to end it' is on the crisis list.",
+      "cutting": "Matches 'cutting back on food' or 'cutting costs'; 'cut myself' is on the crisis list."
+    }
+  },
+  "domestic_violence_alert_tag": "Abuse or feeling unsafe",
+  "helping_someone_else_list": "Helping someone else",
+  "demote_to_weak": {
+    "_about": "Strong keywords treated as weak (only count with a second signal for the same tag), because on their own they tag almost any message. Agreed Dec 1, 2026.",
+    "items": {
+      "Finding housing": {
+        "keywords": [
+          "apartment",
+          "housing"
+        ]
+      },
+      "Rent or move-in costs": {
+        "keywords": [
+          "rent"
+        ]
+      },
+      "Understanding my options": {
+        "keywords": [
+          "help me"
+        ]
+      }
+    }
+  }
+}
