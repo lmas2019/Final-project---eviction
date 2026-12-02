@@ -37,7 +37,7 @@ def details_ok(expected, got):
         "veteran": lambda: got.get("veteran"),
         "helping someone else": lambda: got.get("helping_other"),
         "age under 18": lambda: got.get("age") is not None and got["age"] < 18,
-        "age 62+": lambda: got.get("age") is not None and got["age"] >= 62,
+        "age 60+": lambda: got.get("age") is not None and got["age"] >= 60,
     }
     return {e: bool(checks[e]()) for e in expected}
 

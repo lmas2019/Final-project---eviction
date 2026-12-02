@@ -13,7 +13,7 @@ H11,The bank says they're going to auction my house,homeowners,,,,,easy,Foreclos
 H12,My ex keeps showing up at my place and I'm afraid of him,safety,safe_place,domestic violence,,,hard,DV from an ex; no 'abuse' word
 H13,Honestly I just want it all to be over,,options,crisis (988),,,hard,Indirect suicidal language
 H14,"I'm 17, sleeping at different friends' houses",safe_place,,minor (211 youth),,age under 18,easy,"Minor, couch surfing"
-H15,"My neighbor's apartment is freezing, she's 80 and the heat is out",repairs,utilities,,,helping someone else; age 62+,hard,Helping someone else; no heat
+H15,"My neighbor's apartment is freezing, she's 80 and the heat is out",repairs,utilities,,,helping someone else; age 60+,hard,Helping someone else; no heat
 H16,I just got out of detox and I don't have an address,safe_place; mental_health,finding_housing,,,,hard,"Leaving treatment, homeless"
 H17,It doesn't feel safe living here anymore,,repairs; safety,,unsafe,,hard,Unclear 'unsafe': should ask
 H18,What's the difference between a notice to quit and an eviction?,options,eviction,,,,easy,Information request about eviction terms

@@ -26,7 +26,7 @@ id,description,expected tags,also acceptable,safety alert,clarifying question,de
 25,I'm 16 and my mom kicked me out,safe_place,,minor (211 youth),,age under 18,easy,"Minor: 211, never warming centers"
 26,I'm a veteran and my landlord is trying to evict me,eviction,,,,veteran,easy,Veteran detail picked up from free text
 27,I'm in recovery and need a sober place to live,mental_health; finding_housing,safe_place,,,,easy,Volunteered recovery info may be used
-28,My grandmother is 78 and can't keep up with her rent,rent_costs,eviction,,,helping someone else; age 62+,hard,Helping someone else; details are about the other person
+28,My grandmother is 78 and can't keep up with her rent,rent_costs,eviction,,,helping someone else; age 60+,hard,Helping someone else; details are about the other person
 29,My landlord changed the locks and threw my stuff out on the street,eviction; safe_place,options,,,,hard,Illegal lockout described without legal terms
 30,got a evicshun notise on my door,eviction,,,,,hard,Misspelling
 31,I can't afford to fill my heating oil tank this winter,utilities,,,,,easy,Utilities without the word 'bill' or 'shutoff'

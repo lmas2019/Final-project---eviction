@@ -78,7 +78,20 @@ A running log of decisions made while reviewing `resource_review.xlsx`. Newest a
 - **Everyday stress words** ("stressed out," "can't cope") don't count as mentioning a health condition. They add general mental health support (open to anyone) at the end of the results, never resources limited to people with a condition.
 - **Exact phrases first, then sub-phrases.** If no exact phrase matches, the matcher tries shorter pieces of each phrase, e.g. "notice to quit" inside "got a notice to quit."
 
-## Open questions
+## The page (Dec 1, 2026; proposed by Claude, for review)
+
+- **Age ranges are Under 18 / 18-24 / 25-59 / 60 or older** (Dec 1; changed from 25-61 / 62+ so 60-year-olds count as older adults, e.g. for the Agency on Aging). Programs with exact age rules (e.g. Whalley Terrace 62+, renter's rebate 65+) show their own ages on the card.
+- **The questions can be skipped with one button**, which hides them and clears any answers; a link brings them back.
+- **The situation buttons are headed "I need help with..."**
+- **Results open in a full-screen panel** over the page (Marley chose this over a new window; a new window risks pop-up blockers and lost tabs on phones). It closes with an X, "Back to search" or Esc, and repeats the 911 / 988 / DV line at the top. After a search, changing an optional answer shows a "See updated results" button rather than reopening the panel on every click.
+- **The follow-up questions sit at the top of the page** as an optional "Tell us more about your situation" panel (Marley's change: originally under the results). They can be answered before or after searching; changing an answer updates any results showing. Nothing is required, so quick questions still get an answer right away.
+- **Ranking order:** fit to the person's situations → programs open to anyone before programs limited to a group the person hasn't said they're in (e.g. Liberty, VA, IRIS) → open applications before closed → direct help before referral before information → accessibility score. 211 is pinned first for "a safe place to stay."
+- **"New Haven tenants/residents" labels don't count as a limit** for ranking, since everyone using the tool is in New Haven.
+- **Under 18: veterans-only programs are dropped**, along with warming centers and adults-only programs.
+- **"Start here" = the top 3 results**; the rest are under "Other options" (4 shown, more behind "Show more").
+- **A red safety bar on every page** lists 911, 988 and CT Safe Connect.
+- **When nothing matches**, the page says so and suggests picking a situation or calling 211.
+
 
 - **Neighboring-town programs:** should the chatbot include town-restricted programs for people who live just outside New Haven (e.g. Hamden Rental Assistance, 11 Pine St, 203-562-5129, Hamden renters only)? Only works if the chatbot asks for the person's town.
 
