@@ -34,6 +34,5 @@ Edit `resource_review.xlsx`, then run `.venv/bin/python build_resources.py` to r
 | `data/` | Resources, word banks, matcher rules, safety contacts |
 | `eval/` | Test messages, scoring script, saved results |
 | `DESIGN_DECISIONS.md` | The rules the chatbot follows |
-| `MY_DECISIONS.md` | Who decided what, for project reflections |
 
 Messages are matched in memory and never stored.
