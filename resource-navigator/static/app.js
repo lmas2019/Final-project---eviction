@@ -72,6 +72,8 @@ function render(d) {
   if (d.small_print) {
     parts.push(`<p class="small-print">If someone is hurting or threatening you:</p><ul class="small-print">${contactList(d.small_print)}</ul>`);
   }
+  if (d.matched_by === "ai") parts.push(`<p class="matched-by">Matched using AI.</p>`);
+  if (d.matched_by === "keywords") parts.push(`<p class="matched-by">Matched using keywords.</p>`);
   results.innerHTML = parts.join("");
   panel.scrollTop = 0;
 }
@@ -132,3 +134,12 @@ document.getElementById("show-questions").addEventListener("click", () => {
   narrow.hidden = false;
   reopen.hidden = true;
 });
+
+// Privacy note: say plainly when messages go to the AI service.
+fetch("/api/status").then(r => r.json()).then(s => {
+  if (s.ai) {
+    document.getElementById("privacy").textContent =
+      "We don't save what you type. To find matching resources, your message is sent to an AI service " +
+      "(Groq), which doesn't keep it. Please leave out names, addresses and other details that identify you.";
+  }
+}).catch(() => {});

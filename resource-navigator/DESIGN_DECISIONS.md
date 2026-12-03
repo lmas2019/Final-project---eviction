@@ -93,6 +93,19 @@ A running log of decisions made while reviewing `resource_review.xlsx`. Newest a
 - **When nothing matches**, the page says so and suggests picking a situation or calling 211.
 
 
+## AI matcher (Dec 2-3, 2026)
+
+- **Free and hosted: Groq's free plan** running an open-source model (default `openai/gpt-oss-20b`, set by `GROQ_MODEL`). Chosen because the project has no budget and the demo will be a video. Paid APIs were ruled out on cost; Google Gemini's free tier was ruled out because its terms let Google use and read messages, forbid sensitive information and require users to be 18+; a local model (Ollama) was ruled out to avoid a 5 GB download.
+- **The AI only classifies** into the same tags, safety flags and details as the keyword matcher (a fixed JSON format). It never writes advice; resources still come only from the reviewed list. The message is treated as data, so instructions inside it are ignored.
+- **Keywords stay as a safety net:** the keyword matcher always runs too, and either one can raise a safety alert. The AI decides whether "unsafe" is still unclear, since it reads context. If the AI fails, times out or has no key, the keyword result is used.
+- **Privacy:** messages go to Groq only when the key is set; Groq doesn't keep API messages by default, and zero data retention should be turned on in Groq's settings. The page's privacy note changes automatically to say so and asks people to leave out names and addresses. This app still stores nothing.
+- **The key lives in `resource-navigator/.env`**, which is never committed.
+- **The results panel says "Matched using AI" or "Matched using keywords"**, so testers (and people using it) can tell which was used.
+- **Results (Dec 3):** fully correct on 84% of the original 49 test messages (keywords: 67%) and 95% of the 20 unseen messages (keywords: 55%). It caught indirect crisis language and paraphrases that keywords missed. Its safety mistakes were all over-cautious (the DV alert shown three times where we expected the clarifying question or only the youth line); it missed no crisis or abuse case. The instructions were written after seeing the original 49, so the unseen score is the fairer one. Saved in `eval/results/`.
+- **Free-plan limits shape testing:** about 8,000 tokens a minute (around 4 messages) plus a daily cap. Repeated full test runs used up the daily allowance on Dec 2, so plan test runs and avoid heavy testing before recording the demo.
+
+## Open questions
+
 - **Neighboring-town programs:** should the chatbot include town-restricted programs for people who live just outside New Haven (e.g. Hamden Rental Assistance, 11 Pine St, 203-562-5129, Hamden renters only)? Only works if the chatbot asks for the person's town.
 
 - **CT Legal Services (ctlegal.org, 860-344-0447):** on hold until we confirm whether it takes New Haven cases. NHLAA covers the New Haven area, so CLS may only send people back there.

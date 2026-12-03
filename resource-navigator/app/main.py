@@ -4,7 +4,8 @@
     pip install -r requirements.txt
     uvicorn app.main:app --reload        # then open http://127.0.0.1:8000
 
-Privacy: messages are matched in memory and never stored or logged by this app.
+Privacy: messages are never stored or logged by this app. If GROQ_API_KEY is set, a message is
+sent to Groq to be classified (see app/llm_matcher.py); otherwise it's matched locally by keywords.
 """
 from pathlib import Path
 
@@ -13,13 +14,14 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from .matcher import KeywordMatcher
+from .llm_matcher import AIMatcher
 from .recommend import Recommender
 
 STATIC = Path(__file__).resolve().parent.parent / "static"
 
 app = FastAPI(title="New Haven Housing Resource Navigator")
-matcher = KeywordMatcher()
+# Uses the AI matcher when GROQ_API_KEY is set in .env; otherwise (or if a call fails) keywords.
+matcher = AIMatcher()
 recommender = Recommender()
 
 # Situation buttons on the page -> tags (same ids as the matcher).
@@ -71,7 +73,14 @@ def chat(req: ChatRequest):
             match["tags"] = list(dict.fromkeys(["repairs"] + match["tags"]))
     result = recommender.recommend(match, req.answers.model_dump())
     result["picked_up"] = match.get("details", {})
+    result["matched_by"] = matcher.last_source if (req.message and req.message.strip()) else "button"
     return result
+
+
+@app.get("/api/status")
+def status():
+    """Lets the page show the right privacy note."""
+    return {"ai": matcher.available}
 
 
 @app.get("/api/resources")

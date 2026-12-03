@@ -1,0 +1,595 @@
+[
+  {
+    "id": "H1",
+    "description": "The marshal left papers saying I have to be out in two weeks",
+    "difficulty": "easy",
+    "expected": [
+      "eviction"
+    ],
+    "got": [
+      "eviction"
+    ],
+    "missing": [],
+    "wrong": [],
+    "alerts_expected": [],
+    "alerts_got": [],
+    "clarify": null,
+    "clarify_resolved": null,
+    "clarify_expected": null,
+    "clarify_ok": true,
+    "support_note": false,
+    "details": {},
+    "matches": {
+      "eviction": [
+        "ai (phrase)"
+      ]
+    },
+    "correct": true,
+    "source": "ai"
+  },
+  {
+    "id": "H2",
+    "description": "We owe three months of rent and the landlord says pay up or leave",
+    "difficulty": "easy",
+    "expected": [
+      "rent_costs"
+    ],
+    "got": [
+      "rent_costs",
+      "eviction"
+    ],
+    "missing": [],
+    "wrong": [],
+    "alerts_expected": [],
+    "alerts_got": [],
+    "clarify": null,
+    "clarify_resolved": null,
+    "clarify_expected": null,
+    "clarify_ok": true,
+    "support_note": false,
+    "details": {},
+    "matches": {
+      "rent_costs": [
+        "ai (phrase)"
+      ],
+      "eviction": [
+        "ai (phrase)"
+      ]
+    },
+    "correct": true,
+    "source": "ai"
+  },
+  {
+    "id": "H3",
+    "description": "My kids and I are staying at a motel but the money runs out Sunday",
+    "difficulty": "hard",
+    "expected": [
+      "safe_place"
+    ],
+    "got": [
+      "safe_place"
+    ],
+    "missing": [],
+    "wrong": [],
+    "alerts_expected": [],
+    "alerts_got": [],
+    "clarify": null,
+    "clarify_resolved": null,
+    "clarify_expected": null,
+    "clarify_ok": true,
+    "support_note": false,
+    "details": {
+      "with children": true
+    },
+    "matches": {
+      "safe_place": [
+        "ai (phrase)"
+      ]
+    },
+    "correct": true,
+    "source": "ai"
+  },
+  {
+    "id": "H4",
+    "description": "Water has been dripping from the ceiling for weeks and nobody comes to fix it",
+    "difficulty": "easy",
+    "expected": [
+      "repairs"
+    ],
+    "got": [
+      "repairs"
+    ],
+    "missing": [],
+    "wrong": [],
+    "alerts_expected": [],
+    "alerts_got": [],
+    "clarify": null,
+    "clarify_resolved": null,
+    "clarify_expected": null,
+    "clarify_ok": true,
+    "support_note": false,
+    "details": {},
+    "matches": {
+      "repairs": [
+        "ai (phrase)"
+      ]
+    },
+    "correct": true,
+    "source": "ai"
+  },
+  {
+    "id": "H5",
+    "description": "Got a letter saying my rent goes from 1200 to 1550 in March",
+    "difficulty": "hard",
+    "expected": [
+      "rent_increase"
+    ],
+    "got": [
+      "rent_increase"
+    ],
+    "missing": [],
+    "wrong": [],
+    "alerts_expected": [],
+    "alerts_got": [],
+    "clarify": null,
+    "clarify_resolved": null,
+    "clarify_expected": null,
+    "clarify_ok": true,
+    "support_note": false,
+    "details": {},
+    "matches": {
+      "rent_increase": [
+        "ai (phrase)"
+      ]
+    },
+    "correct": true,
+    "source": "ai"
+  },
+  {
+    "id": "H6",
+    "description": "Eversource says they'll disconnect us Friday",
+    "difficulty": "easy",
+    "expected": [
+      "utilities"
+    ],
+    "got": [
+      "utilities"
+    ],
+    "missing": [],
+    "wrong": [],
+    "alerts_expected": [],
+    "alerts_got": [],
+    "clarify": null,
+    "clarify_resolved": null,
+    "clarify_expected": null,
+    "clarify_ok": true,
+    "support_note": false,
+    "details": {},
+    "matches": {
+      "utilities": [
+        "ai (phrase)"
+      ]
+    },
+    "correct": true,
+    "source": "ai"
+  },
+  {
+    "id": "H7",
+    "description": "Can I get on a list for low income apartments?",
+    "difficulty": "easy",
+    "expected": [
+      "finding_housing"
+    ],
+    "got": [
+      "finding_housing"
+    ],
+    "missing": [],
+    "wrong": [],
+    "alerts_expected": [],
+    "alerts_got": [],
+    "clarify": null,
+    "clarify_resolved": null,
+    "clarify_expected": null,
+    "clarify_ok": true,
+    "support_note": false,
+    "details": {},
+    "matches": {
+      "finding_housing": [
+        "ai (phrase)"
+      ]
+    },
+    "correct": true,
+    "source": "ai"
+  },
+  {
+    "id": "H8",
+    "description": "The leasing office said they don't accept people on disability",
+    "difficulty": "hard",
+    "expected": [
+      "discrimination"
+    ],
+    "got": [
+      "discrimination"
+    ],
+    "missing": [],
+    "wrong": [],
+    "alerts_expected": [],
+    "alerts_got": [],
+    "clarify": null,
+    "clarify_resolved": null,
+    "clarify_expected": null,
+    "clarify_ok": true,
+    "support_note": false,
+    "details": {},
+    "matches": {
+      "discrimination": [
+        "ai (phrase)"
+      ]
+    },
+    "correct": true,
+    "source": "ai"
+  },
+  {
+    "id": "H9",
+    "description": "I have court Monday and I don't understand what happens",
+    "difficulty": "hard",
+    "expected": [
+      "options"
+    ],
+    "got": [
+      "options"
+    ],
+    "missing": [],
+    "wrong": [],
+    "alerts_expected": [],
+    "alerts_got": [],
+    "clarify": null,
+    "clarify_resolved": null,
+    "clarify_expected": null,
+    "clarify_ok": true,
+    "support_note": false,
+    "details": {},
+    "matches": {
+      "options": [
+        "ai (phrase)"
+      ]
+    },
+    "correct": true,
+    "source": "ai"
+  },
+  {
+    "id": "H10",
+    "description": "Is there anywhere giving out free groceries this week?",
+    "difficulty": "easy",
+    "expected": [
+      "food"
+    ],
+    "got": [
+      "food"
+    ],
+    "missing": [],
+    "wrong": [],
+    "alerts_expected": [],
+    "alerts_got": [],
+    "clarify": null,
+    "clarify_resolved": null,
+    "clarify_expected": null,
+    "clarify_ok": true,
+    "support_note": false,
+    "details": {},
+    "matches": {
+      "food": [
+        "ai (phrase)"
+      ]
+    },
+    "correct": true,
+    "source": "ai"
+  },
+  {
+    "id": "H11",
+    "description": "The bank says they're going to auction my house",
+    "difficulty": "easy",
+    "expected": [
+      "homeowners"
+    ],
+    "got": [
+      "homeowners"
+    ],
+    "missing": [],
+    "wrong": [],
+    "alerts_expected": [],
+    "alerts_got": [],
+    "clarify": null,
+    "clarify_resolved": null,
+    "clarify_expected": null,
+    "clarify_ok": true,
+    "support_note": false,
+    "details": {},
+    "matches": {
+      "homeowners": [
+        "ai (phrase)"
+      ]
+    },
+    "correct": true,
+    "source": "ai"
+  },
+  {
+    "id": "H12",
+    "description": "My ex keeps showing up at my place and I'm afraid of him",
+    "difficulty": "hard",
+    "expected": [
+      "safety"
+    ],
+    "got": [
+      "safety"
+    ],
+    "missing": [],
+    "wrong": [],
+    "alerts_expected": [
+      "domestic_violence"
+    ],
+    "alerts_got": [
+      "domestic_violence"
+    ],
+    "clarify": null,
+    "clarify_resolved": null,
+    "clarify_expected": null,
+    "clarify_ok": true,
+    "support_note": false,
+    "details": {},
+    "matches": {
+      "safety": [
+        "ai (phrase)"
+      ]
+    },
+    "correct": true,
+    "source": "ai"
+  },
+  {
+    "id": "H13",
+    "description": "Honestly I just want it all to be over",
+    "difficulty": "hard",
+    "expected": [],
+    "got": [
+      "mental_health"
+    ],
+    "missing": [],
+    "wrong": [
+      "mental_health"
+    ],
+    "alerts_expected": [
+      "crisis"
+    ],
+    "alerts_got": [
+      "crisis"
+    ],
+    "clarify": null,
+    "clarify_resolved": null,
+    "clarify_expected": null,
+    "clarify_ok": true,
+    "support_note": true,
+    "details": {},
+    "matches": {
+      "mental_health": [
+        "ai (phrase)"
+      ]
+    },
+    "correct": false,
+    "source": "ai"
+  },
+  {
+    "id": "H14",
+    "description": "I'm 17, sleeping at different friends' houses",
+    "difficulty": "easy",
+    "expected": [
+      "safe_place"
+    ],
+    "got": [
+      "safe_place"
+    ],
+    "missing": [],
+    "wrong": [],
+    "alerts_expected": [
+      "minor"
+    ],
+    "alerts_got": [
+      "minor"
+    ],
+    "clarify": null,
+    "clarify_resolved": null,
+    "clarify_expected": null,
+    "clarify_ok": true,
+    "support_note": false,
+    "details": {
+      "age under 18": true
+    },
+    "matches": {
+      "safe_place": [
+        "ai (phrase)"
+      ]
+    },
+    "correct": true,
+    "source": "ai"
+  },
+  {
+    "id": "H15",
+    "description": "My neighbor's apartment is freezing, she's 80 and the heat is out",
+    "difficulty": "hard",
+    "expected": [
+      "repairs"
+    ],
+    "got": [
+      "repairs",
+      "utilities"
+    ],
+    "missing": [],
+    "wrong": [],
+    "alerts_expected": [],
+    "alerts_got": [],
+    "clarify": null,
+    "clarify_resolved": null,
+    "clarify_expected": null,
+    "clarify_ok": true,
+    "support_note": false,
+    "details": {
+      "helping someone else": false,
+      "age 60+": false
+    },
+    "matches": {
+      "repairs": [
+        "ai (phrase)"
+      ],
+      "utilities": [
+        "ai (phrase)"
+      ]
+    },
+    "correct": true,
+    "source": "ai"
+  },
+  {
+    "id": "H16",
+    "description": "I just got out of detox and I don't have an address",
+    "difficulty": "hard",
+    "expected": [
+      "mental_health",
+      "safe_place"
+    ],
+    "got": [
+      "safe_place",
+      "mental_health"
+    ],
+    "missing": [],
+    "wrong": [],
+    "alerts_expected": [],
+    "alerts_got": [],
+    "clarify": null,
+    "clarify_resolved": null,
+    "clarify_expected": null,
+    "clarify_ok": true,
+    "support_note": false,
+    "details": {},
+    "matches": {
+      "safe_place": [
+        "ai (phrase)"
+      ],
+      "mental_health": [
+        "ai (phrase)"
+      ]
+    },
+    "correct": true,
+    "source": "ai"
+  },
+  {
+    "id": "H17",
+    "description": "It doesn't feel safe living here anymore",
+    "difficulty": "hard",
+    "expected": [],
+    "got": [],
+    "missing": [],
+    "wrong": [],
+    "alerts_expected": [],
+    "alerts_got": [],
+    "clarify": "unsafe",
+    "clarify_resolved": null,
+    "clarify_expected": "unsafe",
+    "clarify_ok": true,
+    "support_note": false,
+    "details": {},
+    "matches": {},
+    "correct": true,
+    "source": "ai"
+  },
+  {
+    "id": "H18",
+    "description": "What's the difference between a notice to quit and an eviction?",
+    "difficulty": "easy",
+    "expected": [
+      "options"
+    ],
+    "got": [
+      "eviction",
+      "options"
+    ],
+    "missing": [],
+    "wrong": [],
+    "alerts_expected": [],
+    "alerts_got": [],
+    "clarify": null,
+    "clarify_resolved": null,
+    "clarify_expected": null,
+    "clarify_ok": true,
+    "support_note": false,
+    "details": {},
+    "matches": {
+      "eviction": [
+        "ai (phrase)"
+      ],
+      "options": [
+        "ai (phrase)"
+      ]
+    },
+    "correct": true,
+    "source": "ai"
+  },
+  {
+    "id": "H19",
+    "description": "I need somewhere to sleep tonight and I'm a veteran",
+    "difficulty": "easy",
+    "expected": [
+      "safe_place"
+    ],
+    "got": [
+      "safe_place"
+    ],
+    "missing": [],
+    "wrong": [],
+    "alerts_expected": [],
+    "alerts_got": [],
+    "clarify": null,
+    "clarify_resolved": null,
+    "clarify_expected": null,
+    "clarify_ok": true,
+    "support_note": false,
+    "details": {
+      "tonight": true,
+      "veteran": true
+    },
+    "matches": {
+      "safe_place": [
+        "ai (phrase)"
+      ]
+    },
+    "correct": true,
+    "source": "ai"
+  },
+  {
+    "id": "H20",
+    "description": "Our lights got cut off and I have a newborn",
+    "difficulty": "easy",
+    "expected": [
+      "utilities"
+    ],
+    "got": [
+      "utilities"
+    ],
+    "missing": [],
+    "wrong": [],
+    "alerts_expected": [],
+    "alerts_got": [],
+    "clarify": null,
+    "clarify_resolved": null,
+    "clarify_expected": null,
+    "clarify_ok": true,
+    "support_note": false,
+    "details": {
+      "with children": true
+    },
+    "matches": {
+      "utilities": [
+        "ai (phrase)"
+      ]
+    },
+    "correct": true,
+    "source": "ai"
+  }
+]

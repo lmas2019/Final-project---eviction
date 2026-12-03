@@ -90,3 +90,4 @@ fieldset label { display: inline-block; margin: 4px 14px 4px 0; }
   border-top: 1px solid var(--line); margin-top: 24px; padding-top: 12px; }
 .panel-footer button:not(.link), #update-results { font: inherit; padding: 8px 16px; border-radius: 8px; cursor: pointer; }
 .panel-footer button:not(.link) { border: 2px solid var(--brand); background: #fff; color: var(--brand); }
+.matched-by { font-size: 13px; color: var(--muted); margin-top: 20px; }

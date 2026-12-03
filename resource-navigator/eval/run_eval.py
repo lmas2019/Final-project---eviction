@@ -22,6 +22,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from app.matcher import KeywordMatcher  # noqa: E402
+from app.llm_matcher import AIMatcher  # noqa: E402
 
 ALERTS = {"domestic violence": "domestic_violence", "crisis (988)": "crisis", "minor (211 youth)": "minor"}
 
@@ -42,10 +43,19 @@ def details_ok(expected, got):
     return {e: bool(checks[e]()) for e in expected}
 
 
-def run(matcher, cases_path):
+def run(matcher, cases_path, delay=0.0):
+    import time
     rows = []
     for c in csv.DictReader(open(cases_path, newline="")):
         res = matcher.match(c["description"])
+        tries = 0
+        while getattr(matcher, "last_error", None) == "rate_limit" and tries < 6:
+            time.sleep(20)  # free plan: wait for the per-minute token limit to reset, then retry
+            res = matcher.match(c["description"])
+            tries += 1
+        if delay:
+            print(f"  [{c['id']}] {getattr(matcher, 'last_source', '')} {getattr(matcher, 'last_error', '') or ''}", flush=True)
+            time.sleep(delay)
         want, ok_extra = split(c["expected tags"]), split(c["also acceptable"])
         got = set(res.tag_ids())
         want_alerts = {ALERTS[a] for a in split(c["safety alert"])}
@@ -61,6 +71,8 @@ def run(matcher, cases_path):
             "support_note": res.support_note, "details": det,
             "matches": {t: [f"{h.matched} ({h.kind})" for h in hs] for t, hs in res.tags.items()},
             "correct": not missing and not wrong and alerts_ok and clarify_ok,
+            "source": getattr(matcher, "last_source", None) or "keywords",
+            "ai_error": getattr(matcher, "last_error", None),
         })
     return rows
 
@@ -69,6 +81,11 @@ def summarize(rows, name):
     def pct(n, d):
         return f"{n}/{d} ({100 * n / d:.0f}%)" if d else "n/a"
     print(f"\nMatcher: {name}   cases: {len(rows)}\n")
+    fell_back = sum(r["source"] == "keywords" for r in rows)
+    if name.startswith("ai_") and fell_back:
+        from collections import Counter
+        why = Counter(r["ai_error"] for r in rows if r["source"] == "keywords")
+        print(f"  NOTE: {fell_back} cases fell back to keywords (AI call failed): {dict(why)}\n")
     print(f"  Fully correct:          {pct(sum(r['correct'] for r in rows), len(rows))}")
     print(f"  Found every right tag:  {pct(sum(not r['missing'] for r in rows), len(rows))}")
     print(f"  No wrong tags:          {pct(sum(not r['wrong'] for r in rows), len(rows))}")
@@ -113,11 +130,18 @@ def main():
     ap.add_argument("--save", action="store_true")
     ap.add_argument("--partial", choices=["on", "off", "topic"], default="topic",
                     help="sub-phrase matching: topic (default; ignore question-frame words), on, or off")
+    ap.add_argument("--matcher", choices=["keyword", "ai"], default="keyword",
+                    help="keyword (default) or ai (Groq model + keyword safety net; needs GROQ_API_KEY)")
+    ap.add_argument("--delay", type=float, default=2.5, help="seconds between AI calls")
     ap.add_argument("--bank", default=str(ROOT / "data" / "keyword_bank_v2.json"))
     ap.add_argument("--rules", default=str(ROOT / "data" / "matcher_rules_v2.json"))
     a = ap.parse_args()
     matcher = KeywordMatcher(a.bank, a.rules, partial=a.partial)
-    rows = run(matcher, a.cases)
+    if a.matcher == "ai":
+        matcher = AIMatcher(keyword=matcher)
+        if not matcher.available:
+            sys.exit("GROQ_API_KEY is not set (add it to resource-navigator/.env).")
+    rows = run(matcher, a.cases, delay=a.delay if a.matcher == "ai" else 0.0)
     summarize(rows, matcher.name)
     if a.save:
         out = ROOT / "eval" / "results" / f"{matcher.name}_{Path(a.cases).stem}_{date.today()}.json"
