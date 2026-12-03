@@ -1,0 +1,19 @@
+{
+  "_about": "Shown first, before any other resource, when the matcher raises a safety alert. Order within each list is the order shown. Edit here; the chatbot reads this file.",
+  "domestic_violence": [
+    {"name": "CT Safe Connect (statewide, 24/7)", "phone": "(888) 774-2900", "website": "https://www.ctsafeconnect.org",
+     "note": "Connecticut's domestic violence line; connects you to your local center (BHcare in the New Haven area)."},
+    {"name": "National Domestic Violence Hotline (24/7)", "phone": "1-800-799-7233", "website": "https://www.thehotline.org"}
+  ],
+  "crisis": [
+    {"name": "988 Suicide & Crisis Lifeline", "phone": "988", "note": "Call or text 988, free, 24/7."}
+  ],
+  "overdose": [
+    {"name": "Emergency", "phone": "911", "note": "If someone may be overdosing, call 911 now."},
+    {"name": "988 Suicide & Crisis Lifeline", "phone": "988", "note": "Call or text 988, free, 24/7."}
+  ],
+  "minor": [
+    {"name": "211 (Runaway & Homeless Youth)", "phone": "211",
+     "note": "Under 18: call 211. They can connect you to youth shelter beds. Warming centers are for adults 18+."}
+  ]
+}

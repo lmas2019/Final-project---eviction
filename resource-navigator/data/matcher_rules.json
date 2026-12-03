@@ -1,0 +1,63 @@
+{
+  "_about": "Changes layered on top of keyword_bank.json (which stays exactly as Marley wrote it). Each 'move' takes phrases out of a bank list and handles them differently. Phrases under 'added_by_claude' were not in the bank and need Marley's review.",
+
+  "crisis": {
+    "_about": "Shows 988 first, before anything else. Moved from the mental health list, plus standard crisis phrases.",
+    "moved_from_bank": {
+      "Mental health or substance use": [
+        "want to hurt myself",
+        "thinking about suicide",
+        "don't want to be here anymore",
+        "want to die"
+      ]
+    },
+    "added_by_claude": [
+      "suicide",
+      "suicidal",
+      "kill myself",
+      "end my life",
+      "hurt myself",
+      "don't want to live",
+      "don't want to be alive",
+      "better off dead"
+    ]
+  },
+
+  "overdose": {
+    "_about": "Shows 911 and 988 first. Moved from the mental health list.",
+    "moved_from_bank": {
+      "Mental health or substance use": ["overdose"]
+    }
+  },
+
+  "unclear_safety": {
+    "_about": "Could mean physical danger or unsafe housing conditions. Asks a clarifying question (with the DV hotline in small print) instead of guessing. Moved from the abuse list.",
+    "moved_from_bank": {
+      "Abuse or feeling unsafe": [
+        "I don't feel safe",
+        "scared for my safety",
+        "unsafe neighborhood",
+        "violence in my building"
+      ]
+    },
+    "added_by_claude": ["feel* unsafe", "felt unsafe", "not safe"]
+  },
+
+  "support": {
+    "_about": "Everyday stress. Adds general mental health support (988, Cornell Scott walk-in counseling) at the end of the results; does NOT count as mentioning a health condition. Moved from the mental health list.",
+    "moved_from_bank": {
+      "Mental health or substance use": [
+        "feeling hopeless",
+        "feeling overwhelmed",
+        "can't cope",
+        "I can't take this anymore",
+        "stressed out",
+        "not sleeping",
+        "feel alone",
+        "need someone to talk to"
+      ]
+    }
+  },
+
+  "domestic_violence_alert_tag": "Abuse or feeling unsafe"
+}

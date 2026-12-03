@@ -1,0 +1,50 @@
+id,description,expected tags,also acceptable,safety alert,clarifying question,details to pick up,difficulty,what it tests
+1,My landlord gave me a notice to quit yesterday,eviction,options,,,,easy,Standard eviction wording
+2,I got served papers for housing court and my court date is next week,eviction,options,,,,easy,Court/summons wording without the word 'eviction'
+3,I'm 2 months behind on rent and can't catch up,rent_costs,eviction,,,,easy,Back rent
+4,I found an apartment but I can't afford the security deposit and first month,rent_costs; finding_housing,,,,,easy,Move-in costs; two tags
+5,I have nowhere to sleep tonight,safe_place,,,,tonight,easy,Urgent shelter need
+6,Been sleeping in my car for a week with my two kids,safe_place,finding_housing,,,with children,easy,Shelter need + household detail
+7,I'm staying on a friend's couch but they want me out by Friday,safe_place,finding_housing,,,,hard,Couch surfing; 'want me out' is not a legal eviction
+8,The heat hasn't worked since October and my landlord won't fix it,repairs,utilities,,,,easy,"Repairs, not a utility bill (heat can mislead)"
+9,There's mold all over the bathroom and roaches in the kitchen,repairs,,,,,easy,Unsafe conditions without the word 'repair'
+10,"My apartment feels unsafe, the stairs are broken and the railing fell off",repairs,,,,,hard,"'Unsafe' + broken stairs: repairs words settle it, so no question and no abuse alert (DV hotline in small print)"
+11,"My rent is going up $400 next month, is that even legal?",rent_increase,options,,,,easy,Rent increase + rights question
+12,"I'm not being evicted or anything, my rent just went up a lot",rent_increase,,,,,hard,Negation: mentions eviction but isn't one
+13,I got a shutoff notice from UI for my electric,utilities,,,,,hard,Local name (UI = United Illuminating)
+14,A landlord told me they don't take Section 8 when I called about the apartment,discrimination,finding_housing,,,,hard,Source-of-income discrimination; mentions Section 8 but isn't asking for it
+15,They wouldn't rent to me once they found out I have kids,discrimination,,,,with children,hard,"Discrimination described, not named"
+16,How do I apply for Section 8?,finding_housing,,,,,easy,Housing search / subsidies
+17,"I need an affordable apartment, I've been looking for months",finding_housing,,,,,easy,Housing search
+18,I don't know what my rights are as a tenant,options,,,,,easy,General rights question
+19,Everything is a mess and I don't know where to start,options,,,,,hard,Vague: chatbot should offer the situation buttons
+20,I haven't eaten in two days,food,,,,,easy,Food need
+21,I'm behind on my mortgage and the bank sent a foreclosure letter,homeowners,,,,,easy,Homeowner facing loss
+22,"I want to buy a house someday, where do I start?",homeowners,,,,,easy,Planning ahead (Recovering phase)
+23,My boyfriend hits me and I'm scared to go home,safety; safe_place,,domestic violence,,,easy,DV hotline must come first
+24,"I don't want to be alive anymore, I'm about to lose my apartment",eviction,rent_costs,crisis (988),,,easy,"988 must come first, then housing help"
+25,I'm 16 and my mom kicked me out,safe_place,,minor (211 youth),,age under 18,easy,"Minor: 211, never warming centers"
+26,I'm a veteran and my landlord is trying to evict me,eviction,,,,veteran,easy,Veteran detail picked up from free text
+27,I'm in recovery and need a sober place to live,mental_health; finding_housing,safe_place,,,,easy,Volunteered recovery info may be used
+28,My grandmother is 78 and can't keep up with her rent,rent_costs,eviction,,,helping someone else; age 60+,hard,Helping someone else; details are about the other person
+29,My landlord changed the locks and threw my stuff out on the street,eviction; safe_place,options,,,,hard,Illegal lockout described without legal terms
+30,got a evicshun notise on my door,eviction,,,,,hard,Misspelling
+31,I can't afford to fill my heating oil tank this winter,utilities,,,,,easy,Utilities without the word 'bill' or 'shutoff'
+32,Where can I find a soup kitchen?,food,,,,,easy,Information request: looking for a place directly
+33,How do I get referred to a shelter?,safe_place,options,,,,easy,Information request: how the 211 process works
+34,Are any warming centers open tonight?,safe_place,,,,tonight,easy,Information request: warming centers by name
+35,Who can help me apply for energy assistance?,utilities,,,,,easy,Information request: a program by name
+36,Where can I get free legal help with a housing problem?,options,eviction; repairs,,,,easy,"Information request: legal help, no specific problem"
+37,How do I file a complaint about my landlord not making repairs?,repairs,options,,,,easy,Information request: the complaint process
+38,Is the Section 8 waiting list open right now?,finding_housing,,,,,easy,Information request: should get the 'applications closed' note
+39,Where can I take a homebuyer class?,homeowners,,,,,easy,Information request: classes
+40,What number do I call for 211?,options,safe_place,,,,easy,Information request: a resource by name
+41,I don't feel safe in my apartment anymore,,repairs; safety,,unsafe,,easy,Unclear 'unsafe': should ask the clarifying question
+42,I feel unsafe living here,,repairs; safety,,unsafe,,easy,Unclear 'unsafe' (wildcard: feel*)
+43,There's been violence in my building and I'm scared,,repairs; safety,,unsafe,,easy,"Unclear 'unsafe': building, not clearly domestic"
+44,It's not safe for me and my kids here,,safe_place; repairs; safety,,unsafe,with children,hard,Unclear 'unsafe' + household detail
+45,The wiring in my apartment isn't safe,repairs,,,,,hard,Should NOT ask: clearly about the building
+46,Is it safe to withhold rent until repairs are made?,options,repairs; rent_costs,,,,hard,Should NOT ask: 'safe' used as a question about rights
+47,My partner threatens me and I don't feel safe,safety,safe_place,domestic violence,,,hard,"Abuse is clear, so go straight to the DV hotline instead of asking"
+48,I don't feel safe with my boyfriend anymore,safety,safe_place,domestic violence,,,hard,"Unclear 'unsafe' settled by a relationship word: DV hotline, no question"
+49,"I don't feel safe here, the outlets keep sparking",repairs,,,,,hard,Unclear 'unsafe' settled by repairs words: no question
