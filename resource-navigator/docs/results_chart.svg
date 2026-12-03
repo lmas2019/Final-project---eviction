@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Share of test messages fully correct, by matcher</title>
+<desc id="d">Original 49 messages: first keyword list 41%, second keyword list 67%, AI 84%. Twenty unseen messages: first keyword list 20%, second keyword list 55%, AI 95%.</desc>
+<rect width="900" height="500" fill="#ffffff"/>
+<text x="70" y="34" font-size="20" font-weight="700" fill="#191919">Share of test messages fully correct</text>
+<text x="70" y="58" font-size="14" fill="#666666">Right situation tags, no wrong tags, and the right safety alert and clarifying question</text>
+<rect x="70" y="76" width="14" height="14" rx="3" fill="#257de0"/><text x="90" y="88" font-size="14" fill="#191919">Keywords, first word list</text>
+<rect x="308.0" y="76" width="14" height="14" rx="3" fill="#f47230"/><text x="328.0" y="88" font-size="14" fill="#191919">Keywords, second word list</text>
+<rect x="553.6" y="76" width="14" height="14" rx="3" fill="#00b894"/><text x="573.6" y="88" font-size="14" fill="#191919">AI (gpt-oss-20b)</text>
+<line x1="70" x2="870" y1="430.0" y2="430.0" stroke="#bdbdbd" stroke-width="1"/>
+<text x="60" y="435.0" font-size="13" text-anchor="end" fill="#666666">0%</text>
+<line x1="70" x2="870" y1="350.0" y2="350.0" stroke="#ececec" stroke-width="1"/>
+<text x="60" y="355.0" font-size="13" text-anchor="end" fill="#666666">25%</text>
+<line x1="70" x2="870" y1="270.0" y2="270.0" stroke="#ececec" stroke-width="1"/>
+<text x="60" y="275.0" font-size="13" text-anchor="end" fill="#666666">50%</text>
+<line x1="70" x2="870" y1="190.0" y2="190.0" stroke="#ececec" stroke-width="1"/>
+<text x="60" y="195.0" font-size="13" text-anchor="end" fill="#666666">75%</text>
+<line x1="70" x2="870" y1="110.0" y2="110.0" stroke="#ececec" stroke-width="1"/>
+<text x="60" y="115.0" font-size="13" text-anchor="end" fill="#666666">100%</text>
+<path d="M160.0,430.0 V302.8 Q160.0,298.8 164.0,298.8 H228.0 Q232.0,298.8 232.0,302.8 V430.0 Z" fill="#257de0"><title>Original 49 test messages, Keywords, first word list: 41% (20 of 49)</title></path>
+<text x="196.0" y="290.8" font-size="15" font-weight="700" text-anchor="middle" fill="#191919">41%</text>
+<path d="M234.0,430.0 V219.6 Q234.0,215.6 238.0,215.6 H302.0 Q306.0,215.6 306.0,219.6 V430.0 Z" fill="#f47230"><title>Original 49 test messages, Keywords, second word list: 67% (33 of 49)</title></path>
+<text x="270.0" y="207.6" font-size="15" font-weight="700" text-anchor="middle" fill="#191919">67%</text>
+<path d="M308.0,430.0 V165.20000000000002 Q308.0,161.20000000000002 312.0,161.20000000000002 H376.0 Q380.0,161.20000000000002 380.0,165.20000000000002 V430.0 Z" fill="#00b894"><title>Original 49 test messages, AI (gpt-oss-20b): 84% (41 of 49)</title></path>
+<text x="344.0" y="153.2" font-size="15" font-weight="700" text-anchor="middle" fill="#191919">84%</text>
+<text x="270.0" y="458" font-size="15" text-anchor="middle" fill="#191919">Original 49 test messages</text>
+<path d="M560.0,430.0 V370.0 Q560.0,366.0 564.0,366.0 H628.0 Q632.0,366.0 632.0,370.0 V430.0 Z" fill="#257de0"><title>20 unseen test messages, Keywords, first word list: 20% (4 of 20)</title></path>
+<text x="596.0" y="358.0" font-size="15" font-weight="700" text-anchor="middle" fill="#191919">20%</text>
+<path d="M634.0,430.0 V258.0 Q634.0,254.0 638.0,254.0 H702.0 Q706.0,254.0 706.0,258.0 V430.0 Z" fill="#f47230"><title>20 unseen test messages, Keywords, second word list: 55% (11 of 20)</title></path>
+<text x="670.0" y="246.0" font-size="15" font-weight="700" text-anchor="middle" fill="#191919">55%</text>
+<path d="M708.0,430.0 V130.0 Q708.0,126.00000000000001 712.0,126.00000000000001 H776.0 Q780.0,126.00000000000001 780.0,130.0 V430.0 Z" fill="#00b894"><title>20 unseen test messages, AI (gpt-oss-20b): 95% (19 of 20)</title></path>
+<text x="744.0" y="118.0" font-size="15" font-weight="700" text-anchor="middle" fill="#191919">95%</text>
+<text x="670.0" y="458" font-size="15" text-anchor="middle" fill="#191919">20 unseen test messages</text>
+</svg>

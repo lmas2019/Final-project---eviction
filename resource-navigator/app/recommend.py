@@ -4,7 +4,8 @@ Rules (see DESIGN_DECISIONS.md):
 - Safety first: crisis / overdose / domestic violence / under-18 contacts come before anything else.
 - Never hide a matching resource for ranking reasons; only drop ones the person clearly can't use
   (e.g. a women-only program for someone who said "man"). Unknown answers never hide anything.
-- Order: fit (how many of the person's tags it matches) -> open to anyone before programs limited
+- Order: programs made for a group the person said they're in (e.g. veterans' help for a veteran)
+  -> fit (how many of the person's tags it matches) -> open to anyone before programs limited
   to a group (unless the person said they're in it) -> applications open before closed ->
   resource type (direct help first) -> accessibility score.
 - A safe place to stay goes through 211: the 211 card comes first, with the CAN tip. Evenings
@@ -166,11 +167,18 @@ class Recommender:
             # "New Haven tenants/residents" is a service area, not a group: everyone here is in New Haven.
             return bool(label) and not label.startswith("New Haven ")
 
+        def made_for_them(r):
+            """A program for a group the person said they're in (e.g. veterans' help for a veteran)."""
+            e = r.get("eligibility") or {}
+            return bool((e.get("veterans_only") and answers.get("veteran") == "yes")
+                        or (e.get("household") == "with_children" and answers.get("household") == "with_children"))
+
         def key(item):
             r, fit = item
             pinned = 0 if (r["id"] == ID_211 and "safe_place" in tags) else 1
             closed = 1 if r.get("status") == "applications_closed" else 0
-            return (pinned, -len(fit), limited(r), closed, TYPE_RANK.get(r.get("resource_type"), 3),
+            return (pinned, 0 if made_for_them(r) else 1, -len(fit), limited(r), closed,
+                    TYPE_RANK.get(r.get("resource_type"), 3),
                     -(r.get("score", {}).get("total") or 0))
         candidates.sort(key=key)
         cards = [self.card(r, fit) for r, fit in candidates]

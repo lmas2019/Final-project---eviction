@@ -1,5 +1,7 @@
 # Resource navigator (Part 2)
 
+**Full write-up: [REPORT.md](REPORT.md)** (methods, results, discussion).
+
 A resource page for New Haven residents. A person picks a situation or describes it, and the page points them to organizations from our reviewed resource list. Safety contacts always come first. A browsable directory lists every resource.
 
 ## Run it
