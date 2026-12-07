@@ -164,7 +164,7 @@ Allowing abstention also matters. An illustrative gate of at least one expected 
 
 ### 3.5 Final replication checks: pending results
 
-**PLACEHOLDER - do not present these checks as complete.** The protocol is frozen in [martian_step5_v1_spec.json](../martian_step5_v1_spec.json). Setup checks passed on training/validation examples; full fits and independent result verification remain pending.
+**PLACEHOLDER - do not present these checks as complete.** The protocol is frozen in [martian_step5_v1_spec.json](../martian_step5_v1_spec.json). Setup checks passed on training/validation examples. The checkpointed model-check run has started; final results and independent verification remain pending.
 
 | Check | Planned comparison | Result to insert after verification |
 |---|---|---|
