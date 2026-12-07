@@ -4,12 +4,11 @@
 Part 2, the housing-resource navigator, is described in [our collaborator's report](../resource-navigator/REPORT.md).
 
 - **Code:** [`scripts/`](../scripts/), with [setup and reproduction notes](#5-reproducing-the-analysis).
-- **Presentation:** [one-page analysis brief](../ANALYSIS_PRESENTATION_BRIEF.md).
 - **Status, December 7, 2026:** retrospective research prototype. First-seed comparison and denominator/alert review complete; robustness checks pending. No operational alerts issued.
 
 ## Summary
 
-We built a pipeline to estimate monthly eviction-filing pressure across census tracts in legacy New Haven County. The intended users are housing-support professionals deciding where to investigate sustained pressure and emerging increases. The project compares simple filing-history forecasts, regression, tree models and MARTIAN, a neural model developed for Dallas that combines filing history, regional labor indicators and neighborhood characteristics.
+We built a pipeline to estimate monthly eviction-filing pressure across census tracts in legacy New Haven County. The intended users are housing-support professionals deciding where to investigate sustained pressure and emerging increases. The project compares simple filing-history forecasts, tree models and MARTIAN, a neural model developed for Dallas that combines filing history, regional labor indicators and neighborhood characteristics.
 
 The first-seed comparison did **not establish a consistent advantage for the more complex model**. For the following-month target, the six-month historical average had mean-fold RMSE **1.831**, versus **1.840** for MARTIAN, and lower mean absolute error (**1.205 versus 1.267 filings per tract/month**). Results depend on horizon and metric. We also found that uncertain renter-household estimates can dominate rate-based hotspot lists: updating one tract's denominator changed the same forecast from about **82 to 8.5 filings per 1,000 renter households**.
 
@@ -44,7 +43,7 @@ Filings are **cases**, not unique households, completed evictions or homelessnes
 | ACS structural inputs | Eight author-code variables, derived from official detailed tables, using 2017-2021 and 2020-2024 vintages | Annual five-year estimates, not monthly measurements; exact subject-table numeric agreement remains unverified |
 | Rate denominators | Renter-occupied households; frozen 2021 estimates in the original benchmark, released-vintage estimates in the later audit | Survey uncertainty, zero estimates and vintage changes affect rates |
 
-We verified historical tract identifiers against Census geographic relationships, including Connecticut's transition to planning-region county equivalents. The city experiments used 32 New Haven tracts; the county expansion contains 198 candidate tracts. Undefined ACS percentage denominators leave **192 complete cases in the older vintage and 189 in the newer one**. Missing values are not replaced by zero. Source and geographic details are in the [county audit](../COUNTY_REPLICATION_SCOPE_AUDIT.md).
+We verified historical tract identifiers against Census geographic relationships, including Connecticut's transition to planning-region county equivalents. The county study frame contains 198 candidate tracts. Undefined ACS percentage denominators leave **192 complete cases in the older vintage and 189 in the newer one**. Missing values are not replaced by zero. Source and geographic details are in the [county audit](../COUNTY_REPLICATION_SCOPE_AUDIT.md).
 
 The eight ACS measures are renter households; four renter-householder education groups; renter households earning below $20,000 with housing costs at least 30% of income; renter households with zero/negative income; and the poverty percentage among families receiving SSI/cash assistance. Some are derived from detailed cells to match the authors' subject-table definitions. The [architecture specification](../MARTIAN_ARCHITECTURE_SPECIFICATION.md) records the exact identifiers and qualifications.
 
@@ -90,11 +89,9 @@ The primary eleven-labor-feature comparison has **nine eligible issue months** w
 
 These historical periods had already been examined during project development. Assumed publication lags and revised source files also limit the as-of reconstruction. Therefore this is exploratory retrospective evaluation, not a prospective trial.
 
-### 2.4 Comparators and earlier experiments
+### 2.4 Comparators
 
-The county comparison includes last observation, trailing-three and trailing-six averages, same-target-month last year, ridge regression, random forest, histogram gradient boosting, a flat neural network, a single LSTM and MARTIAN. Methods share eligible test keys within each horizon/input version. The agreed minimum suite is complete at seed 1710; additional Dallas-paper comparators such as SVR, XGBoost, LightGBM, GRU and TabNet are not included.
-
-Before this comparison, we tested OLS/ridge monthly filing rates, calibration hypotheses, direct three-month totals, tract-level errors, missed increases and a separate logistic increase classifier. Calibration results remained exploratory; the user retained uncorrected forecasts.
+The comparisons presented here include last observation, trailing-three and trailing-six averages, same-target-month last year, random forest, histogram gradient boosting, a flat neural network, a single LSTM and MARTIAN. Methods share eligible test keys within each horizon/input version. These comparisons are complete at seed 1710; additional Dallas-paper comparators such as SVR, XGBoost, LightGBM, GRU and TabNet are not included.
 
 ### 2.5 Evaluating hotspots
 
@@ -106,7 +103,7 @@ For planning, we separately examine sustained filing rates and expected increase
 
 ### 3.1 First-seed county comparison
 
-![Following-month errors for ten methods; lower is better](docs/model_comparison.png)
+![Following-month errors for nine methods; lower is better](docs/model_comparison.png)
 
 **Primary input version, following-month target, seed 1710.** Errors are filings per tract/month. Each row uses the same 1,725 examples across nine issue months. Mean-fold RMSE weights nonempty folds equally; pooled RMSE and MAE weight examples equally.
 
@@ -117,7 +114,6 @@ For planning, we separately examine sustained filing rates and expected increase
 | Gradient boosting | 1.848 | 1.847 | 1.236 |
 | Random forest | 1.874 | 1.853 | 1.242 |
 | Single LSTM | 1.879 | 1.873 | 1.302 |
-| Ridge | 1.914 | 1.883 | 1.303 |
 | Flat neural network | 1.920 | 1.909 | 1.306 |
 | Three-month average | 1.927 | 1.967 | 1.257 |
 | Last observation | 2.379 | 2.356 | 1.446 |
@@ -127,22 +123,21 @@ The six-month average has the lowest **MAE at all three targets** and the lowest
 
 The completed run contains **270 method/fold jobs, 81 neural fits and 137,610 predictions** across both input versions and all horizons. Independent checks reconciled source outcomes, common keys, date alignment, missingness, metrics, output bounds and locked input hashes. See the [full evaluation](../MARTIAN_STEP4_EVALUATION_RESULTS.md).
 
-### 3.2 Earlier city analyses
+### 3.2 Supplementary increase classifier
 
-| Experiment | Main finding | Interpretation |
-|---|---|---|
-| Monthly OLS/ridge, corrected evaluation timing | Rate MAE 2.147 for selected uncorrected regression versus 2.099 for six-month baseline; 544 examples | Added predictors did not improve the primary error measure |
-| Direct three-month-total regression | Rate MAE 4.178 versus 4.270; count MAE 4.010 versus 3.916 | Small equal-tract rate gain, worse count accuracy; a five-window nonoverlapping comparison favored the baseline |
-| Logistic increase classifier | ROC AUC 0.604; Brier 0.1150 versus pooled-frequency baseline 0.1165; 73 events in 544 examples | Modest discrimination and small probability-score gain; a 0.5 threshold produced no alerts |
-| Error and missed-increase diagnostics | Average error, local rank accuracy and surge detection can disagree | Improving count error alone does not establish useful early warning |
+A separate logistic classifier tested whether next-month filings would exceed the frozen recent-history reference by at least two cases and two filings per 1,000 renters. On 544 examples across 32 city tracts, it achieved ROC AUC **0.604** and Brier score **0.1150**, versus **0.1165** for the pooled-frequency baseline. There were 73 observed events. A probability threshold of 0.5 produced no alerts.
 
-City and county metrics have different samples, targets and sometimes units; their numbers are not directly comparable. The [timing-corrected monthly report](../BIAS_CORRECTION_RESULTS.md), [three-month experiment](../THREE_MONTH_MODEL_RESULTS.md) and [event-classifier report](../EVENT_PROBABILITY_RESULTS_V1.md) retain the detailed comparisons.
+This shows modest discrimination and a small probability-score improvement. It is a separate binary-event task; its scores cannot be directly compared with the county count-forecast errors. See the [event-classifier report](../EVENT_PROBABILITY_RESULTS_V1.md).
 
-### 3.3 What the map shows
+### 3.3 Geographic comparison: observed pressure and forecasts
 
-![Historical city comparison: observed, six-month average and regression filing rates](docs/city_rate_map_example.png)
+![August 2026 county filing rates: observed outcomes, six-month average and MARTIAN](docs/county_following_month_rates.png)
 
-*Illustration from the earlier 32-tract city atlas, September 2026 target: observed rates, historical baseline and uncorrected linear regression. This is not the county MARTIAN map or a live forecast. Rates use frozen 2017-2021 renter estimates; hatching flags denominator uncertainty, not forecast uncertainty. The full atlas can be rebuilt locally from saved predictions.*
+*Latest eligible primary following-month issuance: July 1, 2026, forecasting August 2026. The three panels share one color scale, in filing cases per 1,000 renter households. They compare observed outcomes with the historical baseline and MARTIAN, without choosing a month based on favorable performance. This is one historical example; the full evaluation table summarizes performance across months.*
+
+The map covers 189 of the 198 candidate county tracts. Gray marks unavailable comparison inputs, rather than low pressure. Hatching identifies 46 mapped tracts with fewer than 100 estimated renter households or a renter-estimate margin of error above 50%. Rates use the ACS 2020-2024 renter estimates published before the issue date. These display denominators differ from the frozen-2021 rate diagnostics in the original benchmark; case forecasts are unchanged. The hatching describes exposure uncertainty, not uncertainty in the forecasts.
+
+[Mapped values](results/county_map_values.csv) and [source/selection record](results/county_map_manifest.json) accompany the figure. The comparison illustrates how two forecasts can produce different local patterns despite similar aggregate count errors; it does not establish reliable alerts or prevention effects.
 
 ### 3.4 Why rate rankings need an exposure audit
 
@@ -208,7 +203,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe scripts\build_part1_report_assets.py
 ```
 
-The committed `eviction-pressure/results/` files are small summaries copied from the frozen local outputs. The figure builder can redraw the comparison chart from these summaries without downloading data or fitting a model. Map/tradeoff illustrations are preserved exports from the completed local audits. Their manifest records original paths and hashes.
+The committed `eviction-pressure/results/` files are small summaries exported from the frozen local outputs for the methods presented here. The figure builder can redraw the comparison chart from these summaries without downloading data or fitting a model. The tradeoff illustration is a preserved export from the completed exposure audit. The county map has its own source and selection manifest; rebuild it with `scripts/build_part1_county_map.py` when the archived prediction, exposure and geometry inputs are available locally. The asset manifest records source paths, hashes and any filtering applied to the report summaries.
 
 ### Full analysis and remaining checks
 

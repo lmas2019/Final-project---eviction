@@ -1,0 +1,25 @@
+{
+  "selection": "latest eligible primary following-month issue date, not chosen by model performance",
+  "origin": "2026-07",
+  "target_month": "2026-08",
+  "mapped_tracts": 189,
+  "candidate_tracts": 198,
+  "flagged_exposures": 46,
+  "reuses_frozen_case_forecasts": true,
+  "denominator": "latest available archived ACS renter estimate released by issue date",
+  "sources": [
+    {
+      "path": "output/martian_step4_v1/all_predictions.csv",
+      "sha256": "68e4ebfdbcc075f48da73e414ed421e6f745161897d821ef8b7b12a2861db41a"
+    },
+    {
+      "path": "output/denominator_alert_review_v1/renter_estimates_2021_2024.csv",
+      "sha256": "3e58ada4cd003c2d6f0f7cc2e3a651f8b322ee6bba958b2b1198da95960aff79"
+    },
+    {
+      "path": "data/county_replication_audit/tl_2020_09_tract.zip",
+      "sha256": "cdd6b1fb73a1fb4070ccbf7ae9fb1aa6595a444080b49aa8fc68c433a5c93dbc"
+    }
+  ],
+  "map_values_sha256": "0e951b8b16f761eeed72697d475f542d17c9cae60ae4b7c750d90f7619375885"
+}

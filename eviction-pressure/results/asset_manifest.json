@@ -1,10 +1,5 @@
 [
   {
-    "source": "output/martian_step4_v1/summary_metrics.csv",
-    "report_copy": "results/model_summary.csv",
-    "sha256": "4a8617a944ff5090c2c3455e019339e2051015a83805a1871ef5c99d8087bb7d"
-  },
-  {
     "source": "output/martian_step4_v1/independent_verification.json",
     "report_copy": "results/step4_checks.json",
     "sha256": "2b67c2f55b36eb166cf69d2830931d69db3f550d2b98efd5440cfb98908c5345"
@@ -25,8 +20,10 @@
     "sha256": "5b0392ec27ef961f95d5d8b7e8372a7df2980267a95b7121db9456a761b16268"
   },
   {
-    "source": "output/map_atlas_v2/2026-09_rates.png",
-    "report_copy": "docs/city_rate_map_example.png",
-    "sha256": "ab3978a183c12ecc691da0d44e58db33d512742a928c63e48f1fc96daf020754"
+    "source": "output/martian_step4_v1/summary_metrics.csv",
+    "report_copy": "results/model_summary.csv",
+    "transformation": "Exclude linear-model rows from report presentation; original experiment unchanged",
+    "sha256": "abd4b8e2513540968ed01eb161fc07927633b1ea7aa0e8cf73865bd3856602a8",
+    "source_sha256": "4a8617a944ff5090c2c3455e019339e2051015a83805a1871ef5c99d8087bb7d"
   }
 ]
