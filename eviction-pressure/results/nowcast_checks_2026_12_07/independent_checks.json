@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "independent_metric_recalculation": true,
+  "all_three_seeds_retained": true,
+  "matched_ablation_keys": true,
+  "matched_spatial_keys": true,
+  "completed_job_hashes_unchanged": true,
+  "scope": "Primary gap1 nowcast only; no completed next-month robustness claim"
+}

@@ -9,12 +9,13 @@ Research project for CPSC 1710, Fall 2026. Two complementary parts:
 
 ## Current analysis status
 
-December 7, 2026: the first-seed county MARTIAN comparison and denominator/alert review are complete. Greater complexity did not consistently improve on simple historical averages. The Part 1 report includes tables, figures and explicit placeholders for pending repeated seeds, branch ablations, geographic transfer and ACS-vintage checks. A separate direct subject-table numeric-validation gate remains unresolved because the Census API requires a key.
+December 7, 2026: the first-seed county comparison, denominator/alert review and completed primary nowcast checks are documented. Three nowcast seeds reveal substantial training variability; the six-month baseline beats all three on held-out tracts. The following-month comparison remains first-seed evidence, with its robustness checks incomplete. The report now incorporates verified results available at the deadline rather than waiting for the full run. Direct ACS subject-table numeric validation remains unresolved.
 
 - [One-page presentation brief](ANALYSIS_PRESENTATION_BRIEF.md)
 - [Full first-seed evaluation](MARTIAN_STEP4_EVALUATION_RESULTS.md)
 - [Denominator/alert findings](DENOMINATOR_ALERT_REVIEW_RESULTS.md)
-- [Pending-check protocol](martian_step5_v1_spec.json)
+- [Completed nowcast snapshot](eviction-pressure/results/nowcast_checks_2026_12_07/)
+- [Full-check protocol](martian_step5_v1_spec.json)
 - [Project roadmap](PROJECT_ROADMAP.md) and [session handover](handover.md)
 
 The maps and model evaluations are retrospective research demonstrations. Filings are cases, not unique households or completed evictions. No prospective alert service or automated allocation of help has been validated.

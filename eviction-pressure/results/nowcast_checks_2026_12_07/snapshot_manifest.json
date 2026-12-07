@@ -1,0 +1,474 @@
+{
+  "snapshot_time": "2026-12-07T16:24:03.035777-05:00",
+  "completed_jobs_at_snapshot": 101,
+  "total_planned_jobs": 306,
+  "complete_primary_nowcast_jobs": 92,
+  "reported_horizon": "prior-month nowcast; NOT following-month prediction",
+  "selection": "all92planned primary-gap1 jobs complete; no selection by measured performance",
+  "protocol_sha256": "f6f315a36ab657f90fee16c12c30f9dd1c3d8c55ff2fb2f5dfc5ae3a6ebcfb28",
+  "jobs": [
+    {
+      "job_id": "0000",
+      "predictions_sha256": "980642f126ac1a795fa7a5a2abfc89b18d758af3b44b63612a7381cb9ecb3aa9",
+      "complete_sha256": "fa3c16dcb33527b7e467c0588e08a0bb8701a0709fe3467ed33b5435e689a90d"
+    },
+    {
+      "job_id": "0001",
+      "predictions_sha256": "39d05d95f64e59a74c44714040b27f7cf386e375bbc06a8315e0ec5f56993077",
+      "complete_sha256": "7211c1d6d560f63e9c840f0ed6a05d622c21cfb2b8513c59655f14eb25bdb486"
+    },
+    {
+      "job_id": "0002",
+      "predictions_sha256": "092594b7f69454d825f4c88cfe6d440d21605cf89e3cb63bb8caa77292fe7719",
+      "complete_sha256": "4f321993614caa1081404cd7e1650ad36b2a84ea2cb9a73339be2ce1b2296359"
+    },
+    {
+      "job_id": "0003",
+      "predictions_sha256": "9dd9819db16cbce3bc3e01a4af68859a7f09c58d72d9bae7e8c9a3e5ce1f564c",
+      "complete_sha256": "2e210be1c57f436d00bab6dfc9ee3fa379d8f46b0e84c20d2b945c7ab4423be4"
+    },
+    {
+      "job_id": "0004",
+      "predictions_sha256": "314a0df1a0e9ea6fb55f43522aee06137a6b817c7e83e45eb7ca63aff75c9e25",
+      "complete_sha256": "85e644e4917c9564f2c395cfc88189711b301e0400c698b548ecd489b08370fb"
+    },
+    {
+      "job_id": "0005",
+      "predictions_sha256": "188442242a6d5e2fe13851b79de332bc8ea4d938570e01b521f43b6ea1c01014",
+      "complete_sha256": "17438df49607dc2e3d255917d6f047c771acdf0443ecda2731d23c5258c2e373"
+    },
+    {
+      "job_id": "0006",
+      "predictions_sha256": "3f2059749d932bab0892e38677391e4c0ca0529f2f14cb238a9a256bd8acdab9",
+      "complete_sha256": "120670053c860ea25ba7ca862ef9924bdaf01596f09041befde2170db0f52efd"
+    },
+    {
+      "job_id": "0007",
+      "predictions_sha256": "9800bdd06909aa9ee2fbf8796f0a65dfc2cd1e66be5976fb9d267a0ecef31082",
+      "complete_sha256": "01dd25ea8832804acba8e7737c62531eb5e30eed56ad2fee569089e4c832c81f"
+    },
+    {
+      "job_id": "0008",
+      "predictions_sha256": "f54bdab2149e53eba93ceadeeed8472d851a3522b7cb3cfcd37dea07f98200ac",
+      "complete_sha256": "1341e035068b40ef0030545e4d91c1ee5b791dd7acdacb7211225183a61b12b6"
+    },
+    {
+      "job_id": "0009",
+      "predictions_sha256": "50ea89a198f2e6dae1673ba1a466815d4b2bea43e6530d0d22a05f37c22b9d86",
+      "complete_sha256": "eca0b0e82847c029d96a94f49837a97be7b97392c49272609d4ba15ae2b83a26"
+    },
+    {
+      "job_id": "0010",
+      "predictions_sha256": "1072706d0cd2cbce602a8c6cb03c17169ef7acfdf879737d7d0f7f9896d6d2f8",
+      "complete_sha256": "d646f47f37c0688aa6ad7b6c80776731a828918a604760728aa69c1f4502774c"
+    },
+    {
+      "job_id": "0011",
+      "predictions_sha256": "32d3d3adcb4681f7a6a71174e8beaea29d7a7159cf60f6dcb0c5cbc8241d1244",
+      "complete_sha256": "4fd0f507480431310bc647c724c59c6d7de4d5435359f4541477959a65c37b5d"
+    },
+    {
+      "job_id": "0012",
+      "predictions_sha256": "54a221a8de7f91221198840c3e9fefb5b836bb80ef5e43d02511b3674a6c0b5a",
+      "complete_sha256": "4c2aa044b120dbc492fd9e3cf408b1ce0d42b8720da9e016282066b6a8d616fd"
+    },
+    {
+      "job_id": "0013",
+      "predictions_sha256": "d09689497b8b9005689e1d5d9e92b04d449848ebe682b259cad3dea43796fdea",
+      "complete_sha256": "ba9ab5a7e67ddaaa6ca4c112faaeec54612a80fa87905a6476827c9240416e05"
+    },
+    {
+      "job_id": "0014",
+      "predictions_sha256": "2a7971958fb7b8fc5f211c2036a85fff9b42046fd96564d88deb7e49cda05e69",
+      "complete_sha256": "c29489e02f4a16b656cd73e05f3f56813aabf64ae1b2b8065d27950f798722ae"
+    },
+    {
+      "job_id": "0015",
+      "predictions_sha256": "c0bb52cb3adbabc1571595e46d2b3f87ba7a6f38ab2f508fe91480e37556f8b4",
+      "complete_sha256": "5a9cb913ed31f8475283e8021dc19e7d555b22aad66ff2c64b671dd163200555"
+    },
+    {
+      "job_id": "0016",
+      "predictions_sha256": "e0bafdbb77b2dd096fa8ae9a5c61eba1948d4ae0b532bd4c2f8d44d7c298255f",
+      "complete_sha256": "b562d5faec4f059c3be342f6f28005cde26157f835aa93978a23e2b25d343987"
+    },
+    {
+      "job_id": "0017",
+      "predictions_sha256": "3a44f256a7929ad0a07e454179677345d2f48d424f8cff51a3e8108892eab1e7",
+      "complete_sha256": "3633ae1fd76e549a29dd1439802714601d67ef87ff812407cfecfb32feefdac7"
+    },
+    {
+      "job_id": "0018",
+      "predictions_sha256": "dd734e7d6dd4d86755b729d88d687527e4b88ed8a4a82408149bad5a43183feb",
+      "complete_sha256": "3073654d230af7338cf23858d0257ecd87c03a79d9a2da60bdae373134852492"
+    },
+    {
+      "job_id": "0019",
+      "predictions_sha256": "0f052749486005eaef4540eb0bda37a525c5957c462c2f9cd40f8fe742303592",
+      "complete_sha256": "c8b91db28d4ffbe799fd2ca49fb77794aaf5244128201adc71e82ae2fe45ae2c"
+    },
+    {
+      "job_id": "0020",
+      "predictions_sha256": "d52378ed4da9f9fa0dd2066604a5177d267a816f8ba29ac537b6323072ac3af4",
+      "complete_sha256": "03574cd65b7f423560d24f9b591389ba75a8eafcf0a609fd79b8f0f6e70ae551"
+    },
+    {
+      "job_id": "0021",
+      "predictions_sha256": "b4628fe7d8682ba6c4b7782e7a6832e7fa7a91f2097cd4543823c96b22d8f6bb",
+      "complete_sha256": "8e77ca5d86d0008589d86b48a8001a3d8c2a26c8796d967c9b73a1774cc283a6"
+    },
+    {
+      "job_id": "0022",
+      "predictions_sha256": "8b6eb0bcc7a27c1b06945e2414563f8062325064d5883655c94ed65af450cdb4",
+      "complete_sha256": "1cbaa3a575eb04a81900db58bd600c6082bbab7d181cfd3218614456db60e1f3"
+    },
+    {
+      "job_id": "0023",
+      "predictions_sha256": "02d5d67343735dc33dd702c92e9c0d8075c17b956e355541f8b0a2e5f8cc03d3",
+      "complete_sha256": "9b4dd7db152992014e05226f41c5301f927d6486c4f9ce8d217474ea538bb50c"
+    },
+    {
+      "job_id": "0024",
+      "predictions_sha256": "67bbbdfc0d7a447b89268544ca4c06839e0e85786bb96aff92dd6df9351e2b09",
+      "complete_sha256": "e7de49dfc639b890949d0fc66cb530917016cf5b11b6472ae21033445299c94f"
+    },
+    {
+      "job_id": "0025",
+      "predictions_sha256": "30f26513f4d662cb1c4b71fae568c4d0297d9891818d423460e716fb55664bce",
+      "complete_sha256": "31ab06cae1e45246ac37b0cee3193ffc32b14fb3320415c9ab571fc16dc5748f"
+    },
+    {
+      "job_id": "0026",
+      "predictions_sha256": "77f192abd5704bd2a4b7a32e7f3dee186bee9c9f99fdf3f45218b77e8ea592fa",
+      "complete_sha256": "23eb4ee8f6f59283549054108153666cbf6cfac58d5615671ebf6ca7abbc3362"
+    },
+    {
+      "job_id": "0027",
+      "predictions_sha256": "ef23ba042f96ea73763158e1e0f3bfa8896cfdb388d353bba6cbd568733ffe27",
+      "complete_sha256": "8fb7ab3f933e86581d5a703864d2e07eb97ed87ca8bded8ef17c8df214c59f2b"
+    },
+    {
+      "job_id": "0028",
+      "predictions_sha256": "0c9ef6e63528338f3ea9019715ba02f142b711872494feb540f4b5218d13a619",
+      "complete_sha256": "0973d2ebff1a8fd0d2ad631ef42da840c568878a9ba133d374e37af89f3c2380"
+    },
+    {
+      "job_id": "0029",
+      "predictions_sha256": "e64e3dd24f6b116b12604cefd08f69a17ccd0df528bd19e9f043d2555dc962b5",
+      "complete_sha256": "1dc6fa1b7ca8342975ae6565513cadec2a7a0044ca2c38baf3eb0f0f9870e110"
+    },
+    {
+      "job_id": "0030",
+      "predictions_sha256": "9e7bf2630eb5e2fe2c671ef6ceaae149410b0146f1fad105cbbeaec5934a3175",
+      "complete_sha256": "a51c83c12e106c1f16e963f801bb1e8d2be8e5851393bea7ba2e72cdf107d144"
+    },
+    {
+      "job_id": "0031",
+      "predictions_sha256": "81d3e34a991716a4929422545ac70b8d41f6c60f8668ef0a4f45b8f291bfcde9",
+      "complete_sha256": "3a25ab047c6740ccc9acfcab5b78654fe75433afb0f1b244499d8be0919a5f0e"
+    },
+    {
+      "job_id": "0032",
+      "predictions_sha256": "e7ca222eed9bdef19af0cb39f0029ad33fdfc2e06820f66c7e2e5ffbc971cafe",
+      "complete_sha256": "2cffb5aec53518fa0a4ac0c8b6ff1ad468ce84b1275641e8291f9d143049823c"
+    },
+    {
+      "job_id": "0033",
+      "predictions_sha256": "7381aaaf2f43044df9b13576a80c98cb78c8ef1e84d90a34eb476e67f7923657",
+      "complete_sha256": "8725f73995c8d5c133a135e919d2d3420510bb5405621ef3a1029fd73444e4d7"
+    },
+    {
+      "job_id": "0034",
+      "predictions_sha256": "eceb102344378b6133efe2e162f6e6b12d898b87f36ef64d67ffd97f0a51208f",
+      "complete_sha256": "3149f75bd87e852e7cf24160feba48ac01a88732cdb0f114dbff775280269577"
+    },
+    {
+      "job_id": "0035",
+      "predictions_sha256": "83b39083b096f205240bc26f63368dcc91c633441c451e135a6c98ae297bd0b4",
+      "complete_sha256": "d7eb7751bcf28af6bec503bad32c7e73d5c4583700b685910ad8c45d3eb64dcc"
+    },
+    {
+      "job_id": "0036",
+      "predictions_sha256": "5c075274ebe8b6d75f3c1499760fe448effe7f2c85a4d4c42b24acbb8930cb3e",
+      "complete_sha256": "aae996b8b3c0ad2ed161d945409eeed1f77fbee2db3c2adbfd934e80cb3f18a7"
+    },
+    {
+      "job_id": "0037",
+      "predictions_sha256": "55f5f4f27998f1e0559136f013a4507a26df19d77570568b80f77f0e3ceea4e3",
+      "complete_sha256": "2fdb5f45804d953e418b8589ac4a78fa925aefde80060fe00936c2e39b04a6c4"
+    },
+    {
+      "job_id": "0038",
+      "predictions_sha256": "7be63129b37c9c2a548384ab3b4a1487d04d2c2687c27e24269e30cc3ee51f98",
+      "complete_sha256": "76383bee52902ba501c913b9139bd606ff0c67cc78793fe647a873e6e6807bd6"
+    },
+    {
+      "job_id": "0039",
+      "predictions_sha256": "cd2d99637a217195ab9c7a848fd6f14dfdc3ab74911f50bf45b33d7e494ab58e",
+      "complete_sha256": "c09f955f08f1fb7e1acf2fcab44c8110f3259f398b4c835812af80eefe9a5b60"
+    },
+    {
+      "job_id": "0040",
+      "predictions_sha256": "2c0ac056b89823f024b37282f4d5d98635f3e2cd580e541361581df734148aab",
+      "complete_sha256": "b5c222014d91e40aec5f33dc250024ce347161d55a0bd99b57f5300ebec23309"
+    },
+    {
+      "job_id": "0041",
+      "predictions_sha256": "8f4fc8c6d933aad0e5716c07e197629f508987a494db227ab6bccf256ad42c82",
+      "complete_sha256": "00dac46e9485eacd95c4bdcf3e54d615fea8a591ad83d9f818adc69a37252d62"
+    },
+    {
+      "job_id": "0042",
+      "predictions_sha256": "25b9ca1109744706ff65b3ca4cf4a02842251601d94ab4fc25cb83474b7b3549",
+      "complete_sha256": "c90ec1fd9ef9a2a929baa3cd81756c439e7c221404bebefb31f707cb8b2c8444"
+    },
+    {
+      "job_id": "0043",
+      "predictions_sha256": "05ae52b8a100a0c6b7ae03f62f6e6955e21ce6b796748810cae49c14e6f8d187",
+      "complete_sha256": "b04714e5ca99e6d61ab310c68b825e422286b6a6f5dfc0c74ab14c4cf3162c3f"
+    },
+    {
+      "job_id": "0044",
+      "predictions_sha256": "a375c7dbf057b70ed830f2111c268a8f1ff256d8a1598d0d2a692b331b91be69",
+      "complete_sha256": "6d72f568c4275f95a3a756dffffebcdb19b76381e495f955f0f97edba25782b9"
+    },
+    {
+      "job_id": "0045",
+      "predictions_sha256": "61a8542c9ffdd23b1b67a3f45e6362ac07b129af4bb67e24f60cce5b797d961f",
+      "complete_sha256": "bcf91eaa362e3ca490b3e23aaf12cb663f340b83283424aca6fc8830742a3a2a"
+    },
+    {
+      "job_id": "0046",
+      "predictions_sha256": "98c8fa1e276410453e1143237642402034e12ddff0f6f508982440332662b07d",
+      "complete_sha256": "e7d6b7a4b7453920358e2461fd330fa5fb9f02f75062ea7a75d104ed82c8b700"
+    },
+    {
+      "job_id": "0047",
+      "predictions_sha256": "30992fea4790f57932991157989eab2db8ffa531a711a6b56cb17b86497ce9e7",
+      "complete_sha256": "fc97f53b4b63f4c43bab38c366aa7471006cbae73698f178b08924abafeba1a8"
+    },
+    {
+      "job_id": "0048",
+      "predictions_sha256": "446ed694f29fc8c411d1a23e6926ed00275c214bd1f3d5dff6d4bd2c10d8f642",
+      "complete_sha256": "3f3055af1958422413eafae4f94cf317de6e983600518f0f65650efe16cd1dbc"
+    },
+    {
+      "job_id": "0049",
+      "predictions_sha256": "f71581873f706d40add9d1b6ef476098b199c65f72301ad800e143ad28d09861",
+      "complete_sha256": "ff07033dfdabc51899bc01a94074618516a878f8fa9476ddd8f16134baacbf81"
+    },
+    {
+      "job_id": "0050",
+      "predictions_sha256": "1d22a0ab74e2b8840b0f553706e53e84d43f04e122dd6e2c74ed37b47f480e6c",
+      "complete_sha256": "13429b146d32f0c00fc50025241592c92f83569152cb3534abbf3df0beb03cd8"
+    },
+    {
+      "job_id": "0051",
+      "predictions_sha256": "c107bf14230d51ba5df6bfb1a7cfee71a7ce6370c62c54c6bf3f6f235e184128",
+      "complete_sha256": "69a907b4500f05d9e8ab4160e27001d9bdd0e1d437c6d293f8a351fb3837f41f"
+    },
+    {
+      "job_id": "0052",
+      "predictions_sha256": "8baba6f5cc653bda3742f44b7a1b28bdc7e94b3f238b312d2f1b1502bce61b02",
+      "complete_sha256": "ff0aa28baba862241c779ada1e3bb5b7eac0ac08a9026518e7a34ebfa94250dd"
+    },
+    {
+      "job_id": "0053",
+      "predictions_sha256": "8e19999756c7c2ff04217457757465c0faa4ba3536d1f755cace6bbb63e99cb7",
+      "complete_sha256": "9294d94e7a8030da20f192e81d1fc248e7bbd45f4781b6f08def6b9daba478d6"
+    },
+    {
+      "job_id": "0054",
+      "predictions_sha256": "2ae796abadc61af1f195c6608a1fc84611d4edbe11711f1692709d668a11cb69",
+      "complete_sha256": "71023b6572f2119a36a794560a8e789be613071dc49ca40d973a5cedf396e1c6"
+    },
+    {
+      "job_id": "0055",
+      "predictions_sha256": "a344f70f0a85692ac24901187c300aaa5be91bccd6e623a3433f7ac7521b4e9f",
+      "complete_sha256": "f02d56edcdfd4ce85046a567b634eaa2149284d3472066d6949a3b73bd58f3d7"
+    },
+    {
+      "job_id": "0056",
+      "predictions_sha256": "691858f5fa16f95e3359be6a9ccd72db57c161293684dab7116f450f30552979",
+      "complete_sha256": "dc266e33e4c4ceeb941ab3d90184f2ccabe88a81bd28fc89288f4b2595714879"
+    },
+    {
+      "job_id": "0057",
+      "predictions_sha256": "fbf608228504848057960bb7f5ac5bfa433ee967b86bdfb6ab54e71a93217a65",
+      "complete_sha256": "f9de48355093b853dd6388d9b954044b525767e2cbc271205acba255cb3d6714"
+    },
+    {
+      "job_id": "0058",
+      "predictions_sha256": "23ddabeb010ccfe0766464456e7696db0a88455ea2279a0444ec25d3d1031101",
+      "complete_sha256": "6e10cea3674f133a2f9cb8e1312ef8c7e46eb3f56b62050c542acef603148a54"
+    },
+    {
+      "job_id": "0059",
+      "predictions_sha256": "319515281643bb79cc4b3dd87b54332b40f4f2030fe2d8eb11d125f71116c297",
+      "complete_sha256": "4fd0c71976919cc24c6f07aeb1740b70640e28ce6e8aa7631de81e7518c385bb"
+    },
+    {
+      "job_id": "0060",
+      "predictions_sha256": "b4fa4b0d25f55ed3f70995d9fb96e46be25efe401979ffbdf2a72f302e1dc2b3",
+      "complete_sha256": "03840a834a454780e58f85576802d9040ce30de695caab3924005778bd10ee8c"
+    },
+    {
+      "job_id": "0061",
+      "predictions_sha256": "2b92715c53ddbd5ca5f362f656754a6573c9aa7d96c776390c9d66bc75a5f274",
+      "complete_sha256": "9e4da2cae0b213d5524674b4b114ada7cdd7e510b7dbee8c3b080ba71d35734a"
+    },
+    {
+      "job_id": "0062",
+      "predictions_sha256": "3782752cd2260da75c193a4f34a9fe05503eaa2babac624e40edc69e390b797a",
+      "complete_sha256": "7e9473a7641c852c053110229fcf759a50631c74213768ba77264a161358b698"
+    },
+    {
+      "job_id": "0063",
+      "predictions_sha256": "303cc68beafde589fa4fba173a052b5f3bde644177c43f57bbc0b3f8aac3687d",
+      "complete_sha256": "0b49ea7f230107679341af2193f95ded29c2add6e160ea126b9e333c43039036"
+    },
+    {
+      "job_id": "0064",
+      "predictions_sha256": "efd5f96e915699feb9c47a7cd76bd269c14f25dff23ecced6602ac1ab00cd722",
+      "complete_sha256": "ff60bf38612c4c7e4ad746f7f12b72aef8ea3489e2eb7e0c67a24ae679722f5b"
+    },
+    {
+      "job_id": "0065",
+      "predictions_sha256": "2da198964df2780f9e24d5020804d5714050fc424246c924d2eb94683e33dc16",
+      "complete_sha256": "ab92aeaca6d650eaf7eab4a1531bc96069996f95636b37e3e257bf711d612a05"
+    },
+    {
+      "job_id": "0066",
+      "predictions_sha256": "20ca08436b217021f35c79ff87abbc57f458fbf5ed60e356a1f9b365ef60eebb",
+      "complete_sha256": "af098c466c3ee7f5b7ce0d5441080b0dc0388a522e5c4ba005d7a4c77a8848a2"
+    },
+    {
+      "job_id": "0067",
+      "predictions_sha256": "a644513beb666afdecf6e0c4ec1b5450a1497f24576b62df2d9f5149a8f8af38",
+      "complete_sha256": "50759d2c81dd1731770bd8cb63eda44726196450f4f225928599b0f9c10a9048"
+    },
+    {
+      "job_id": "0068",
+      "predictions_sha256": "c2dc3ee319da28f782252a3af3dcceef7174cd0690e83c7e0f974153867a3f58",
+      "complete_sha256": "e867662d029c280d6715cf998aad7738544771dd977a82914ff51664b31d0b0d"
+    },
+    {
+      "job_id": "0069",
+      "predictions_sha256": "138745aa31e29c8fff313c439c5e1329d352e8b6f036676e625935b7b7f42dd8",
+      "complete_sha256": "222a4ae6d9161eec79a19740dec7fa3d74105ffdfa17b910e6efd0448862909d"
+    },
+    {
+      "job_id": "0070",
+      "predictions_sha256": "adc8aa4f6f8849c5a993ed36a0818ecc16da87d8e54bb3e5d20813062116a67f",
+      "complete_sha256": "50bc98c6f712b11eff3d04b07852cf6821ba76eb6f799730b2aca6dbd5e8c072"
+    },
+    {
+      "job_id": "0071",
+      "predictions_sha256": "d68fb45511233447b63056e6da51bd7a413b41bf0ae504caa40cd2b24636deff",
+      "complete_sha256": "f0215d272f2de2db2826ac1aed79c01f1778ba4c3ad5729a48ccec64da4a0423"
+    },
+    {
+      "job_id": "0072",
+      "predictions_sha256": "6aa2407ff79cd7650a8ce31a4a404e122235b211078b4f0b1d45e00001e4004a",
+      "complete_sha256": "2b18ef783ae11c8dcae5ec1cc5a403ca6737ed5d496effb3d8a3939e1e5eb843"
+    },
+    {
+      "job_id": "0073",
+      "predictions_sha256": "dbebc439ededfe67829f8d57e589878e03973b273a03d8032bcafa3e7a81ffc3",
+      "complete_sha256": "73d2f3b1a34eec333bc2146ece0c699dba4d29bb70c5ddecd4507c926333f323"
+    },
+    {
+      "job_id": "0074",
+      "predictions_sha256": "5a8f2c77326bff2d65e68370a986c16581e5d3b1e1280385162b7aa05c89c5f7",
+      "complete_sha256": "9def614db39a98ac71e24e07013fd853cf06fa4793aba3aa6588db714ddb7c29"
+    },
+    {
+      "job_id": "0075",
+      "predictions_sha256": "e63761b7fb0eb08a392e67a9ab4d0ca50a980af3e79d198ae5cf6f26736212ce",
+      "complete_sha256": "5e6f41bb840c56badb773e73a33bb1b8ce6e1393c2d27eb79413fb36c7288626"
+    },
+    {
+      "job_id": "0076",
+      "predictions_sha256": "8942b6110152f28a09f198ea92e6e20c5393c51528d65c7535a35e9484831203",
+      "complete_sha256": "97f7885b9cc20debeb730b03a88c8c318a1e245f9b1f6ce73f17f5e1f40926cb"
+    },
+    {
+      "job_id": "0077",
+      "predictions_sha256": "c94189356059276a6f40cddeec280514ea778be2d3ccb8e66d8541ae9e1abd33",
+      "complete_sha256": "74952bbdff6b30be9468056bec666e0860d10bf390b70f5c0d75b22decb3e977"
+    },
+    {
+      "job_id": "0078",
+      "predictions_sha256": "f8b37c3fbc14698012af6b5cb4dbf53887c4bd4ce852212d08c450958cb24210",
+      "complete_sha256": "f9f668170f66ac29590e5964381ad7eec040d1cfc99f7631919cdaa86470dae9"
+    },
+    {
+      "job_id": "0079",
+      "predictions_sha256": "76a0bef914545c255337330a6556ae540c6672d3e8cb5c560485d6a500b3e216",
+      "complete_sha256": "d2888eff7789f0fc549dab18d83137efd25d3715f90bd2de2dd9b57b13ac63ce"
+    },
+    {
+      "job_id": "0080",
+      "predictions_sha256": "7f8c20fbf66b035868311034899f94d75bfcb661e4e9d70cc25ec5f997bc5836",
+      "complete_sha256": "44045ab117498776c87f3e1e90d31f481fbfbe6dbe78ffee74a91edf9a583c56"
+    },
+    {
+      "job_id": "0081",
+      "predictions_sha256": "5f10f730c5bb8d241509d8b6a477f8e1148686d7a4fc5bd97d0c4d56d7406661",
+      "complete_sha256": "11428454baad90323fda98dc729b667aa3c631fb021987416ee378fa5ef96f08"
+    },
+    {
+      "job_id": "0082",
+      "predictions_sha256": "208c4582f088491f820393a750df5217de3f153e92f9bed36d9a9d4ebe758a28",
+      "complete_sha256": "cde42a9d76cc0cdd3606c22ee6c624765b368a75dc07ac282f44134c98801663"
+    },
+    {
+      "job_id": "0083",
+      "predictions_sha256": "71d8ca116e2b668704fd0e3db5d4244cd1a71bd0659e2459ffcd51027a5a155f",
+      "complete_sha256": "60dbb7ebb5a09623b7933517efb8a21cb1024839e6471147ff1aab7504f7b3bc"
+    },
+    {
+      "job_id": "0084",
+      "predictions_sha256": "0651321161956c7a8482bc0d6ac7d02c1d9065a078d59aa766c4c8c73d8f7ec7",
+      "complete_sha256": "6a75d7c1d779c0a8caf67509b5b6886fc4695aca6c583d0ffb4b01a150257bce"
+    },
+    {
+      "job_id": "0085",
+      "predictions_sha256": "32e3052f9749755b794ec4ebb361af98878bcc34a0f3af7664be77d8f2df9943",
+      "complete_sha256": "a17d316820f0262541ba906c6a7c0ca82894da49b2abfb9b1ac30b91b36dc048"
+    },
+    {
+      "job_id": "0086",
+      "predictions_sha256": "acc0ddb9b3885dbe15db451fe6cfd20e4a9dac3963b9db0670ec5c6b7bb783c2",
+      "complete_sha256": "8a33b468f05ffd645bfe79124185063273b7361e8f0829596e1c2cde538a066a"
+    },
+    {
+      "job_id": "0087",
+      "predictions_sha256": "1a17f51906eed37feec48e13857a26f59ce578220da44c30044f3df6fed734c4",
+      "complete_sha256": "602999378bd6df646e45d8388e4c189f72ec9c3e70858bdb36c2cc9e84309ece"
+    },
+    {
+      "job_id": "0088",
+      "predictions_sha256": "18a4015d7fad92e3e4b608602309dbf0c76f45e2916dbd7336b29d0c65687ddf",
+      "complete_sha256": "33678ae6709316562dc4aa7dc55ca1071019d047253a7663b552310347ffdd97"
+    },
+    {
+      "job_id": "0089",
+      "predictions_sha256": "2356e22cbf53954dfa6790e9975a512c44749ae67b0b36a2ca04cafd69af7362",
+      "complete_sha256": "b313e6dd1c8ac3f132d04ebb1e7a1bc98e58b8810534f7413d033ad97545db41"
+    },
+    {
+      "job_id": "0090",
+      "predictions_sha256": "5649ab4d91fe621af4e314d4af897cee7bda16338297d87aa372f3edf1b1241d",
+      "complete_sha256": "f2fc5083e696d443efbda8d915b90cd3aa4d1df1b64cd50d887daafa9ca7ad40"
+    },
+    {
+      "job_id": "0091",
+      "predictions_sha256": "99a987bb5f3271332be22ea9ea5172e60cab3bd3764b594b3efb6c92ee2da359",
+      "complete_sha256": "a448ac240c96f312c39577fa67b9490478973e62b126bf6858d44a30d984f593"
+    }
+  ],
+  "original_prediction_sha256": "68e4ebfdbcc075f48da73e414ed421e6f745161897d821ef8b7b12a2861db41a",
+  "source_numeric_validation": "unresolved",
+  "run_is_not_complete": true
+}

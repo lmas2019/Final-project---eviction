@@ -4,7 +4,7 @@
 Part 2, the housing-resource navigator, is described in [our collaborator's report](../resource-navigator/REPORT.md).
 
 - **Code:** [`scripts/`](../scripts/), with [setup and reproduction notes](#5-reproducing-the-analysis).
-- **Status, December 7, 2026:** retrospective research prototype. First-seed comparison and denominator/alert review complete; robustness checks pending. No operational alerts issued.
+- **Status, December 7, 2026:** retrospective research prototype. First-seed comparison, denominator/alert review and primary nowcast robustness snapshot complete; other horizons remain pending. No operational alerts issued.
 
 ## Summary
 
@@ -12,7 +12,7 @@ We built a pipeline to estimate monthly eviction-filing pressure across census t
 
 The first-seed comparison did **not establish a consistent advantage for the more complex model**. For the following-month target, the six-month historical average had mean-fold RMSE **1.831**, versus **1.840** for MARTIAN, and lower mean absolute error (**1.205 versus 1.267 filings per tract/month**). Results depend on horizon and metric. We also found that uncertain renter-household estimates can dominate rate-based hotspot lists: updating one tract's denominator changed the same forecast from about **82 to 8.5 filings per 1,000 renter households**.
 
-The contribution so far is a reproducible local comparison and an audit of what a hotspot ranking actually measures. **Repeated seeds, branch ablations and held-out-tract tests remain pending; placeholders below will be replaced after those runs are independently checked.**
+The contribution so far is a reproducible local comparison and an audit of what a hotspot ranking actually measures. Completed primary nowcast checks show substantial initialization sensitivity and favor the six-month baseline on held-out tracts. Following-month robustness checks remain incomplete, so the following-month results retain their first-seed qualification.
 
 ## 1. Introduction
 
@@ -157,19 +157,61 @@ These are mean monthly shares on a common comparison cohort. Case capture sums p
 
 Allowing abstention also matters. An illustrative gate of at least one expected excess case and two per 1,000 selected **two areas per month on average**, with none in **3/9 months**. Aggregate precision for the corresponding observed event was **33.3%**, versus **11.1%** for forced top-three lists, but mean event recall was only **2.16%**. With 26-39 qualifying areas per month, even perfect hindsight selection of three would average only **10.35% recall**. This illustrates a capacity constraint, not a proven alert policy. See the [denominator/alert review](../DENOMINATOR_ALERT_REVIEW_RESULTS.md).
 
-### 3.5 Final replication checks: pending results
+### 3.5 Completed nowcast checks and remaining work
 
-**PLACEHOLDER - do not present these checks as complete.** The protocol is frozen in [martian_step5_v1_spec.json](../martian_step5_v1_spec.json). Setup checks passed on training/validation examples. The checkpointed model-check run has started; final results and independent verification remain pending.
+The verified snapshot at **4:24 pm Eastern on December 7, 2026** contains **101 of 306 completed jobs**. All **92 planned primary nowcast jobs** had finished, allowing complete repeat-seed, branch-removal and geographic-transfer comparisons for that horizon. Other completed fits belonged to incomplete groups and are not combined into partial scores. The [snapshot summaries and checks](results/nowcast_checks_2026_12_07/) preserve this cutoff as the background run continues.
 
-| Check | Planned comparison | Result to insert after verification |
-|---|---|---|
-| Repeated seeds | MARTIAN seeds 1710/1711/1712, both input versions, all gaps and folds; reuse original 1710 | **PENDING:** every seed and mean/SD; comparison with fixed-seed benchmarks |
-| Branch ablations | Remove filing, labor and ACS branches in turn; primary cohort, all three seeds | **PENDING:** paired error differences on identical keys; no causal interpretation |
-| Geographic transfer | 99 training-side/99 held-out tracts; training-side-only scaling and early stopping; all minimum benchmarks | **PENDING:** held-out errors and rankings; this retains held-out local filing histories as inputs |
-| Fixed-2021 ACS sensitivity | Primary MARTIAN, matched eligible keys, all three seeds | **PENDING:** error/rank sensitivity; checkpoint reuse permitted only if training and validation inputs are unchanged |
-| Direct ACS subject-table agreement | Compare reconstructed inputs with official subject-table numeric exports | **UNRESOLVED:** direct API returned a Missing Key HTML page; an authorized key or official export is needed |
+**Scope matters:** these new results concern the **prior-month nowcast (paper gap 1)**, under the assumed filing delay. They do not establish the stability of the following-month forecasts in Section 3.1. The full replication is incomplete. The protocol remains frozen in [martian_step5_v1_spec.json](../martian_step5_v1_spec.json).
 
-The run plans **306 new jobs, including 222 neural fits**, with checkpoints and unchanged 200-epoch/early-stopping settings. Only MARTIAN receives new temporal repeat seeds; the other temporal benchmarks remain at their original seed. Additional annual vintages for all eight ACS features are not part of this check run. The original benchmark and later exposure audit remain separate records.
+#### Initialization sensitivity
+
+All three MARTIAN seeds use the same 1,725 tract-month examples, nine issue months and four nonempty folds. Errors are cases per tract/month. RMSE below is the equal-nonempty-fold average.
+
+| Primary nowcast model | Mean-fold RMSE | MAE |
+|---|---:|---:|
+| Six-month average | 1.881 | 1.245 |
+| MARTIAN, seed 1710 | 1.852 | 1.264 |
+| MARTIAN, seed 1711 | 1.865 | 1.279 |
+| MARTIAN, seed 1712 | 2.898 | 2.154 |
+
+Across seeds, MARTIAN mean-fold RMSE is **2.205 with SD 0.600**, versus **1.881** for the six-month baseline. Two seeds modestly improve RMSE, but the third performs much worse; all three have higher MAE than the baseline. The apparent first-seed RMSE gain is sensitive to initialization. SD describes variation across these three runs, not a forecast interval or a formal significance test. We retain every seed.
+
+#### Paired input-branch checks
+
+Each branch removal uses the full model's eligible rows and is paired by seed. Positive differences mean higher error after removal. Removing a branch also changes model capacity and its fusion head, so this is an architectural comparison, not a causal explanation.
+
+| Removed branch | Mean change in mean-fold RMSE | Mean change in MAE |
+|---|---:|---:|
+| Filing history | +0.441 | +0.345 |
+| Regional labor | -0.001 | +0.014 |
+| ACS context | +0.016 | +0.002 |
+
+Removing filing history produces the largest average deterioration. ACS removal changes mean-fold RMSE only slightly; labor removal has a mixed effect across seeds. These results provide limited evidence of reliable incremental benefit from the contextual branches and do not identify an area's intervention needs.
+
+#### Geographic transfer
+
+The predeclared split assigns 99 candidate tracts to training and 99 to holdout. Missing-input exclusions leave **853 held-out tract-month examples across nine issue months**. Scaling, fitting and early stopping use training-side tracts only. Held-out tracts still supply their local filing histories as inputs, so this is transfer of labels across areas, not forecasting without any local history.
+
+| Held-out nowcast model | Mean-fold RMSE | MAE |
+|---|---:|---:|
+| Six-month average | 1.813 | 1.210 |
+| MARTIAN, seed 1710 | 1.844 | 1.287 |
+| MARTIAN, seed 1711 | 1.836 | 1.302 |
+| MARTIAN, seed 1712 | 2.975 | 2.318 |
+
+The six-month average beats all three MARTIAN seeds on both metrics in this completed transfer check. MARTIAN's mean-fold RMSE across seeds is **2.218 with SD 0.656**. The baseline also has the lowest mean-fold RMSE and MAE among the historical, tree and neural transfer comparators in the snapshot. This is a finding about the tested nowcast sample, not proof of performance in a new city or future period.
+
+#### Verification and unfinished work
+
+Checks reconcile source outcomes, identical comparison keys, training/validation label dates, held-out-area exclusion, neural bounds, best epochs and unchanged source hashes. A separate calculation independently reproduces saved errors and seed summaries. These checks validate this snapshot's computation; they do not constitute prospective validation.
+
+| Remaining check | Status at this snapshot |
+|---|---|
+| Issue-month and following-month repeated seeds, branch removals and geographic transfer | Incomplete; retain first-seed results for these targets |
+| Employment-only repeated seeds and fixed-2021 ACS sensitivity | Incomplete |
+| Direct ACS subject-table numeric agreement | Unresolved: official API returned Missing Key HTML; authorized access or official exports still needed |
+
+The registered run plans 306 new jobs including 222 neural fits, retaining the original training/stopping settings. Only MARTIAN receives new temporal repeat seeds; the other temporal benchmarks remain at their original seed. Broader annual vintages for all eight ACS features remain outside this run. The presentation/report can use the completed evidence now, while recording remaining checks as continuation work. No best-seed selection, bias correction or production policy is introduced.
 
 ## 4. Discussion
 
@@ -183,11 +225,11 @@ The run plans **306 new jobs, including 222 neural fits**, with checkpoints and 
 
 ### Caveats
 
-The evidence is retrospective, uses a short incomplete test calendar and repeatedly observes the same tracts. Labor inputs vary regionally rather than at tract level. Historical revisions and publication dates are not fully reconstructed. Only two ACS vintages feed the neural benchmark, creating a possible distribution shift when newer estimates enter validation/test inputs. Three seeds will measure initialization sensitivity, not solve limited temporal coverage. Exact Dallas reproduction remains impossible with the unavailable original helper/data. No model has been shown to prevent eviction, improve referrals or measure unmet service capacity.
+The evidence is retrospective, uses a short incomplete test calendar and repeatedly observes the same tracts. Labor inputs vary regionally rather than at tract level. Historical revisions and publication dates are not fully reconstructed. Only two ACS vintages feed the neural benchmark, creating a possible distribution shift when newer estimates enter validation/test inputs. Three nowcast seeds reveal initialization sensitivity, but do not resolve limited temporal coverage or establish following-month stability. Exact Dallas reproduction remains impossible with the unavailable original helper/data. No model has been shown to prevent eviction, improve referrals or measure unmet service capacity.
 
 ### Future work
 
-First complete and independently verify Section 3.5, then revise conclusions using all results rather than selecting a favorable seed. Next priorities are practitioner review of alert goals/capacity, reliable dated source snapshots, richer annual feature-vintage reconstruction, and a genuinely prospective evaluation. Exposure-aware count regression is an additional candidate, not an already tested result.
+Section 3.5 records the completed nowcast checks. Retain the current conclusions as preliminary and incorporate the remaining horizons when their complete groups pass verification; their completion need not delay this preliminary report. Next priorities are practitioner review of alert goals/capacity, reliable dated source snapshots, richer annual feature-vintage reconstruction, and a genuinely prospective evaluation. Exposure-aware count regression is an additional candidate, not an already tested result.
 
 After the core replication milestone, assess whether ZIP-level 211 help-seeking adds predictive value on aligned observations. Help-seeking can signal distress while assistance may reduce later risk; the model must not interpret it as a causal increase in risk. Indicator displays should support professional interpretation rather than prescribe interventions. Connection with Part 2 should be evaluated as a workflow, not assumed from forecast accuracy.
 

@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "scope": "Completed primary gap1 nowcast groups only; all other horizons and employment-only repeats remain incomplete",
+  "source_outcomes_reconciled": true,
+  "same_temporal_and_spatial_keys": true,
+  "heldout_labels_excluded_from_fit_and_validation": true,
+  "fit_label_dates_verified": true,
+  "best_epoch_and_neural_bounds_verified": true,
+  "original_frozen_inputs_unchanged": true,
+  "no_new_fits": true,
+  "no_model_selection_from_test_scores": true,
+  "source_numeric_validation": "separate unresolved gate"
+}

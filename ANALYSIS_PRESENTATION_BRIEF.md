@@ -1,37 +1,35 @@
 # Eviction forecasting: presentation brief
 
-New Haven pilot | December 7, 2026
+New Haven pilot | Results available December 7, 2026
 
-## Purpose
+**Finding:** simple filing-history averages remain competitive. MARTIAN has not shown a stable forecasting advantage, and hotspot rates depend strongly on renter estimates.
 
-Anticipate filing pressure and emerging increases to inform housing-support planning. Greater model complexity did not consistently improve on simple historical averages.
+## MARTIAN and evaluation
 
-## MARTIAN primer
+MARTIAN combines two LSTMs, which learn time patterns in six months of filings and regional labor indicators, with a network processing eight ACS housing/socioeconomic measures. We adapted the Dallas author architecture to New Haven County and reconstructed unavailable preprocessing.
 
-MARTIAN is a Dallas research model for monthly filing counts. Two LSTMs (neural networks that learn time patterns) process six months of filings and labor indicators; another network processes eight ACS housing/socioeconomic measures. Their outputs combine into one count forecast. We implemented its 16-unit LSTMs, reconstructing unavailable preprocessing; this is a methodological adaptation, not an exact Dallas reproduction.
+Historical averages, tree models and alternative neural models provide comparators. Training uses earlier data, validation guides tuning/stopping, and later months test predictions chronologically. Reporting delays distinguish prior-month nowcasts from issue-month and following-month forecasts. A separate logistic increase classifier had modest discrimination (AUC 0.60).
 
-## Other analyses and evaluation
+## Following-month results: first seed
 
-County tests compared historical baselines, ridge regression, random forest, gradient boosting, a flat neural network, a single LSTM and MARTIAN. Earlier 32-tract city experiments tested OLS/ridge monthly rates and three-month totals: gains were small and inconsistent. A logistic increase classifier had modest discrimination (AUC 0.60; chance ranking is 0.50).
-
-Training used past data; validation guided tuning/stopping; later months tested forecasts chronologically. The county primary test covered nine issue months within May 2025-July 2026; an employment-only sensitivity covered 15. Reporting lags produce three targets: prior-month nowcast, issue month and following month.
-
-## Key results
-
-| Following-month forecast | Mean-fold RMSE | MAE |
+| Method | Mean-fold RMSE | MAE |
 |---|---:|---:|
 | Six-month average | 1.831 | 1.205 |
 | MARTIAN | 1.840 | 1.267 |
 | Gradient boosting | 1.848 | 1.236 |
 
-Errors are filings per tract/month; lower is better. MAE is average absolute error; RMSE penalizes large misses more. The six-month average had the lowest MAE at all three targets. Boosting led mean-fold RMSE for the nowcast and issue month. Pooled RMSE slightly favored MARTIAN for the following month: rankings depend on the metric.
+Errors are filings per tract/month, lower is better. This primary comparison has 1,725 examples and nine issue months. The six-month average has the lowest MAE at all three target gaps. Rankings can change with metric and aggregation.
 
-Rate/alert review: one forecast changed from 82 to 8.5 filings per 1,000 renter households when a newer published renter estimate replaced an older one. Updated rate rankings still concentrated on very small areas. A top-three watchlist does not imply three qualifying surges.
+## Completed nowcast checks
 
-## Conclusions and refinements
+All 92 primary nowcast jobs passed snapshot checks. MARTIAN's three seed RMSEs are 1.852, 1.865 and 2.898, versus baseline 1.881: mean 2.205, SD 0.600. The third initialization performs much worse. These are nowcast results, not completed following-month stability tests.
 
-Priorities: show counts, rates and denominator uncertainty together; define alert targets with practitioners. Repeat neural seeds, remove input branches in turn, and test held-out tracts. Then test exposure-aware count regression and fresher distress signals (211), followed by a genuinely prospective evaluation.
+On 853 held-out tract-months, baseline RMSE 1.813 beats every MARTIAN seed (1.844, 1.836, 2.975). Branch removals show the largest average loss without filing history; contextual inputs offer limited, seed-sensitive incremental benefit. SD describes three runs, not forecast uncertainty.
 
-Limits: retrospective, single-seed neural comparison; missing inputs, assumed publication lags and reconstructed preprocessing. Filings are cases, not unique households or completed evictions. Prevention impact remains untested.
+## Implications and next steps
 
-Sources: [MARTIAN author code](https://github.com/maryam-tabar/MARTIAN./blob/main/MARTIAN.py); [county evaluation](MARTIAN_STEP4_EVALUATION_RESULTS.md); [three-month analysis](THREE_MONTH_MODEL_RESULTS.md); [event classifier](EVENT_PROBABILITY_RESULTS_V1.md); [rate/alert review](DENOMINATOR_ALERT_REVIEW_RESULTS.md).
+Keep the baseline as a serious comparator. Show expected cases alongside rates, exposure vintage and uncertainty. Updating one renter estimate changed the same forecast from 82 to 8.5 filings per 1,000 households. A top-three watchlist does not imply three qualifying surges.
+
+Finish remaining horizons and ACS checks as continuation work, then evaluate prospectively with practitioners. Consider 211 only after the core replication milestone. Filings are cases, not households or completed evictions; prevention impact remains untested. Historical revisions, assumed release lags and missing inputs limit the retrospective evidence.
+
+Sources: [Part 1 report](eviction-pressure/REPORT.md), [nowcast snapshot](eviction-pressure/results/nowcast_checks_2026_12_07/), [original comparison](MARTIAN_STEP4_EVALUATION_RESULTS.md), [denominator review](DENOMINATOR_ALERT_REVIEW_RESULTS.md), [MARTIAN code](https://github.com/maryam-tabar/MARTIAN./blob/main/MARTIAN.py).
