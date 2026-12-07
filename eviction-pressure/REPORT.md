@@ -244,4 +244,6 @@ The controller runs one worker at a time to limit memory pressure, then summariz
 
 ## Acknowledgements
 
+We thank the teaching team of CPSC 1710, particularly Peter Yang for his analysis guidance.
+
 Aggregate filing data come from the Eviction Lab Connecticut tracking data, with local CTData/Connecticut Fair Housing Center context. Census ACS/TIGER and BLS provide neighborhood, geography and labor inputs. The model follows Tabar and colleagues' IJCAI 2022 paper and available author implementation, with explicitly documented reconstruction choices. Codex assisted with source discovery, coding, checks and drafting; the project team directs the research questions and must review the interpretation. No tenant names, case-level addresses or individual risk scores were collected for this pilot.
