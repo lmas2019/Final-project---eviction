@@ -5,7 +5,7 @@ Build a research pilot that helps housing-support organizations in New Haven und
 
 ## Working defaults
 - Start with a reproducible descriptive analysis and transparent baselines. Add machine learning only when data volume, labels, and out-of-time evaluation support it.
-- Use census tract by month as the preferred unit, subject to source coverage and consistent geographic boundaries. Do not silently substitute ZIP codes, neighborhoods, or counties.
+- Choose geographic resolution from compatible observed outcomes and predictors. Current user-approved choice, December 1, is census tract/month for the Dallas replication because acquired filings and ACS join directly. Revisit ZIP-level analysis for the later 211 extension when compatible outcome data is established, and document each geographic change.
 - Forecast next-month filing counts or rates. Keep service-gap analysis separate unless representation or service-use data is verified.
 - Treat filings as cases, not unique households, completed evictions, or homelessness. Document repeat filings and source exclusions when known.
 - Do not call absence of recorded representation absence of help. Distinguish representation, eligibility, provider location, capacity, intake, and unmet demand.
@@ -17,6 +17,12 @@ Build a research pilot that helps housing-support organizations in New Haven und
 - Use renter-occupied households as the denominator for filing rates when available; verify denominator vintage and geographic compatibility.
 - Document missing geography, suppression, reporting delays, ACS uncertainty, boundary changes, and pandemic-era policy shifts.
 - Keep credentials and restricted partner data out of version control. Obtain an agreed data-handling process before accepting restricted data.
+
+## Current user sequencing
+
+- As of December 1, 2026, prioritize completion of the Dallas MARTIAN methodological replication using filing history, labor statistics and ACS. Bring 211 into a separate incremental-value experiment after that milestone. Preserve acquired 211 data and audits.
+
+- Correct author source is https://github.com/maryam-tabar/MARTIAN. with trailing period, recovered December 1. Use MARTIAN_ARCHITECTURE_SPECIFICATION.md and martian_architecture_v1_spec.json. The exact source uses LSTM16, asymmetric branch outputs4/1/1, sigmoid fusion and two ACS definitions refined from earlier count approximations. Missing myutils behavior requires documented reconstruction.
 
 ## Modeling and evaluation
 - Define the prediction date, outcome window, and information actually available at prediction time before fitting models.
@@ -37,5 +43,6 @@ Build a research pilot that helps housing-support organizations in New Haven und
 ## Collaboration
 - Preserve original brainstorming notes. Clearly mark proposals and unverified assumptions.
 - Make small, reviewable changes and explain what changed and how it was checked.
-- Keep `PILOT_PLAN.md` current as data and stakeholder findings change.
+- Read `PROJECT_ROADMAP.md` and the latest `handover.md` when resuming work.
+- Update `PROJECT_ROADMAP.md` whenever plans change, tasks are executed, new evidence appears, or scope grows. Record affected task status, evidence, dependencies, next action, review date and a dated change-log entry. Keep `PILOT_PLAN.md` linked to the current roadmap and summarize session outcomes in `handover.md`.
 - This requested file is named `AGENT.md`. Some coding tools automatically load `AGENTS.md` instead; do not assume this file is automatically loaded.

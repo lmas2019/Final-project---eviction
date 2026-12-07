@@ -1,0 +1,229 @@
+{
+  "version": "martian_step5_v1",
+  "created": "2026-12-07",
+  "status": "locked before new fits",
+  "purpose": "Complete predefined stability, branch removal and geographic transfer checks; no 211 or calibration",
+  "seeds": [
+    1710,
+    1711,
+    1712
+  ],
+  "repeat_scope": "MARTIAN at all three seeds, both input versions, all gaps/folds. Other temporal benchmark results remain seed1710; no claim of measured benchmark seed variability.",
+  "reuse": "Original MARTIAN seed1710 checkpoints/predictions reused unchanged, not refitted",
+  "ablation_scope": "Primary full11 cohort only; remove each branch, all three seeds, all nonempty folds and gaps; same eligible train/validation/test rows as full model",
+  "ablation_initialization": "Build original full model at paired seed, reuse retained branch initial weights, initialize a new sigmoid fusion head with retained width. Excluded branch has no fitted parameters.",
+  "spatial_scope": "Primary full11; original99/99 split rule; fit/scale/early-stop only99training-side tracts; evaluate held-out-side labels. MARTIAN three seeds; all nine minimum comparators at seed1710.",
+  "spatial_scope_limit": "Held-out tract filing histories remain inputs; this is label transfer with local history, not cold-start forecasting. Pairing uses2023 totals, before test period.",
+  "fixed2021_scope": "Primary MARTIAN all three seeds; matched old/current-complete test keys. Reuse each checkpoint only after proving training AND validation ACS arrays already equal2021 values; otherwise refuse reuse and require a separately versioned refit.",
+  "exposure_and_alert_policy": "Preserve step4 fixed2021 rate metrics. December7 released-denominator/alert diagnostics are separate exploratory checks; no threshold or production rule chosen.",
+  "training": "Original Adam0.0002,MSE,batch32,max200,patience10,restorebest; training-onlyminmax; deterministicTF; two compute/data threads; no epoch truncation or best-seed selection",
+  "metrics": "Per-seed pooled countRMSE/MAE, equal-nonempty-foldRMSE/Spearman, per-origin count/rate ranking; mean/SD across all three seeds, paired ablation differences, spatial full-vs-baseline; no significance claim from three seeds",
+  "missingness": "Do not restore rows after removing a branch; primary original eligibility retained. Fixed2021 sensitivity has its explicitly reported intersection cohort.",
+  "source_validation": "Direct numeric ACS subject-table validation is a separate gate. Missing-key HTML is not data. Source/release gaps must be reported even if computation passes.",
+  "jobs": 306,
+  "new_neural_fits": 222,
+  "sources": [
+    {
+      "file": "martian_architecture_v1_spec.json",
+      "sha256": "dc924e02bab9b47ea8c7c683d6320ef02c375b0bd346c3e3228c2af43c731cbc"
+    },
+    {
+      "file": "output/martian_architecture_v1/sample_availability.csv",
+      "sha256": "91c634a31cff27304ff23324628cc4213f905be3810f1cacf90e4811dfb549b2"
+    },
+    {
+      "file": "output/martian_architecture_v1/walk_forward_fold_plan.csv",
+      "sha256": "f3fb2e15f40988e6563f957fa1f51c123cedd343be7a12526e51a2a7c39623ab"
+    },
+    {
+      "file": "output/martian_step4_v1/all_predictions.csv",
+      "sha256": "68e4ebfdbcc075f48da73e414ed421e6f745161897d821ef8b7b12a2861db41a"
+    },
+    {
+      "file": "output/martian_step4_v1/independent_verification.json",
+      "sha256": "2b67c2f55b36eb166cf69d2830931d69db3f550d2b98efd5440cfb98908c5345"
+    },
+    {
+      "file": "scripts/martian_network.py",
+      "sha256": "aec9cef708da2e43dea635168cc3b0bddc25665bbe3859deb171d956ef33632b"
+    },
+    {
+      "file": "scripts/martian_fold_cache.py",
+      "sha256": "9b49815c0f607758c9cb38a4e8b7e02035cd8f04d48ab2a049a93fafd74b658b"
+    },
+    {
+      "file": "scripts/evaluate_martian_step4.py",
+      "sha256": "8834a5ac0caa15a5026723f3e96a7cd5cf6181d8437a2ffb89a5438196a8e171"
+    },
+    {
+      "file": "scripts/run_martian_step5.py",
+      "sha256": "71582b65f39e7d7ce5932cf7781ac54e27dae42c47f43131f3c27deb2a00d129"
+    },
+    {
+      "file": "output/martian_step5_v1/geographic_split.csv",
+      "sha256": "8838856a19d8c0fc425431754a19c911b98f7fdbc7712a4ac300078326bcf9ef"
+    },
+    {
+      "file": "output/martian_step5_v1/planned_jobs.json",
+      "sha256": "ec87061b3fec0d9bbacc8c210de478b521df194b6ca58824e908d9876d673440"
+    },
+    {
+      "file": "data/literature/martian/ijcai22_martian.pdf",
+      "sha256": "a237c6abffb7640cfd06cb1181a463c05a2872261f7cbfaed75a43ad41e06eb7"
+    },
+    {
+      "file": "output/county_replication_audit/county_198landtracts_filings_2020jan_2026sep.csv",
+      "sha256": "b6423498a59d940ea9603a087d246b2e3326eb996f1da6ea6eb5e3ec41388aac"
+    },
+    {
+      "file": "output/county_replication_audit/county_198tracts_eight_acs_counts_2021.csv",
+      "sha256": "cd24c8251bdbb0b1f7ff2b3afe96b6f3fdba57f9f7f0bebb2a1a3bb79ce5ab62"
+    },
+    {
+      "file": "output/county_replication_audit/county_198tracts_eight_acs_counts_2024.csv",
+      "sha256": "8da296e294db1c46fdfc86338e01ea2a0d77613a709b3e67cf00e4411661b249"
+    },
+    {
+      "file": "output/county_replication_audit/county_tract_to_labor_area.csv",
+      "sha256": "c2cb993f6e12a8fbde8e9dfad17612fb761ebe8efc8bec5773e6d86365504107"
+    },
+    {
+      "file": "output/martian_inputs/bls_metro_labor_monthly_wide.csv",
+      "sha256": "87094a0306bdd489178b75764d7f299c538d412defa3b814d76a51f260ddda4b"
+    },
+    {
+      "file": "output/county_replication_audit/waterbury_shelton_labor_monthly_wide.csv",
+      "sha256": "22b297c20ef9bb5c6b0ea8688dd49d794ca7b9a477282ffcfcf0726e98d45b50"
+    },
+    {
+      "file": "data/literature/martian/author_code/MARTIAN.py",
+      "sha256": "e9194c77ebc8dc3989284d5bc47c691f1456cdc6f9942211aac319b11efce46e"
+    },
+    {
+      "file": "data/literature/martian/author_code/acs2021_subject_variable_metadata.json",
+      "sha256": "ce8e1d29a372934b81583c5261cf0266cb2359a1b672e1e8ed966ef3d11f9c4e"
+    },
+    {
+      "file": "data/literature/martian/author_code/acs2024_subject_variable_metadata.json",
+      "sha256": "50dec7b02759e9a8052affa613c1ac9af4dd3a84d823a77bf6b605b38f2b4ba4"
+    },
+    {
+      "file": "output/county_replication_audit/county_198tracts_acs_source_cells_with_moes_2021.csv",
+      "sha256": "08385e6aa247f5e4c95822e5b09b75b269617d2e75ca5e4eb4d59d6122132175"
+    },
+    {
+      "file": "output/county_replication_audit/county_198tracts_acs_source_cells_with_moes_2024.csv",
+      "sha256": "90e7557c346f71c9abb804b8bf3f96cb54bf0b71337d1ab269cbff4b1d677fe6"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/employment_only_10/gap1_2025-05.pickle",
+      "sha256": "b04d6bdbf59fa38a0b825f6227e4aa60cb8550d73597080f728248811eced397"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/employment_only_10/gap1_2025-08.pickle",
+      "sha256": "549ebf53c5a1f0975ea6266a533e6ed2c04880e9a276905975bbaf81b4754b4f"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/employment_only_10/gap1_2025-11.pickle",
+      "sha256": "f33d3b3505352635a74159fdc31cc5cbf1ebb3e8fc40df1feeda5d5d8142b07a"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/employment_only_10/gap1_2026-02.pickle",
+      "sha256": "c56eee8dd3c0a8c514cdaeb634756f883176afd82c55462d43a3ac13918f21a5"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/employment_only_10/gap1_2026-05.pickle",
+      "sha256": "cadc479ed6a7cf2767fcc47b238ce194e0972d52227d5a242d8863dd8457e458"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/employment_only_10/gap2_2025-05.pickle",
+      "sha256": "6ca6a4124a8e9282d9a37ee0008a5ca5540d08be3a32e85090a0b9f3faf19087"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/employment_only_10/gap2_2025-08.pickle",
+      "sha256": "0f9a039727e528d5b823cdbf2f7900cdd189cdc5a36099b58a8ad9de17076e41"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/employment_only_10/gap2_2025-11.pickle",
+      "sha256": "d8d17debbcbc9ebb3ea49275d26cf01033ebf8fee743d560b4af735d4a906f41"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/employment_only_10/gap2_2026-02.pickle",
+      "sha256": "1339dbb3b429a9550effb2ca226f65478bb83dd40247a0a2add7aab783fe1448"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/employment_only_10/gap2_2026-05.pickle",
+      "sha256": "2aec10946e1026df90a3cf84251fa7c1551fb260c2e5bb57f328f6af48715c83"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/employment_only_10/gap3_2025-05.pickle",
+      "sha256": "69f052f1cebca23442000e684643750237a5fdfd1ba25f88f0017c51a45764e0"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/employment_only_10/gap3_2025-08.pickle",
+      "sha256": "7a5f653761e2de01d0485469d38b60ecba3b473b590fdd0d24e5bec4b8ebeac7"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/employment_only_10/gap3_2025-11.pickle",
+      "sha256": "bb2891a99521a6dadcb89579ce368e9a35a346da5c28c2b302a8eb6e04bc6703"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/employment_only_10/gap3_2026-02.pickle",
+      "sha256": "127aa33d0229ffff0fa0028291f644da920a53915876baaf9861ce5a57e58539"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/employment_only_10/gap3_2026-05.pickle",
+      "sha256": "24dfc50e8a6c4487a346186b6cbfdc226364079b45eba3aebf43d321f56bbc53"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/full_11_labor/gap1_2025-05.pickle",
+      "sha256": "da23b86e165366cf89ff8461fefee7025b465f5f930f163da2fcfdbb386386cc"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/full_11_labor/gap1_2025-11.pickle",
+      "sha256": "05b2ebe58ff0095beead06f86241698aa8a1e86cae75a500da8a590f897db60a"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/full_11_labor/gap1_2026-05.pickle",
+      "sha256": "cf7c3db7e2bcc332a51ab4e54c6c7131d66cf716b74d716de4098706db1847b4"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/full_11_labor/gap2_2025-05.pickle",
+      "sha256": "75c4dee3b0bbc8c0ae6352ab8e0b28994875866f3eff8579b17771bb324aaf28"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/full_11_labor/gap2_2025-08.pickle",
+      "sha256": "07e79432f65fca25517543cfcfb955e49a43c43f71df1300cd50e94508716a37"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/full_11_labor/gap2_2025-11.pickle",
+      "sha256": "6277882c49ddfea5ddc782121ad4ce37c8b2b59248037f17cacf67769a227d28"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/full_11_labor/gap2_2026-05.pickle",
+      "sha256": "aa3c14660445cfbd6a4e3b1f80e749fb8b028dd7f73ed073222ce3c530c0cee2"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/full_11_labor/gap3_2025-05.pickle",
+      "sha256": "a83c03d08c86262b3b5c13c6f3282a44916aeca3fac1b64996403bbd47aad246"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/full_11_labor/gap3_2025-08.pickle",
+      "sha256": "8be6073b41461f5b576c0c3bee8d412aecef0f3ea93c8c69424632537333cbd9"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/full_11_labor/gap3_2025-11.pickle",
+      "sha256": "a1dbe1466a3eaa1fb2b5a268c20b12662b57fa8e0b1ef243b45fa49f593de6a4"
+    },
+    {
+      "file": "output/martian_step4_v1/fold_cache/full_11_labor/gap3_2026-05.pickle",
+      "sha256": "0757d5b8b006fcecc70046a7b95f06600d4c451bc0f570ca50e294bb4d0b005b"
+    }
+  ],
+  "runtime": {
+    "python": "3.12.14",
+    "tensorflow": "2.22.0",
+    "keras": "3.15.1"
+  },
+  "reporting": "Retrospective methodological adaptation; original Dallas data/helper unavailable; do not claim exact Dallas reproduction or operational validation"
+}

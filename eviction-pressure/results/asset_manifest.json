@@ -1,0 +1,32 @@
+[
+  {
+    "source": "output/martian_step4_v1/summary_metrics.csv",
+    "report_copy": "results/model_summary.csv",
+    "sha256": "4a8617a944ff5090c2c3455e019339e2051015a83805a1871ef5c99d8087bb7d"
+  },
+  {
+    "source": "output/martian_step4_v1/independent_verification.json",
+    "report_copy": "results/step4_checks.json",
+    "sha256": "2b67c2f55b36eb166cf69d2830931d69db3f550d2b98efd5440cfb98908c5345"
+  },
+  {
+    "source": "output/denominator_alert_review_v1/checks.json",
+    "report_copy": "results/denominator_checks.json",
+    "sha256": "aa6df496e5211a6240961697721fedd2af5aa36fc3aa6278f8e25405434c17ec"
+  },
+  {
+    "source": "output/denominator_alert_review_v1/independent_checks.json",
+    "report_copy": "results/denominator_independent_checks.json",
+    "sha256": "ec9bfa1f7e28acac4d6cb7939403eae71f73342765b7df1877f1a601d7875012"
+  },
+  {
+    "source": "output/denominator_alert_review_v1/capture_tradeoff.png",
+    "report_copy": "docs/capture_tradeoff.png",
+    "sha256": "5b0392ec27ef961f95d5d8b7e8372a7df2980267a95b7121db9456a761b16268"
+  },
+  {
+    "source": "output/map_atlas_v2/2026-09_rates.png",
+    "report_copy": "docs/city_rate_map_example.png",
+    "sha256": "ab3978a183c12ecc691da0d44e58db33d512742a928c63e48f1fc96daf020754"
+  }
+]

@@ -1,0 +1,398 @@
+{
+  "version": "martian_county_architecture_v1",
+  "status": "finalized for implementation; data/fold dry-run verified; tensor implementation pending",
+  "paper_url": "https://pike.psu.edu/publications/ijcai22.pdf",
+  "scope": {
+    "geography": "legacy New Haven County, 198 study tracts",
+    "target": "monthly filing case count",
+    "211": "deferred extension after core replication",
+    "rate_denominator": "fixed 2017-2021 renters, evaluate positive denominators only; 197 tracts",
+    "zero_renter_tract": "09009175501 remains in count training/scoring"
+  },
+  "paper_reported": {
+    "history_months": 6,
+    "filing_branch": "LSTM16->Dense8relu->Dense4relu, as author code",
+    "labor_branch": "LSTM16->Dense8relu->Dense1sigmoid, as author code",
+    "static_branch": "MLP16relu->8relu->1sigmoid, as author code",
+    "fusion": "Concatenate width6->Dense1sigmoid, as author code",
+    "loss": "MSE",
+    "optimizer": "Adam",
+    "learning_rate": 0.0002,
+    "batch_size": 32,
+    "max_epochs": 200,
+    "early_stopping_patience": 10,
+    "scaling": "training-only min-max",
+    "paper_gaps": [
+      1,
+      2,
+      3
+    ],
+    "walk_forward_window_months": 3,
+    "metrics": [
+      "inverse-scale count RMSE",
+      "Spearman"
+    ]
+  },
+  "architecture_choices": {
+    "provenance": "Layer definitions copied conceptually from author MultiView_model, not guessed widths",
+    "engine": "TensorFlow2.22.0 with Keras3.15.1 in isolated x64 Python3.12 environment",
+    "filing_input_shape": [
+      "batch",
+      6,
+      1
+    ],
+    "labor_input_shape": [
+      "batch",
+      6,
+      11
+    ],
+    "acs_input_shape": [
+      "batch",
+      8
+    ],
+    "filing_branch": [
+      {
+        "type": "LSTM",
+        "units": 16,
+        "return_sequences": false
+      },
+      {
+        "type": "Dense",
+        "units": 8,
+        "activation": "relu"
+      },
+      {
+        "type": "Dense",
+        "units": 4,
+        "activation": "relu"
+      }
+    ],
+    "labor_branch": [
+      {
+        "type": "LSTM",
+        "units": 16,
+        "return_sequences": false
+      },
+      {
+        "type": "Dense",
+        "units": 8,
+        "activation": "relu"
+      },
+      {
+        "type": "Dense",
+        "units": 1,
+        "activation": "sigmoid"
+      }
+    ],
+    "acs_branch": [
+      {
+        "type": "Dense",
+        "units": 16,
+        "activation": "relu"
+      },
+      {
+        "type": "Dense",
+        "units": 8,
+        "activation": "relu"
+      },
+      {
+        "type": "Dense",
+        "units": 1,
+        "activation": "sigmoid"
+      }
+    ],
+    "fusion": "concatenate filing4,labor1,ACS1 => width6",
+    "output": {
+      "type": "Dense",
+      "units": 1,
+      "activation": "sigmoid"
+    },
+    "defaults": "Keras LSTM tanh, recurrent sigmoid, GlorotUniform input kernel, Orthogonal recurrent kernel, zero biases with unit forget bias, dropout0, recurrent_dropout0, statefulFalse. Dense GlorotUniform and zero bias.",
+    "expected_parameters_full11": 3557,
+    "expected_parameters_employment10": 3493,
+    "dtype": "float32",
+    "independent_samples": "Reset recurrent state for each sample; preserve sequence order."
+  },
+  "features": {
+    "filing": "chronologically ordered counts, oldest to newest",
+    "labor_order": [
+      "education_health_services",
+      "financial_activities",
+      "government",
+      "information",
+      "leisure_hospitality",
+      "manufacturing",
+      "metro_unemployment_rate",
+      "mining_logging_construction",
+      "other_services",
+      "professional_business_services",
+      "trade_transportation_utilities"
+    ],
+    "acs_order": [
+      "S2502_C05_001E",
+      "S2502_C05_018E",
+      "S2502_C05_019E",
+      "S2502_C05_020E",
+      "S2502_C05_021E",
+      "S2503_C05_028E",
+      "S2503_C05_045E",
+      "S1702_C02_018E"
+    ],
+    "seasonality": "not added to the primary three-view network; seasonal historical baseline retained",
+    "metro_assignment": "35300 New Haven for135tracts;47930 Waterbury-Shelton for63tracts",
+    "paper_code_exact_acs_ids": [
+      "S2502_C05_001E",
+      "S2502_C05_018E",
+      "S2502_C05_019E",
+      "S2502_C05_020E",
+      "S2502_C05_021E",
+      "S2503_C05_028E",
+      "S2503_C05_045E",
+      "S1702_C02_018E"
+    ],
+    "code_definition_corrections": {
+      "S2503_C05_028E": "Count of renter households with income below20000 AND housing costs>=30% of income, B25106_E028. Earlier all-income burden count was a paper-narrative approximation.",
+      "S1702_C02_018E": "Percent below poverty among families receiving SSI/cash assistance, rather than a count. Derive100*below/(below+above),round1decimal; direct subject-table validation pending.",
+      "derivation_files": "output/martian_architecture_v1/code_feature_derivatives_acs2021.csv and acs2024.csv",
+      "zero_denominator": "Undefined percentages remain missing. Six2021 and nine2024 tracts require exclusion from complete-case primary samples. Counts retained in candidate universe."
+    }
+  },
+  "timing_choices": {
+    "origin": "first day of calendar month o",
+    "filing_window": "o-7 through o-2",
+    "labor_window": "o-8 through o-3",
+    "paper_target": "o-2+n for n=1,2,3",
+    "known_label_date": "target month plus2, first day; assumed availability",
+    "example_origin": "2025-05-01",
+    "example_filing_window": [
+      "2024-10",
+      "2025-03"
+    ],
+    "example_labor_window": [
+      "2024-09",
+      "2025-02"
+    ],
+    "example_targets": [
+      "2025-04",
+      "2025-05",
+      "2025-06"
+    ],
+    "interpretation": "gap1 is a previous-month nowcast under the assumed filing delay; gap2=current-origin month forecast, gap3=following month forecast",
+    "optional_operational_extension": "an additional gap4 model would provide a third future calendar target; outside core gaps1-3 comparison"
+  },
+  "vintages": {
+    "primary": "2017-2021 ACS before2026-01-29;2020-2024 on/after release",
+    "acs2021_release": "2022-12-08",
+    "acs2024_release": "2026-01-29",
+    "limitation": "Intermediate2022/2023 releases not reconstructed; primary uses two archived vintages.",
+    "sensitivity": "fixed2021 ACS on identical keys;2025 city estimates are outside primary inputs"
+  },
+  "scalers": {
+    "filings": "one feature scaler shared across six lags, fit on training inputs only",
+    "labor": "one scaler per indicator, shared across time positions, training only",
+    "acs": "one scaler per ACS variable, including the poverty percentage, training only",
+    "target": "one global training-target scaler",
+    "range": [
+      0,
+      1
+    ],
+    "constant_feature": "training constant maps to0, denominator1 as sklearn convention",
+    "out_of_range": "allow extrapolation; no clipping scaled validation or test inputs",
+    "inverse_transform": "before all original-unit metrics"
+  },
+  "training_choices": {
+    "separate_weights": "one model per gap/fold/seed",
+    "seeds": [
+      1710,
+      1711,
+      1712
+    ],
+    "adam_betas": [
+      0.9,
+      0.999
+    ],
+    "adam_epsilon": 1e-07,
+    "weight_decay": 0.0,
+    "early_stop_monitor": "validation MSE",
+    "min_delta": 0.0,
+    "restore_best_checkpoint": true,
+    "shuffle_training_samples": true,
+    "shuffle_within_sequence": false,
+    "sample_weighting": "equal",
+    "post_stopping_refit": false,
+    "deterministic": "Seed Python/NumPy/tf.keras, enable TensorFlow deterministic operations, record platform and versions",
+    "thread_count": 2,
+    "initialization": "Seeded Keras defaults, record runtime versions and numerical differences from unavailable original environment"
+  },
+  "fold_choices": {
+    "training_origin_start": "2023-01",
+    "test_origins": [
+      "2025-05",
+      "2026-07"
+    ],
+    "test_blocks": "five planned blocks of three calendar origins. Incomplete-input rows excluded with coverage report.",
+    "validation": "latest3 complete eligible origins with labels available at block fit date",
+    "training": "all earlier eligible origins excluding validation, with released labels",
+    "fit_frequency": "once at block start; freeze weights/scalers within block; inputs update per origin",
+    "hyperparameters": "fixed here; no outcome-driven search",
+    "arch_selection": "none, fixed architecture across seeds",
+    "label_overlap": "horizon-dependent label availability purges unavailable outcomes",
+    "exposure_to_outcomes": "historical dates already inspected, exploratory replication",
+    "author_driver": "validation-start loop Oct2020,Jan2021,Apr2021,Jul2021 yields Jan-Dec2021 test blocks; helper controls actual data split and is missing",
+    "deviation": "Our date ranges and label-availability purges are reconstructed adaptations, not verified author helper behavior."
+  },
+  "missingness": {
+    "primary": "exclude incomplete histories; never replace source gaps with zero",
+    "source_gap": "metro unemployment October2025 missing in both regions",
+    "affected_primary_origins": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06"
+    ],
+    "sensitivity": "drop unemployment feature, keep ten sector histories; independently versioned comparison",
+    "ablations": "use full-model primary eligible keys for paired comparisons",
+    "undefined_subject_percent": "Exclude incomplete ACS samples in primary; report six2021/nine2024 undefined-denominator tracts and actual sample keys. myutils missing-value behavior is unknown."
+  },
+  "benchmarks": {
+    "minimum": [
+      "latest available",
+      "trailing3",
+      "trailing6",
+      "same target month last year",
+      "ridge",
+      "random forest",
+      "hist gradient boosting",
+      "single-branch LSTM",
+      "flat MLP"
+    ],
+    "expanded_paper_suite": [
+      "support-vector regression",
+      "XGBoost",
+      "LightGBM",
+      "GRU",
+      "TabNet"
+    ],
+    "fairness": "same gap,training labels,validation,test keys; flatten sequences for tabular models; benchmark settings locked before scoring",
+    "labels": "report which subset of the paper suite is implemented",
+    "locked_minimum_settings": {
+      "historical": "Use available filing counts at each origin, including same target month previous year; no fitted scalers required",
+      "ridge": "Flatten80inputs, training min-max X and y; alpha from[0.1,1,10,100] chosen only by fold validation RMSE, smallest alpha breaks ties",
+      "random_forest": "Flatten80inputs,100trees,max_depth8,min_samples_leaf8,max_features1.0,seed as neural run,n_jobs2; fixed settings",
+      "hist_gradient_boosting": "Flatten80inputs,max_iter100,max_depth3,learning_rate0.05,l2_regularization10,early_stoppingFalse;fixed settings",
+      "flat_MLP": "Flatten80inputs,Dense32relu->Dense16relu->Dense1sigmoid; same neural optimizer/stopping settings",
+      "single_LSTM": "Concatenate filing1+labor11+currentACS8 repeated at six time steps =>6x20; LSTM16->Dense8relu->Dense1sigmoid; same training settings",
+      "expanded_suite": "Additional models require their own recorded settings before scoring; omission disclosed in replication report"
+    }
+  },
+  "evaluation": {
+    "primary": "Author-style mean nonempty-fold count RMSE and fold Spearman using inverse-scaled predictions pooled within each fold; report sample sizes and incomplete folds.",
+    "ranking": "Spearman pooled within each fold to match author metric helper; also report per-origin rank correlation for geographic interpretation.",
+    "additional": [
+      "pooled count RMSE",
+      "count MAE",
+      "rate MAE on complete-case samples with positive fixed2021 renter denominator",
+      "per-metro/tract-size errors",
+      "top3/top5 level and increase capture",
+      "pooled all-fold scores",
+      "calendar-origin metrics",
+      "equal/full-fold-only sensitivity",
+      "training-range exceedances"
+    ],
+    "seeds": "report every seed and mean/SD; no best-seed selection",
+    "folds": "report every planned/empty/partial fold",
+    "uncertainty": "descriptive paired month-block resampling preserving all tracts, interpret small dependent sample",
+    "negative_predictions": "Sigmoid plus inverse min-max yields values within training target range. Report training target maxima and out-of-range actual outcomes; no post-hoc activation change.",
+    "event_reference": "latest available3-month mean frozen at origin; event>=2 cases AND>=2 per1000 fixed renters; illustrative",
+    "nowcast": "gap1 alert results labeled nowcast; no pre-event warning-time claim"
+  },
+  "ablations": [
+    "remove filing branch",
+    "remove labor branch",
+    "remove ACS branch"
+  ],
+  "geographic_transfer": {
+    "holdout": "99 training tracts,99 held-out tracts,seed1710",
+    "split": "sort by2023 total filings then GEOID,form99adjacentpairs,seeded coin assignsone perpairtoheldout",
+    "scaling_and_early_stopping": "training-side tracts only",
+    "heldout_inputs": "their historical counts available as inputs; heldout labels never used in fitting",
+    "limitation": "tests spatial label transfer with known local history, not a history-free cold start"
+  },
+  "runtime": {
+    "current_environment": "Python3.13 ARM64, TensorFlow absent",
+    "engine": "TensorFlow2.22.0/Keras3.15.1 matching author framework",
+    "compatible_interpreter": "C:/Users/lisas/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "compatible_interpreter_architecture": "Python3.12 AMD64 verified",
+    "environment_plan": "Create project-local .venv-martian-x64, leave shared runtime dependencies untouched",
+    "package_check": "TensorFlow2.22.0 cp312 win_amd64 wheel exists; install and CPU forward/backward compatibility remain pending",
+    "no_install_in_step2": true,
+    "implementation_acceptance": [
+      "Keras parameter count3557",
+      "branch shapes4/1/1 and fusion6",
+      "forward/backward finite loss",
+      "sigmoid and inverse-scaling bounds",
+      "causal fold checks",
+      "tiny-batch learning sanity check"
+    ]
+  },
+  "sources": [
+    {
+      "file": "data\\literature\\martian\\ijcai22_martian.pdf",
+      "sha256": "a237c6abffb7640cfd06cb1181a463c05a2872261f7cbfaed75a43ad41e06eb7"
+    },
+    {
+      "file": "output\\county_replication_audit\\county_198landtracts_filings_2020jan_2026sep.csv",
+      "sha256": "b6423498a59d940ea9603a087d246b2e3326eb996f1da6ea6eb5e3ec41388aac"
+    },
+    {
+      "file": "output\\county_replication_audit\\county_198tracts_eight_acs_counts_2021.csv",
+      "sha256": "cd24c8251bdbb0b1f7ff2b3afe96b6f3fdba57f9f7f0bebb2a1a3bb79ce5ab62"
+    },
+    {
+      "file": "output\\county_replication_audit\\county_198tracts_eight_acs_counts_2024.csv",
+      "sha256": "8da296e294db1c46fdfc86338e01ea2a0d77613a709b3e67cf00e4411661b249"
+    },
+    {
+      "file": "output\\county_replication_audit\\county_tract_to_labor_area.csv",
+      "sha256": "c2cb993f6e12a8fbde8e9dfad17612fb761ebe8efc8bec5773e6d86365504107"
+    },
+    {
+      "file": "output\\martian_inputs\\bls_metro_labor_monthly_wide.csv",
+      "sha256": "87094a0306bdd489178b75764d7f299c538d412defa3b814d76a51f260ddda4b"
+    },
+    {
+      "file": "output\\county_replication_audit\\waterbury_shelton_labor_monthly_wide.csv",
+      "sha256": "22b297c20ef9bb5c6b0ea8688dd49d794ca7b9a477282ffcfcf0726e98d45b50"
+    },
+    {
+      "file": "data\\literature\\martian\\author_code\\MARTIAN.py",
+      "sha256": "e9194c77ebc8dc3989284d5bc47c691f1456cdc6f9942211aac319b11efce46e"
+    },
+    {
+      "file": "data\\literature\\martian\\author_code\\acs2021_subject_variable_metadata.json",
+      "sha256": "ce8e1d29a372934b81583c5261cf0266cb2359a1b672e1e8ed966ef3d11f9c4e"
+    },
+    {
+      "file": "data\\literature\\martian\\author_code\\acs2024_subject_variable_metadata.json",
+      "sha256": "50dec7b02759e9a8052affa613c1ac9af4dd3a84d823a77bf6b605b38f2b4ba4"
+    },
+    {
+      "file": "output\\county_replication_audit\\county_198tracts_acs_source_cells_with_moes_2021.csv",
+      "sha256": "08385e6aa247f5e4c95822e5b09b75b269617d2e75ca5e4eb4d59d6122132175"
+    },
+    {
+      "file": "output\\county_replication_audit\\county_198tracts_acs_source_cells_with_moes_2024.csv",
+      "sha256": "90e7557c346f71c9abb804b8bf3f96cb54bf0b71337d1ab269cbff4b1d677fe6"
+    }
+  ],
+  "author_source": {
+    "repository": "https://github.com/maryam-tabar/MARTIAN.",
+    "commit": "d829db6b7e9eb35e50939434da5f169732d8ad41",
+    "sha256": "e9194c77ebc8dc3989284d5bc47c691f1456cdc6f9942211aac319b11efce46e",
+    "available": "MARTIAN.py",
+    "missing": "myutils.py, census_names.csv and Dallas datasets absent from repository listing",
+    "code_vs_paper": "Source code resolves widths/activations and uses two ACS definitions more specific than the paper narrative."
+  }
+}

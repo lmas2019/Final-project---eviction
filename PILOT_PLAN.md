@@ -1,5 +1,8 @@
 # New Haven eviction-support planning pilot
 
+Current end-to-end plan and execution tracker, reviewed November 17, 2026, is [PROJECT_ROADMAP.md](PROJECT_ROADMAP.md). It covers analysis, data acquisition, development, evaluation and delivery. Earlier planning notes below preserve project history.
+
+
 Three-month horizon update, November 10, 2026: see `THREE_MONTH_MODEL_RESULTS.md`. A separate direct total-pressure regression has been tested with t+4 label availability. Its small equal-tract rate MAE advantage does not persist for case-count error or the five non-overlapping windows. Monthly forecasts remain uncorrected; neither horizon is validated for automated triage.
 
 Current correction, November 10, 2026: `BIAS_CORRECTION_RESULTS.md` supersedes v1 evaluation summaries below. Validation-selection timing is fixed in v2 by starting evaluation March 2025. Exploratory median-based calibration improves MAE slightly but can increase underprediction on average; no correction is deployed. Current uncalibrated maps are in `output/map_atlas_v2/`.
@@ -111,9 +114,15 @@ Course deadline and rubric; required ML methods; preferred Python/R workflow; ex
 
 ## Current product/evaluation direction — November 10, 2026
 
-The user has agreed to two parallel planning views: sustained filing pressure and emerging increases, rather than a single top-three allocation list. A third support-evidence view should suggest response options only when independent relevant local indicators support them. See `SUPPORT_NEEDS_INDICATOR_REVIEW.md` for the indicator audit, evidence gates and next ranking-analysis design. This updates the earlier MAE-centered success definition: evaluate alert precision/recall, missed onsets, case burden captured, warning timing and coverage of smaller tracts alongside count/rate accuracy. Operational capacity and alert thresholds remain unconfirmed. No bias correction or automatic allocation adopted.
+The user has agreed to two parallel planning views: sustained filing pressure and emerging increases, rather than a single top-three allocation list. A third support-evidence view should suggest response options only when independent relevant local indicators support them. See `SUPPORT_NEEDS_INDICATOR_REVIEW.md` for the indicator audit, evidence gates and next ranking-analysis design. This updates the earlier MAE-centered success definition: evaluate alert precision/recall, missed onsets, case burden captured, warning timing and coverage of smaller tracts alongside count/rate accuracy. Operational capacity and alert thresholds remain unconfirmed. No bias correction or automatic allocation adopted.
+
 
 
 ## Planning-ranking comparison completed - November 10, 2026
 
 See PLANNING_RANKINGS_RESULTS.md and planning_rankings_spec.json. Separate count-burden and rate-increase lists identify different tracts. Monthly top-three regression count ranking captures22.3% observed volume versus5.6% for rate-increase ranking; event recall is11.0% versus15.1%. Baseline increase ranking remains competitive, and most events/onsets are missed. Three-month results do not establish regression superiority. Treat outputs as exploratory watchlists, not validated allocation or early-warning rules. Existing forecasts unchanged;211 parked.
+
+
+## November 12 structural context follow-up
+
+All four 211-style contextual measures now available for 32 pilot tracts using historical 2017-2021 ACS. See STRUCTURAL_CONTEXT_ACQUISITION.md. Next prespecify a small education/person-poverty feature comparison, review source MOEs and publication dates, and keep current-map vintage refresh separate from historical model inputs. No refit authorized or performed in this sourcing step.

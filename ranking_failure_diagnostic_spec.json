@@ -1,0 +1,10 @@
+{
+  "status": "Exploratory diagnostic declared before new calculation; existing outcomes already inspected.",
+  "scope": "Monthly saved uncorrected forecasts only; no model fitting, calibration, new predictors or source refresh.",
+  "reference": "Frozen mean of t-2,t-3,t-4; original material event requires >=2 additional cases AND >=2 filings per 1000 fixed 2021 renters.",
+  "rankings": "Descending regression and baseline increase in rate and cases, plus regression case level; ascending GEOID tie break. Report top 3 and 5 without optimizing capacity.",
+  "non_event_categories": "Observed change <=0: no increase; positive change below both thresholds; count-only threshold failure; rate-only threshold failure. Tolerance 1e-9.",
+  "diagnostics": "Predicted case increase and effective required case increase max(2,2*renters/1000); repetition by tract; quartile coverage; baseline agreement; all missed event onsets; illustrative full evaluated timelines for previously identified 1421.00 and 1413.01.",
+  "timing": "Show latest assumed available outcome t-2 and its count beside target outcomes; later information is diagnostic only. No causal or historical release reconstruction claim.",
+  "guardrails": "Create new files only, fail if output destination exists; never delete or overwrite. Hash source inputs before/after. No operational rule or reliable warning claim."
+}

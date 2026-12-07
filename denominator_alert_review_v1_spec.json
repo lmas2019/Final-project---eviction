@@ -1,0 +1,61 @@
+{
+  "created": "2026-12-07",
+  "scope": "Denominator/alert review only; no new neural training",
+  "status": "Exploratory post-hoc sensitivity, after examining step4; not a new untouched test",
+  "frozen_predictions_sha256": "68e4ebfdbcc075f48da73e414ed421e6f745161897d821ef8b7b12a2861db41a",
+  "denominator_history_sha256": "3e58ada4cd003c2d6f0f7cc2e3a651f8b322ee6bba958b2b1198da95960aff79",
+  "methods": [
+    "MARTIAN",
+    "trailing6",
+    "hist_gradient_boosting",
+    "random_forest"
+  ],
+  "policies": [
+    "fixed2021_rate",
+    "released_rate",
+    "released_upper_exposure",
+    "released_floor100",
+    "released_floor250",
+    "count_priority"
+  ],
+  "views": [
+    "level",
+    "emerging"
+  ],
+  "capacity": [
+    3,
+    5
+  ],
+  "selection_rules": [
+    "forced_k",
+    "positive_excess",
+    "predicted_1case_rate2",
+    "predicted_2case_rate2"
+  ],
+  "event_targets": [
+    {
+      "minimum_excess_cases": 1,
+      "minimum_excess_per1000": 0
+    },
+    {
+      "minimum_excess_cases": 1,
+      "minimum_excess_per1000": 2
+    },
+    {
+      "minimum_excess_cases": 2,
+      "minimum_excess_per1000": 0
+    },
+    {
+      "minimum_excess_cases": 2,
+      "minimum_excess_per1000": 2
+    }
+  ],
+  "common_cohort": "Positive fixed2021 AND positive released exposure, finite MOEs; otherwise preserve counts but exclude from paired rate comparisons",
+  "event_reference": "Frozen latest available trailing-three filing mean, not the actual immediately preceding three months",
+  "denominator_release_policy": "Most recent of 2021/2022/2023/2024 published by origin first day; no interpolation",
+  "rate_truth": "Observed target cases divided by the released ACS estimate; a proxy with exposure uncertainty",
+  "upper_exposure": "N+MOE90 denominator scenario, not a confidence bound for filing risk",
+  "floors": "Priority-score scenarios using max(N,100/250); not literal rates, not validated exclusion rules",
+  "ties": "Descending score, ascending GEOID",
+  "policy_selection": "No winner selected for deployment from these reused outcomes"
+}

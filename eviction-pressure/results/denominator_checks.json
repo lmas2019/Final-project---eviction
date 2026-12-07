@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "no_models_fitted": true,
+  "original_predictions_unchanged": true,
+  "legacy_top3_replays": 576,
+  "origin_policy_rows": 17280,
+  "paired_origin_groups": 72,
+  "release_dates_respected": true,
+  "selection_capacity_respected": true,
+  "scope": "Exploratory diagnostics, not policy validation or new model performance claims"
+}

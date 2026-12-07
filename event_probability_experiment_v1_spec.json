@@ -1,0 +1,23 @@
+{
+  "status": "Exploratory; rules recorded before first event classifier calculation. Existing calendar outcomes already inspected; not an untouched test.",
+  "training_start": "2023-01",
+  "validation_start": "2024-07",
+  "validation_end": "2024-12",
+  "evaluation_start": "2025-03",
+  "evaluation_end": "2026-09",
+  "target": "Material event: observed rate >= available three-month mean plus 2 per1000 AND observed cases >= same reference in cases plus 2. Tolerance 1e-9. Fixed 2021 renter exposure. Not household need or an intervention outcome.",
+  "rows": "Inherit eligible_common_comparison and original monthly forecast keys. Missing origins absent; no imputation.",
+  "timing": "Expanding monthly refits; train only earlier origins with label_assumed_available_at <= origin. All validation labels must be available before evaluation begins. Current revised snapshots and assumed t+2 release, not a real-time backtest.",
+  "baselines": ["pooled_event_frequency", "tract_shrunk_event_frequency"],
+  "baseline_rules": "Pooled probability is mean available training event label. Tract probability is (tract training events + 20*pooled probability)/(tract training rows+20). Fixed 20-observation shrinkage, not tuned.",
+  "models": "StandardScaler fitted only on each training set, then L2 logistic regression, lbfgs, max_iter 5000, no class reweighting or resampling. Existing history and history_structural feature groups only; append renter_households and required_increase_cases=max(2,2*renters/1000) to both so exposure-dependent event threshold is represented. No tract-ID feature, dynamic inputs, calibration correction or point-forecast correction.",
+  "C_candidates": [0.01, 0.1, 1.0],
+  "feature_groups": ["history", "history_structural"],
+  "selection": "Choose baseline and learned model separately by validation Brier score, model-name tie break. Persist selection before evaluation calculation. Evaluate both baselines and only validation-selected logistic model; no evaluation retuning.",
+  "primary_metric": "Brier score, equal weight per tract-month",
+  "secondary_metrics": "Log loss; average precision (ranking), ROC AUC; mean probability versus observed event rate; fixed calibration bins [0,.1,.2,.3,.5,1] (last inclusive); by-month and tract and exposure-size quartile diagnostics; fixed illustrative top3/top5 event and onset recall/precision and case burden capture; top3 boundary ties; fixed probability>=0.5 precision/recall with no-event predictions disclosed. No optimized decision threshold.",
+  "comparators": "Original saved regression count, count-increase, rate-increase and baseline rate-increase top3/top5 on identical keys; point forecast ranks have no probability/Brier interpretation. Existing onsets retained from full-history predecessor calculation.",
+  "sensitivities": "Report both baseline and selected classifier metrics/rankings after excluding high-denominator-uncertainty tracts, without refit. No claim to test alternate reporting lags here; remains a limitation.",
+  "preservation": "Only new files; refuse existing output directory/report; exclusive-create all artifacts. Hash existing panel, manifest, saved forecasts/comparisons and experiment script/spec before and after. No deletions, overwrites, source refresh, external outreach or deployment.",
+  "interpretation": "Probabilities describe fitted model output, not established calibrated confidence. Repeated tracts/months and few events limit generalization. All comparisons exploratory; prospective validation and agreed alert costs needed. No service-allocation recommendation."
+}

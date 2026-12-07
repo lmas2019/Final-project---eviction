@@ -20,3 +20,11 @@ __pycache__/
 .agents/
 .codex/
 .aws/
+
+.venv-martian-x64/
+
+# Manual source workbooks and legacy local site sandbox stay on this computer.
+/outputs/
+/housing-guide-pilot/
+.openai/
+node_modules/

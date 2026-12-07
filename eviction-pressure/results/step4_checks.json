@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "jobs": 270,
+  "prediction_rows": 137610,
+  "exact_observed_outcomes_verified": true,
+  "same_model_keys": true,
+  "timing_and_missingness_verified": true,
+  "neural_bounds_verified": true,
+  "all_training_uses_older_ACS_vintage": true,
+  "saved_metrics_recomputed": true,
+  "locked_source_hashes_verified": true,
+  "scope": "Single seed only; no claim of completed step5 or causal validation"
+}

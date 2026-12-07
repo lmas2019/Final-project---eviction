@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "frozen_counts_reconciled": true,
+  "published_exposures_reconciled": true,
+  "no_future_release_used": true,
+  "paired_cohort_and_event_totals_equal": true,
+  "capacity_and_gates_checked": true,
+  "capture_bounds_checked": true,
+  "headline_event_hits_recomputed": true,
+  "frozen_prediction_hash_unchanged": true,
+  "selected_rows": 22104,
+  "origin_policy_rows": 17280
+}

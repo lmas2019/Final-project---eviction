@@ -5,7 +5,7 @@ import json
 from parse_211_report import parse,ROOT
 from collect_211_reports import month_jobs,validate
 
-paths=list((ROOT/'data/211_collector/reports').glob('*_count_*.pdf'))
+paths=list((ROOT/'data/211_collector/reports').glob('for_counties_new_haven_ct_2026-10-01_2026-10-31_count_*.pdf'))
 assert paths,'Import an actual count report before verification'
 d=parse(paths[0]);assert d['selected_top_requests_total']['value']==17363
 assert d['header_totals_as_printed']['requests']==60937

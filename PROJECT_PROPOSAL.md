@@ -1,5 +1,7 @@
 # Anticipating eviction-filing pressure in New Haven
 
+Scope update, November 20, 2026. The project has two core parts. The first is the New Haven eviction-filing pressure dashboard/maps. The second is a housing-support webpage guiding residents and helpers to relevant resources based on their needs, including a planned conversational assistant using a frontier-model API. PROJECT_ROADMAP.md tracks analysis and development for both, with detailed webpage work in Phase 11 and HOUSING_RESOURCE_WEBPAGE_PLAN.md.
+
 Current direction, November 10, 2026: present sustained filing pressure and emerging increases as parallel views. Show dated observed indicators and validated model explanations for professional interpretation, without automated intervention recommendations. See `INDICATOR_ACQUISITION_RESULTS.md` for newly acquired aggregate sources and remaining geography/timing gates; no new feature importance has yet been established.
 
 Working proposal | November 2, 2026 | CPSC 1710: Introduction to AI Applications

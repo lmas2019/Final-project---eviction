@@ -18,3 +18,12 @@ Alternative: save only the public dashboard page as HTML (Ctrl+S, HTML only) and
 Official instructions: https://uwc.211ct.org/wp-content/uploads/2015/01/211counts.pdf
 
 This updates the earlier conclusion that provider contact was necessarily the next step: a user-accessible public report export is a viable route to try first.
+
+
+## November 12, 2026: ZIP-filtered 211 POST verified in user browser; direct probe blocked
+
+The user successfully downloaded September 1?30, 2026 counts for ZIP 06716. The actual form POST to https://ct.211counts.org/dashBoard/downloadPdf uses id={"ids":["6741"]}, type=Z, timeIntervalId=0, fromDate=Sep 1, 2026, toDate=Sep 30, 2026, categoryId=0, centerId=35, viewAs=count, empty sourceType and identifierCategory, and methodOfContacts={}. Internal identifier 6741 is associated with ZIP 06716 in this observed request; do not infer identifiers for other ZIPs.
+
+An exact form-payload direct POST from this environment returned HTTP 403, Cf-Mitigated: challenge, and HTML rather than a PDF. Evidence is in data/211_direct_post_probe/result.json and response.html. No cookies, credentials, or personal browser state were accessed. No new PDF or ZIP-month observations were acquired by this probe. This result establishes a direct-access barrier, not a failure of the user-provided payload.
+
+Next route: a user-run, same-origin browser collection helper in the already accessible dashboard, or provider bulk export. First test one known ZIP/month and validate returned PDF geography/dates/count mode; then obtain the ZIP identifier lookup from dashboard network traffic and add paced, resumable collection. Do not request browser cookies or a full HAR. The current pilot is New Haven city tracts, so prioritize overlapping ZIPs before expanding to all 79 county ZIPs. Keep ZIP observations separate from tract counts.

@@ -16,9 +16,9 @@ def measure(token):
 
 def parse(path):
     path=Path(path);data=path.read_bytes();doc=pymupdf.open(stream=data,filetype='pdf')
-    pages=[p.get_text() for p in doc];first=[x.strip() for x in pages[0].splitlines() if x.strip()]
-    dates=next(x for x in first if re.fullmatch(r'[A-Z][a-z]{2} \d{2}, \d{4} to [A-Z][a-z]{2} \d{2}, \d{4}',x))
-    start,end=[datetime.strptime(x,'%b %d, %Y').date().isoformat() for x in dates.split(' to ')]
+    pages=[re.sub(r'([A-Z][a-z]{2,3} \d{2}, \d{4})\s+to\s+([A-Z][a-z]{2,3} \d{2},\s*\d{4})', lambda m: ' '.join(m.group(0).split()), p.get_text()) for p in doc];first=[x.strip() for x in pages[0].splitlines() if x.strip()]
+    dates=next(x for x in first if re.fullmatch(r'[A-Z][a-z]{2,3} \d{2}, \d{4} to [A-Z][a-z]{2,3} \d{2}, \d{4}',x))
+    start,end=[datetime.strptime(x.replace('Sept ', 'Sep '),'%b %d, %Y').date().isoformat() for x in dates.split(' to ')]
     geography=next(x for x in first if x.startswith('FOR '))
     header={name:int(next(x for x in first if x.startswith(prefix)).removeprefix(prefix).replace(',','')) for name,prefix in [('calls','TOTAL CALLS '),('requests','TOTAL REQUESTS ')]}
     records=[];page_totals={};selected_total=None
